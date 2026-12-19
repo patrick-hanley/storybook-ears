@@ -115,11 +115,41 @@ Each recogniser run over the six stories off the page, with the page's own rules
 | NeMo fast-conformer 480 ms int8 | 137 MB | 43 | 44 | 44 | 45 | 0.13 |
 | NeMo fast-conformer 80 ms int8 | 137 MB | 43 | 44 | not run | not run | 0.34 |
 
-All out of 61. None beats the one the page has, which is also the smallest. The voice makes no difference, and neither does a room through the Mac's microphone. So the phone's 40 of 61 is lost in the iPhone's own microphone handling, not in the recogniser or the voice.
+All out of 61. None beats the one the page has, which is also the smallest. The voice makes no difference, and neither does a room through the Mac's microphone. So the recogniser and the voice are not what holds the phone at 40 of 61.
 
-The same room recording changed three ways, for the page's recogniser: an eighth of the level, 37; turned up until it clips, 43; loudness jumping from sentence to sentence, 43. Faint speech costs the most, so the page now turns speech up before the recogniser hears it when its loudest tenth of a second is under 0.06 (`?lift=0` turns that off). That brings the faint recording back to 45. It matters for a microphone with no gain of its own, which is what an iPhone gives with echo cancellation off (`?ec=0`); that pairing has not run on the phone yet.
+The same room recording changed three ways, for the page's recogniser: an eighth of the level, 37; turned up until it clips, 43; loudness jumping from sentence to sentence, 43. Faint speech costs the most, so the page now turns speech up before the recogniser hears it when its loudest tenth of a second is under 0.06 (`?lift=0` turns that off). That brings the faint recording back to 45. It matters for a microphone with no gain of its own, which is what an iPhone gives with echo cancellation off (`?ec=0`); the next section ran that pairing on the phone.
 
-Not measured yet: `?ec=0` with the level lift on the phone, ten minutes without a reload, any Android phone, and a person's voice through the main page on a phone.
+### The phone with echo cancellation on and off, and the most these stories can score (Dec 19 2026)
+
+The six stories in the natural voice (Kokoro), read from the Mac's speakers to the iPhone on the cable, each story once with echo cancellation on and once with `?ec=0` (level lift on in both):
+
+| Story | Echo cancellation on | Off, with the level lift |
+|---|---|---|
+| Emperor | 3 of 4 | 3 of 4 |
+| Bremen | 8 of 9, 1 extra | 8 of 9 |
+| Henny Penny | 3 of 8 | 5 of 8 |
+| Billy Goats Gruff | 10 of 13 | 10 of 13 |
+| Three Bears | 10 of 13 | 10 of 13 |
+| Three Little Pigs | 8 of 14, 1 extra | 8 of 14, 1 extra |
+| All | 42 of 61, 2 extra | 44 of 61, 1 extra |
+
+"The end" was caught in all 12 runs, and the sound came about 0.6 s after the word in both. The difference is one story, which is inside the run-to-run spread, so echo cancellation stays on by default.
+
+With the words of every sentence handed to the rules exactly as written, the six stories score 47 of 61. The other 14 are sounds the rules hold back by design, mostly a named animal not repeated within 45 seconds. So 47 is the most any recogniser can score here, and the phone is 3 to 5 short of it.
+
+`REC=<file.wav>` on `tools/phone_check.py` keeps the audio the phone's microphone gave the page. With echo cancellation on, the phone turns speech up until some of it clips and cuts the gaps to digital silence. With it off, the audio is clean and about a twentieth of the level. Those recordings scored on the Mac, out of 61:
+
+| Recogniser | Echo cancellation on | Off, with the level lift |
+|---|---|---|
+| zipformer 20M int8 (the page's) | 41 | 43 |
+| zipformer 20M, not shrunk | 41 | 43 |
+| zipformer 2023-06-26 int8 | 41 | 42 |
+| kroko 2025-08-06 | 38 | 40 |
+| NeMo fast-conformer 480 ms int8 | 43 | 44 |
+
+The page's recogniser scores the same here as it did live on the phone, give or take one. NeMo is one or two ahead at three times the download and three times the work, which is not worth it. Seven other ways of treating the phone's audio first (fixed gain of 15 and 30, a low cut, a stronger lift, added noise in the silent gaps, turning the clipped audio down) scored 43 or fewer.
+
+Not measured yet: ten minutes without a reload, any Android phone, and a person's voice through the main page on a phone.
 
 `docs/proof/` is the check to open on a real phone. On the main page, `?type=1` adds a box to type a sentence and shows the wait from the last word to the sound; `?type=only` does the same with no microphone; `?ec=0` turns echo cancellation off; `?show=paused` draws one state.
 
