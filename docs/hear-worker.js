@@ -8,6 +8,7 @@ let recognizer = null, stream = null, timing = { quietS: 0.45, restartS: 2 }, fl
 let peak = 0, quietFor = 0, flushed = false, tail = [];
 let last = '', done = 0, seen = 0, lastFlushed = '';
 let lastLoud = 0, audioS = 0, workS = 0;
+let hot = 0, words = '', vocab = null;     // the story words the recogniser leans toward, and the word pieces to spell them
 
 self.Module = {
   locateFile: (path) => 'asr/' + path,
@@ -17,17 +18,31 @@ self.Module = {
   },
   onRuntimeInitialized() {
     try {
-      recognizer = createOnlineRecognizer(self.Module, {
+      const make = (lean) => createOnlineRecognizer(self.Module, {
         featConfig: { sampleRate: 16000, featureDim: 80 },
         modelConfig: {
           transducer: { encoder: './encoder.onnx', decoder: './decoder.onnx', joiner: './joiner.onnx' },
           paraformer: { encoder: '', decoder: '' }, zipformer2Ctc: { model: '' }, nemoCtc: { model: '' }, toneCtc: { model: '' },
-          tokens: './tokens.txt', numThreads: 1, provider: 'cpu', debug: 0, modelType: '', modelingUnit: '', bpeVocab: '',
+          tokens: './tokens.txt', numThreads: 1, provider: 'cpu', debug: 0, modelType: '',
+          modelingUnit: lean ? 'bpe' : '', bpeVocab: lean ? './bpe.vocab' : '',
         },
-        decodingMethod: 'greedy_search', maxActivePaths: 4, enableEndpoint: 1,
+        decodingMethod: lean ? 'modified_beam_search' : 'greedy_search', maxActivePaths: 4, enableEndpoint: 1,
         rule1MinTrailingSilence: 2.4, rule2MinTrailingSilence: timing.restartS, rule3MinUtteranceLength: 30,
-        hotwordsFile: '', hotwordsScore: 1.5, ctcFstDecoderConfig: { graph: '', maxActive: 3000 }, ruleFsts: '', ruleFars: '',
+        hotwordsFile: '', hotwordsScore: lean ? hot : 1.5, hotwordsBuf: lean ? words : '', hotwordsBufSize: lean ? new TextEncoder().encode(words).length : 0,
+        ctcFstDecoderConfig: { graph: '', maxActive: 3000 }, ruleFsts: '', ruleFars: '',
       });
+      let leaning = false;
+      if (hot && words && vocab) {
+        try {
+          self.Module.FS_createDataFile('/', 'bpe.vocab', vocab, true, false);
+          recognizer = make(true);
+          leaning = true;
+        } catch (e) {
+          recognizer = null;     // the plain recogniser still hears
+        }
+      }
+      if (!recognizer) recognizer = make(false);
+      self.postMessage({ type: 'leaning', on: leaning });
       self.postMessage({ type: 'ready' });
     } catch (e) {
       self.postMessage({ type: 'failed', why: String(e) });
@@ -107,11 +122,16 @@ self.onmessage = ({ data }) => {
   if (data.type === 'load') {
     timing = { ...timing, ...data.timing };
     flushOn = data.flush !== false;
-    try {
-      importScripts('asr/sherpa-onnx-asr.js', 'asr/sherpa-onnx-wasm-main-asr.js');
-    } catch (e) {
-      self.postMessage({ type: 'failed', why: String(e) });
-    }
+    hot = +data.hot || 0;
+    const lists = hot ? Promise.all([fetch('hotwords.txt').then((r) => r.text()), fetch('asr/bpe.vocab').then((r) => r.arrayBuffer())])
+      .then(([w, v]) => { words = w; vocab = new Uint8Array(v); }).catch(() => {}) : Promise.resolve();
+    lists.then(() => {
+      try {
+        importScripts('asr/sherpa-onnx-asr.js', 'asr/sherpa-onnx-wasm-main-asr.js');
+      } catch (e) {
+        self.postMessage({ type: 'failed', why: String(e) });
+      }
+    });
   } else if (data.type === 'audio' && recognizer) {
     try {
       step(data.samples, data.at);

@@ -131,6 +131,25 @@ def credits(names: dict) -> str:
     return (ROOT / "tools" / "credits.html").read_text().replace("<!-- recordings -->", rows).replace("<!-- count -->", str(len(names)))
 
 
+COMMON = set("""after all and another away back came down for forth four her him his into let little off one own ran the them
+three through two under was went well five six seven eight nine ten eleven twelve half whole small tiny fast slowly took
+turned pulled pushed led drew play played fair own sound sounded people town city school dad father key pen ing ens ies ves""".split())
+
+
+def hotwords(rules: dict) -> str:
+    """The plain words in the sound rules, one a line in capitals: the recogniser leans toward these when unsure."""
+    dictionary = set(Path("/usr/share/dict/words").read_text().lower().split())
+    words = {"the end"}
+    for _, *patterns in rules["cues"]:
+        for pattern in patterns:
+            flat = re.sub(r"\\[wsbd][*+?]?|\[[^\]]*\][*+?]?|\{[^}]*\}", " ", pattern)
+            for w in re.findall(r"[a-z]+\??", flat):
+                w = w[:-2] if w.endswith("?") else w          # "hens?" names the hen
+                if len(w) >= 3 and w in dictionary and w not in COMMON:
+                    words.add(w)
+    return "".join(w.upper() + "\n" for w in sorted(words))
+
+
 def version(docs: Path) -> str:
     """What docs/version.js must say: phones keep the old page until this changes."""
     h = hashlib.sha256()
@@ -159,6 +178,7 @@ def main() -> None:
     write(ROOT / "docs" / "sounds.json", dump(names), said)
     write(ROOT / "docs" / "rules.json", dump(data), said)
     write(ROOT / "docs" / "credits.html", credits(names).encode(), said)
+    write(ROOT / "docs" / "hotwords.txt", hotwords(data).encode(), said)
     write(ROOT / "tests" / "parity.json", dump(parity(toys, story, camera)), said)
     write(ROOT / "docs" / "version.js", version(ROOT / "docs").encode(), said)
     print("\n".join(said) if said else "nothing changed")

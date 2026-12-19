@@ -116,6 +116,8 @@ function onEars(m) {
     earsReady = true;
     if (state === 'fetching' || state === 'waking') listening();     // away from the page, pause() has already closed the microphone
     if (navigator.serviceWorker?.controller) navigator.serviceWorker.controller.postMessage({ type: 'sounds', names: Object.keys(sounds) });
+  } else if (m.type === 'leaning') {
+    stage.dataset.leaning = m.on ? 'yes' : 'no';     // for the checks: is the story word list in use
   } else if (m.type === 'failed') {
     ears?.close();
     ears = null;
@@ -218,7 +220,7 @@ async function start({ again = false } = {}) {
   if (earsReady) return listening();
   if (!ears) {
     await controlled();
-    ears = loadEars({ timing, flush: ask.get('flush') !== '0', on: onEars });
+    ears = loadEars({ timing, flush: ask.get('flush') !== '0', hot: +ask.get('hot') || 0, on: onEars });
   }
 }
 

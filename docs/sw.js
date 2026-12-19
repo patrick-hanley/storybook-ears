@@ -4,7 +4,7 @@ importScripts('version.js');
 const PAGE = `page-${self.VERSION}`;
 const MODEL = 'ears-model-1';             // the same name as in app.js; change it only when docs/asr changes
 const SOUNDS = 'ears-sounds-1';           // kept from one version of the page to the next
-const FILES = ['./', 'app.css', 'app.js', 'rules.js', 'player.js', 'hear.js', 'hear-worker.js', 'mic-worklet.js', 'rules.json',
+const FILES = ['./', 'app.css', 'app.js', 'rules.js', 'player.js', 'hear.js', 'hear-worker.js', 'mic-worklet.js', 'rules.json', 'hotwords.txt',
   'sounds.json', 'version.js', 'credits.html', 'manifest.webmanifest', 'icon.svg', 'icon-180.png',
   'fonts/grenze-gotisch.woff2', 'fonts/grenze.woff2'];
 

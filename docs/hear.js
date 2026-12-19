@@ -2,11 +2,11 @@
 // Everything stays on the phone. Nothing heard is stored, logged or sent anywhere.
 
 // The recogniser in its worker. `on` gets {type: 'progress' | 'ready' | 'failed' | 'words' | 'speed', ...}.
-export function loadEars({ timing, flush = true, on }) {
+export function loadEars({ timing, flush = true, hot = 0, on }) {
   const worker = new Worker(new URL('./hear-worker.js', import.meta.url));
   worker.onmessage = ({ data }) => on(data);
   worker.onerror = (e) => on({ type: 'failed', why: e.message || 'the recogniser stopped' });
-  worker.postMessage({ type: 'load', timing, flush });
+  worker.postMessage({ type: 'load', timing, flush, hot });
   return {
     feed: (samples) => worker.postMessage({ type: 'audio', samples, at: Date.now() }, [samples.buffer]),
     fresh: () => worker.postMessage({ type: 'fresh' }),
