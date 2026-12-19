@@ -57,7 +57,28 @@ It is a 60 MB download the first time. Built with emsdk 4.0.23 and `build-wasm-s
 
 On that iPhone the page heard "what" once while the rooster crowed (about seven crows), so a sound can now and then be heard as a word.
 
-Not measured yet: ten minutes without a reload, Safari itself, any Android phone, and the wait from the last word to the sound on the main page.
+### Six whole stories through the main page (Dec 18 2026)
+
+The toys' six test stories, spoken by the Mac's voice into the page's real microphone path in a hidden Chrome on the Intel Mac (`tools/story_clips.py`, then `tools/story_check.mjs`):
+
+| Story | Expected sounds played | Extra | "The end" caught | Last word to sound, middle |
+|---|---|---|---|---|
+| Bremen | 9 of 9 | 0 | yes | 622 ms |
+| Billy Goats Gruff | 10 of 13 | 0 | yes | 624 ms |
+| Three Little Pigs | 8 of 14 | 2 | yes | 620 ms |
+| Three Bears | 10 of 13 | 0 | yes | 614 ms |
+| Henny Penny | 6 of 8 | 0 | yes | 610 ms |
+| Emperor | 3 of 4 | 0 | yes | 616 ms |
+| All | 46 of 61 | 2 | 6 of 6 | about 620 ms |
+
+The toys scored 44 of 58 on the same stories. Most of the misses are a named animal not repeated within 45 seconds, which is the toys' rule too.
+
+Two things were tried and settled here:
+
+- Quick handover at a pause (`?flush=0` turns it off): on, 0.62 s from last word to sound; off, 2.6 s. It stays on.
+- The recogniser sometimes adds words during the quiet after a pause ("laughed if", "trolluch"). The page now drops anything added while it is still quiet. Extras on three stories went from 4 to 2 with the same sounds found, bar one. The toys do not have this guard.
+
+Not measured yet: ten minutes without a reload, Safari itself, any Android phone, and a person's voice through the main page on a phone.
 
 `docs/proof/` is the check to open on a real phone. On the main page, `?type=1` adds a box to type a sentence and shows the wait from the last word to the sound; `?type=only` does the same with no microphone; `?ec=0` turns echo cancellation off; `?show=paused` draws one state.
 

@@ -6,7 +6,7 @@
 /* global importScripts, createOnlineRecognizer */
 let recognizer = null, stream = null, timing = { quietS: 0.45, restartS: 2 }, flushOn = true;
 let peak = 0, quietFor = 0, flushed = false, tail = [];
-let last = '', done = 0, lastFlushed = '';
+let last = '', done = 0, seen = 0, lastFlushed = '';
 let lastLoud = 0, audioS = 0, workS = 0;
 
 self.Module = {
@@ -73,6 +73,7 @@ function step(x, at) {
       stream.acceptWaveform(16000, pad(x));
     }
   } else {
+    if (flushed) done = seen;           // whatever the recogniser added in the quiet was not speech ("laughed if", live Dec 18)
     quietFor = 0;
     flushed = false;
     lastLoud = at;
@@ -84,8 +85,10 @@ function step(x, at) {
   // comma it lost the clause after it.
   const part = text.slice(done), final = end || flush;
   const stale = text === lastFlushed;
+  const idle = flushed && !flush;       // still quiet after the words were handed over: nothing new is the reader's
+  seen = end ? 0 : text.length;
   if (flush) lastFlushed = text;
-  if (part.trim() && !stale && (final || text !== last)) {
+  if (!idle && part.trim() && !stale && (final || text !== last)) {
     last = text;
     self.postMessage({ type: 'words', text: part.trim(), final, sinceSpeechMs: final ? Date.now() - lastLoud : null, by: end ? 'recogniser' : 'quiet' });
   }
@@ -117,7 +120,7 @@ self.onmessage = ({ data }) => {
     }
   } else if (data.type === 'fresh' && recognizer) {
     if (stream) recognizer.reset(stream);
-    peak = quietFor = done = 0;
+    peak = quietFor = done = seen = 0;
     flushed = false;
     tail = [];
     last = lastFlushed = '';
