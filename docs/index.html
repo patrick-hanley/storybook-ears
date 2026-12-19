@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Storybook Ears</title>
+  <meta name="description" content="Read a story aloud and your phone adds the sounds. Your voice stays on the phone.">
+  <meta name="theme-color" content="#2a2347">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="preload" href="fonts/grenze-gotisch.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header>
+    <h1>Storybook Ears</h1>
+  </header>
+
+  <main id="stage" data-state="ready">
+    <div class="moon" aria-hidden="true">
+      <span class="glow"></span>
+      <svg viewBox="0 0 200 200" focusable="false">
+        <circle class="disc" cx="100" cy="100" r="96"/>
+        <g class="seas">
+          <ellipse cx="68" cy="70" rx="30" ry="22" transform="rotate(-24 68 70)"/>
+          <ellipse cx="118" cy="52" rx="17" ry="11" transform="rotate(14 118 52)"/>
+          <ellipse cx="128" cy="112" rx="26" ry="34" transform="rotate(18 128 112)"/>
+          <ellipse cx="74" cy="134" rx="15" ry="10" transform="rotate(-10 74 134)"/>
+          <circle cx="150" cy="70" r="6"/>
+          <circle cx="96" cy="162" r="7"/>
+        </g>
+      </svg>
+    </div>
+
+    <p id="say" class="say" role="status" aria-live="polite">Read me a story</p>
+    <p id="more" class="more">Read aloud and I will add the sounds.</p>
+    <p id="heard" class="heard" aria-hidden="true"></p>
+
+    <form id="typed" class="typed" hidden>
+      <label for="line">Type a sentence instead of reading it</label>
+      <div class="row">
+        <input id="line" type="text" autocomplete="off" autocapitalize="sentences" enterkeyhint="send">
+        <button type="submit">Hear it</button>
+      </div>
+      <p id="lag" class="lag">No sounds timed yet.</p>
+    </form>
+
+    <div class="acts">
+      <button id="go" class="cloth" type="button"><span id="golabel">Start listening</span></button>
+      <button id="other" class="text-action" type="button" hidden></button>
+    </div>
+  </main>
+
+  <footer>
+    <p>Your voice stays on this phone. <a href="credits.html">The recordings</a></p>
+  </footer>
+
+  <noscript><p class="more">Storybook Ears needs JavaScript to listen.</p></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

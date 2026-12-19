@@ -53,4 +53,14 @@ It is a 60 MB download the first time. Built with emsdk 4.0.23 and `build-wasm-s
 |---|---|---|
 | Intel Mac, Chrome, Dec 18 2026 | 0.13 | One spoken clip of 11 s; "swim in the deep pond in the meadow" played the splash and the grass |
 
-Phones: `docs/proof/` is the check to open on a real phone. No phone has been measured yet.
+| iPhone, iOS 27.2.1, Chrome (WebKit), Dec 18 2026 | 0.13 | Check page for 2.3 minutes, 11 sentences. Last word to words: 579 ms in the middle. Rooster loud and clean from the loudspeaker, heard with the silent switch on, screen stayed on, no reload. Echo cancellation on, sound mode left alone. |
+
+On that iPhone the page heard "what" once while the rooster crowed (about seven crows), so a sound can now and then be heard as a word.
+
+Not measured yet: ten minutes without a reload, Safari itself, any Android phone, and the wait from the last word to the sound on the main page.
+
+`docs/proof/` is the check to open on a real phone. On the main page, `?type=1` adds a box to type a sentence and shows the wait from the last word to the sound; `?type=only` does the same with no microphone; `?ec=0` turns echo cancellation off; `?show=paused` draws one state.
+
+## Working with no connection
+
+`docs/sw.js` keeps the page, the listening model and every sound on the phone after the first visit. It reads `docs/version.js`, which `tools/sync.py` rewrites, so run the sync after changing anything in `docs/` or phones keep the old page.
