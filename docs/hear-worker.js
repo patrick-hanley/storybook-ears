@@ -8,6 +8,8 @@ let recognizer = null, stream = null, timing = { quietS: 0.45, restartS: 2 }, fl
 let peak = 0, quietFor = 0, flushed = false, tail = [];
 let last = '', done = 0, seen = 0, lastFlushed = '';
 let lastLoud = 0, audioS = 0, workS = 0;
+const LOUD = 0.01;
+let lastText = '';
 let hot = 0, words = '', vocab = null;     // the story words the recogniser leans toward, and the word pieces to spell them
 
 self.Module = {
@@ -80,7 +82,9 @@ function step(x, at) {
   let flush = false;
   const r = rms(x);
   peak = Math.max(peak * 0.999, r);
-  if (r < Math.max(0.0025, 0.12 * peak)) {
+  // Quiet is well under the loudest speech so far, but never above LOUD: a phone turns its own microphone up and down,
+  // so one sentence arrives at 0.5 and the next at 0.03 (iPhone, Dec 19), and the soft one is still speech.
+  if (r < Math.max(0.0025, Math.min(LOUD, 0.12 * peak))) {
     quietFor += x.length / 16000;
     tail = [...tail.slice(-14), x];
     if (flushOn && quietFor >= timing.quietS && !flushed) {
@@ -88,7 +92,8 @@ function step(x, at) {
       stream.acceptWaveform(16000, pad(x));
     }
   } else {
-    if (flushed) done = seen;           // whatever the recogniser added in the quiet was not speech ("laughed if", live Dec 18)
+    // A word or two the recogniser added in the quiet was not speech ("laughed if", live Dec 18). More than that was.
+    if (flushed && lastText.slice(done, seen).trim().split(/\s+/).length <= 2) done = seen;
     quietFor = 0;
     flushed = false;
     lastLoud = at;
@@ -102,6 +107,7 @@ function step(x, at) {
   const stale = text === lastFlushed;
   const idle = flushed && !flush;       // still quiet after the words were handed over: nothing new is the reader's
   seen = end ? 0 : text.length;
+  lastText = end ? '' : text;
   if (flush) lastFlushed = text;
   if (!idle && part.trim() && !stale && (final || text !== last)) {
     last = text;
@@ -143,7 +149,7 @@ self.onmessage = ({ data }) => {
     peak = quietFor = done = seen = 0;
     flushed = false;
     tail = [];
-    last = lastFlushed = '';
+    last = lastFlushed = lastText = '';
   } else if (data.type === 'speed') {
     self.postMessage({ type: 'speed', audioS, workS });
   }

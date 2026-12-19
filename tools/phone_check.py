@@ -22,7 +22,7 @@ WATCH = """window.__log = []; window.__t0 = performance.now(); window.__state = 
   1"""
 SHOWS = """JSON.stringify({ state: document.getElementById('stage')?.dataset.state, say: document.getElementById('say')?.textContent,
   more: document.getElementById('more')?.textContent, lag: document.getElementById('lag')?.textContent, url: location.href,
-  watching: !!window.__log, seen: document.visibilityState })"""
+  watching: !!window.__log, leaning: document.getElementById('stage')?.dataset.leaning, seen: document.visibilityState })"""
 
 
 @asynccontextmanager
@@ -103,7 +103,7 @@ async def main(base, clips, name, query=''):
     ended = next((e for e in log if e.get('state') and e['state'] != 'listening'), None)
     print(f"RESULT {name}: {hit} of {want} expected, {extra} extra, ended: "
           + (f"{ended['state']} at {ended['t']:.1f} s (clip \"The end.\" at {marks[-1]['end']:.1f})" if ended else 'never')
-          + f" | {end['lag']} | now {end['state']}")
+          + f" | {end['lag']} | now {end['state']} | word list {end.get('leaning') or 'no'}")
 
 
 asyncio.run(main(*sys.argv[1:]))
