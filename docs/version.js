@@ -1,1 +1,1 @@
-self.VERSION = "6c29590b7ddb";
+self.VERSION = "8edd4a8d6370";

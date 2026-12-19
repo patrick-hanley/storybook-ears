@@ -87,8 +87,12 @@ function sounded(name, recording) {
 }
 
 // One sentence, as the reader paused. `sinceMs` is how long ago their last word was, when that is known.
+const END_WAIT_MS = 2500;     // how long nothing may follow "at the end" before it was the end
+let ending = null;
+
 function sentence(text, sinceMs) {
   lastWords = Date.now();
+  clearTimeout(ending);
   if (rules.isStop(text)) {
     stop('stopped');
     return [];
@@ -97,6 +101,7 @@ function sentence(text, sinceMs) {
   const names = player.heard(text);
   if (!names.length) pending = null;
   if (rules.isEnd(text)) stop('end');
+  else if (rules.mightEnd(text)) ending = setTimeout(() => state === 'listening' && stop('end'), END_WAIT_MS);
   return names;
 }
 
@@ -127,6 +132,7 @@ function onEars(m) {
     cannotHear();
   } else if (m.type === 'words' && state === 'listening') {
     lastWords = Date.now();
+    clearTimeout(ending);
     heard.textContent = m.text;
     if (m.final) sentence(m.text, m.sinceSpeechMs);
   }
@@ -147,6 +153,7 @@ function level(samples) {
 
 function hush() {
   clearInterval(idleTimer);
+  clearTimeout(ending);
   if (audio) audio.deaf();
   if (dictation) {
     const d = dictation;

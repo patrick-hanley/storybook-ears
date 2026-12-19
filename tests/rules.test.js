@@ -23,6 +23,11 @@ test('"the end" and "stop" are heard as the toys hear them', () => {
   assert.ok(parity.says.some((s) => s.end) && parity.says.some((s) => s.stop));
 });
 
+test('"at the end" alone might be the end, and only that', () => {
+  for (const text of ['at the end', 'At the end.']) assert.ok(rules.mightEnd(text) && !rules.isEnd(text), text);
+  for (const text of ['the end', 'at the end of the lane', 'he sat at the end', 'the dog barked']) assert.ok(!rules.mightEnd(text), text);
+});
+
 test('recordings of one sound take turns, and the troll borrows the dinosaur', () => {
   for (const { name, n, have, want } of parity.turns) assert.equal(rules.variant(name, n, new Set(have)), want, `${name} ${n}`);
 });

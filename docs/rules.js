@@ -101,11 +101,18 @@ export function makeRules(data) {
     return END_ALONE.test(t) && !data.endAloneNot.includes(t.split(' ')[0]);
   }
 
+  // "At the end." on its own: the toys take that for the story going on ("at the end of the lane"), but a phone across the
+  // room hears a plain "The end." this way (iPhone, Dec 19). The page ends only if nothing follows it.
+  function mightEnd(text) {
+    const t = norm(text), words = t.split(' ');
+    return !isEnd(text) && words.length === 3 && END_ALONE.test(t) && data.endAloneNot.includes(words[0]);
+  }
+
   // "Stop!" is the reader talking to the page; '"Stop!" cried the wolf' and "the bus stop" are the story.
   function isStop(text) {
     const t = norm(text), words = t ? t.split(' ').length : 0;
     return words > 0 && words <= data.commandMaxWords && !REPORTED.test(t) && words <= data.stopMaxWords && STOP.test(t) && !STOP_NOT.test(t);
   }
 
-  return { pickAll, variant, trollStory, isEnd, isStop };
+  return { pickAll, variant, trollStory, isEnd, mightEnd, isStop };
 }
