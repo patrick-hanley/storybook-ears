@@ -1,0 +1,127 @@
+// The recogniser, off the page's own thread: 16 kHz mono in, the words of each pause out.
+// This is the toys' brain/storyears.py: the recogniser shows a word about half a second late and then wants its own
+// pause on top, so when the microphone goes quiet after words, the room's quiet is fed in at once and the words so far
+// are handed over. Nothing here leaves the phone, and nothing is kept.
+
+/* global importScripts, createOnlineRecognizer */
+let recognizer = null, stream = null, timing = { quietS: 0.45, restartS: 2 }, flushOn = true;
+let peak = 0, quietFor = 0, flushed = false, tail = [];
+let last = '', done = 0, lastFlushed = '';
+let lastLoud = 0, audioS = 0, workS = 0;
+
+self.Module = {
+  locateFile: (path) => 'asr/' + path,
+  setStatus(status) {
+    const m = status.match(/\((\d+)\/(\d+)\)/);
+    if (m) self.postMessage({ type: 'progress', loaded: +m[1], total: +m[2] });
+  },
+  onRuntimeInitialized() {
+    try {
+      recognizer = createOnlineRecognizer(self.Module, {
+        featConfig: { sampleRate: 16000, featureDim: 80 },
+        modelConfig: {
+          transducer: { encoder: './encoder.onnx', decoder: './decoder.onnx', joiner: './joiner.onnx' },
+          paraformer: { encoder: '', decoder: '' }, zipformer2Ctc: { model: '' }, nemoCtc: { model: '' }, toneCtc: { model: '' },
+          tokens: './tokens.txt', numThreads: 1, provider: 'cpu', debug: 0, modelType: '', modelingUnit: '', bpeVocab: '',
+        },
+        decodingMethod: 'greedy_search', maxActivePaths: 4, enableEndpoint: 1,
+        rule1MinTrailingSilence: 2.4, rule2MinTrailingSilence: timing.restartS, rule3MinUtteranceLength: 30,
+        hotwordsFile: '', hotwordsScore: 1.5, ctcFstDecoderConfig: { graph: '', maxActive: 3000 }, ruleFsts: '', ruleFars: '',
+      });
+      self.postMessage({ type: 'ready' });
+    } catch (e) {
+      self.postMessage({ type: 'failed', why: String(e) });
+    }
+  },
+};
+
+const rms = (x) => {
+  let s = 0;
+  for (let i = 0; i < x.length; i++) s += x[i] * x[i];
+  return x.length ? Math.sqrt(s / x.length) : 0;
+};
+
+// What is fed in when the microphone goes quiet: the room's own quiet from the last moments, repeated. Pure zeros are
+// nothing the model ever heard.
+function pad(x) {
+  const n = Math.round(0.8 * 16000), out = new Float32Array(n), q = tail.length ? tail : [x];
+  let at = 0;
+  while (at < n) {
+    for (const piece of q) {
+      if (at >= n) break;
+      const take = Math.min(piece.length, n - at);
+      out.set(piece.subarray(0, take), at);
+      at += take;
+    }
+    if (!q.some((p) => p.length)) break;
+  }
+  return out;
+}
+
+function step(x, at) {
+  const began = performance.now();
+  if (!stream) stream = recognizer.createStream();
+  stream.acceptWaveform(16000, x);
+  let flush = false;
+  const r = rms(x);
+  peak = Math.max(peak * 0.999, r);
+  if (r < Math.max(0.0025, 0.12 * peak)) {
+    quietFor += x.length / 16000;
+    tail = [...tail.slice(-14), x];
+    if (flushOn && quietFor >= timing.quietS && !flushed) {
+      flushed = flush = true;
+      stream.acceptWaveform(16000, pad(x));
+    }
+  } else {
+    quietFor = 0;
+    flushed = false;
+    lastLoud = at;
+  }
+  while (recognizer.isReady(stream)) recognizer.decode(stream);
+  const text = recognizer.getResult(stream).text.toLowerCase();
+  const end = recognizer.isEndpoint(stream);
+  // A short pause hands over the words since the last pause, but the recogniser keeps its stream: restarted at every
+  // comma it lost the clause after it.
+  const part = text.slice(done), final = end || flush;
+  const stale = text === lastFlushed;
+  if (flush) lastFlushed = text;
+  if (part.trim() && !stale && (final || text !== last)) {
+    last = text;
+    self.postMessage({ type: 'words', text: part.trim(), final, sinceSpeechMs: final ? Date.now() - lastLoud : null, by: end ? 'recogniser' : 'quiet' });
+  }
+  if (flush) done = end ? text.length : text.lastIndexOf(' ') + 1;     // the last word may still grow ("bark" -> "barked")
+  if (end) {
+    recognizer.reset(stream);
+    last = '';
+    done = 0;
+    lastFlushed = '';
+  }
+  audioS += x.length / 16000;
+  workS += (performance.now() - began) / 1000;
+}
+
+self.onmessage = ({ data }) => {
+  if (data.type === 'load') {
+    timing = { ...timing, ...data.timing };
+    flushOn = data.flush !== false;
+    try {
+      importScripts('asr/sherpa-onnx-asr.js', 'asr/sherpa-onnx-wasm-main-asr.js');
+    } catch (e) {
+      self.postMessage({ type: 'failed', why: String(e) });
+    }
+  } else if (data.type === 'audio' && recognizer) {
+    try {
+      step(data.samples, data.at);
+    } catch (e) {
+      self.postMessage({ type: 'failed', why: String(e) });
+    }
+  } else if (data.type === 'fresh' && recognizer) {
+    if (stream) recognizer.reset(stream);
+    peak = quietFor = done = 0;
+    flushed = false;
+    tail = [];
+    last = lastFlushed = '';
+  } else if (data.type === 'speed') {
+    self.postMessage({ type: 'speed', audioS, workS });
+  }
+};

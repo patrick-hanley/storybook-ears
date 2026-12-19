@@ -89,7 +89,7 @@ def rules(story, camera, config) -> dict:
         "timing": {"repeatS": config.STORY_REPEAT_S, "mentionRepeatS": config.STORY_MENTION_REPEAT_S, "joinS": config.STORY_JOIN_S,
                    "cutAfterS": config.STORY_CUT_AFTER_S, "soundMaxS": config.STORY_SOUND_MAX_S, "fadeS": config.STORY_FADE_S,
                    "most": config.STORY_CHORUS_MAX, "severalS": config.STORY_CHORUS_S, "twiceUnderS": config.STORY_TWICE_UNDER_S,
-                   "pauseMs": config.STORY_END_SILENCE_MS, "idleS": config.STORY_IDLE_S},
+                   "quietS": config.STORY_EARS_QUIET_S, "restartS": config.STORY_EARS_PAUSE_S, "idleS": config.STORY_IDLE_S},
     }
 
 

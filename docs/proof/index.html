@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Storybook Ears: phone check</title>
+<style>
+  body { font: 17px/1.45 system-ui, sans-serif; margin: 0; padding: 16px; max-width: 40rem; color: #1d1736; background: #fff8e6; }
+  h1 { font-size: 1.3rem; margin: 0 0 8px; }
+  button, select { font: inherit; padding: 12px 16px; margin: 4px 4px 4px 0; border-radius: 8px; border: 2px solid #1d1736; background: #fff; color: inherit; }
+  button.go { background: #1d1736; color: #fff; font-weight: 600; }
+  label { display: block; margin: 6px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  td { border-top: 1px solid #c9bfa0; padding: 6px 4px; vertical-align: top; }
+  td:first-child { width: 55%; }
+  #heard { min-height: 3em; background: #fff; padding: 8px; border-radius: 8px; }
+  .warn { background: #ffd77a; padding: 8px; border-radius: 8px; }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<h1>Storybook Ears: phone check</h1>
+<p>This measures whether this phone can listen by itself and play sounds at the same time. Nothing you say leaves the phone.</p>
+<p id="reloaded" class="warn" hidden>The page was reloaded while it was listening last time. If you did not do that, the phone ran out of memory.</p>
+
+<label><input type="checkbox" id="ec" checked> Echo cancellation</label>
+<label><input type="checkbox" id="flush" checked> Hand words over as soon as it goes quiet</label>
+<label>Sound mode <select id="session"><option value="">leave alone</option><option>play-and-record</option><option>playback</option><option>ambient</option></select></label>
+<button class="go" id="start">Start the check</button>
+<button id="stop" hidden>Stop</button>
+
+<p id="status">Not started.</p>
+<p><strong>Read aloud for ten minutes</strong>, a sentence at a time, with pauses. A rooster crows every 20 seconds.</p>
+<div id="heard"></div>
+
+<table>
+  <tr><td>Phone</td><td id="ua"></td></tr>
+  <tr><td>Minutes listening</td><td id="mins">0</td></tr>
+  <tr><td>Speed (under 0.7 passes; 1.0 is as slow as speech)</td><td id="rtf">-</td></tr>
+  <tr><td>Last word to words handed over, median ms (under 750 passes)</td><td id="lag">-</td></tr>
+  <tr><td>Sentences heard</td><td id="n">0</td></tr>
+  <tr><td>Words heard while the rooster crowed</td><td id="leak">-</td></tr>
+  <tr><td>Microphone settings in use</td><td id="mic">-</td></tr>
+  <tr><td>Sound output state</td><td id="ctx">-</td></tr>
+</table>
+
+<p><strong>Three questions</strong> (tap an answer each):</p>
+<p>Is the rooster loud and clean, from the loudspeaker? <button data-q="clean" data-a="yes">Yes</button><button data-q="clean" data-a="quiet or earpiece">Quiet</button><button data-q="clean" data-a="crackles">Crackles</button></p>
+<p>With the silent switch ON, do you still hear it? <button data-q="silent" data-a="yes">Yes</button><button data-q="silent" data-a="no">No</button></p>
+<p>Did the screen stay on by itself? <button data-q="awake" data-a="yes">Yes</button><button data-q="awake" data-a="no">No</button></p>
+
+<button class="go" id="copy">Copy the results</button>
+<pre id="results" style="white-space: pre-wrap; font-size: 13px;"></pre>
+<script type="module" src="proof.js"></script>
+</body>
+</html>

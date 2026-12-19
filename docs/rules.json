@@ -544,7 +544,8 @@
   "most": 4,
   "severalS": 1.3,
   "twiceUnderS": 0.7,
-  "pauseMs": 600,
+  "quietS": 0.45,
+  "restartS": 2.0,
   "idleS": 60.0
  }
 }
