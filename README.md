@@ -78,7 +78,31 @@ Two things were tried and settled here:
 - Quick handover at a pause (`?flush=0` turns it off): on, 0.62 s from last word to sound; off, 2.6 s. It stays on.
 - The recogniser sometimes adds words during the quiet after a pause ("laughed if", "trolluch"). The page now drops anything added while it is still quiet. Extras on three stories went from 4 to 2 with the same sounds found, bar one. The toys do not have this guard.
 
-Not measured yet: ten minutes without a reload, Safari itself, any Android phone, and a person's voice through the main page on a phone.
+### The same six stories on a real iPhone (Dec 19 2026)
+
+An iPhone on iOS 27.2.1 in Safari, on a USB cable. The Mac taps Start through Safari's Web Inspector, reads each story aloud from its own speakers, and reads back what the page heard and played (`tools/phone_check.py`, which needs `pip install pymobiledevice3`; on the phone, Safari's Web Inspector on and its Microphone setting on Allow). So this is the Mac's voice crossing a room into the phone's own microphone.
+
+| Story | Expected sounds played | Extra | "The end" caught | Last word to sound, middle |
+|---|---|---|---|---|
+| Bremen | 8 of 9 | 0 | yes | 600 ms |
+| Billy Goats Gruff | 9 of 13 | 0 | yes | 606 ms |
+| Three Little Pigs | 8 of 14 | 1 | yes | 611 ms |
+| Three Bears | 9 of 13 | 0 | yes | 609 ms |
+| Henny Penny | 3 of 8 | 2 | yes | 605 ms |
+| Emperor | 3 of 4 | 0 | yes | 600 ms |
+| All | 40 of 61 | 3 | 6 of 6 | about 605 ms |
+
+The first pass on the phone gave 39 of 61 with "The end" caught 4 of 6. One story read twice differs by a sound or two, so only the endings are a clear gain. What the phone showed and what changed:
+
+- The phone turns its own microphone up and down: one sentence arrives at 0.5 and the next at 0.03. The page judged quiet against the loudest speech so far, took the soft sentence for silence and dropped its words. Quiet is now never set above 0.01, and only a word or two added in the quiet is dropped as junk.
+- The phone's own sounds barely reach its microphone (0.015 at most with echo cancellation on), so they are not what it mishears.
+- "The end." was heard as "at the end", which the toys' rule takes for the story going on. On the page a lone "at the end" ends the story if nothing follows for 2.5 seconds.
+- Tried and left off: leaning the recogniser toward the 317 plain words in the sound rules (`?hot=2`). Three stories, same sitting: 20 of 35 with it and 3 extra, 19 of 35 without and 1 extra.
+- Tried: the Mac at 30 instead of 54 volume. No better (9 of 21 against 12 of 21 on two stories), so loudness is not the cause.
+
+What is left is the small model mishearing the Mac voice's made-up names across a room ("Henny Penny" as "hanny penny", "Turkey Lurkey" as "hercular colonel", "rooster" as "bruces"), and the toys' own repeat rules.
+
+Not measured yet: ten minutes without a reload, any Android phone, and a person's voice through the main page on a phone.
 
 `docs/proof/` is the check to open on a real phone. On the main page, `?type=1` adds a box to type a sentence and shows the wait from the last word to the sound; `?type=only` does the same with no microphone; `?ec=0` turns echo cancellation off; `?show=paused` draws one state.
 
