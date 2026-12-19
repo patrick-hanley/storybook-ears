@@ -22,9 +22,9 @@ const STATES = {
   listening: { say: 'Listening', more: 'No sound? Turn the volume up.', go: 'Stop' },
   paused: { say: 'Paused', more: 'I stop listening when the phone goes to something else.', go: 'Carry on', wide: true },
   silent: { say: 'Sound is off', more: 'The phone stopped my sound. Tap to turn it back on.', go: 'Turn the sound on', wide: true },
-  refused: { say: 'Microphone is off', more: 'The microphone is turned off for this page. Turn it on in the browser’s settings for this site, then try again.', go: 'Try again' },
-  nomic: { say: 'No microphone', more: 'I could not find a microphone on this phone.', go: 'Try again' },
-  offline: { say: 'No connection', more: `The first visit has to fetch ${MODEL_MB} MB. After that I work with no connection.`, go: 'Try again' },
+  refused: { say: 'Microphone is off', more: 'The microphone is turned off for this page. Turn it on in the browser’s settings for this site, then try again.', go: 'Start again' },
+  nomic: { say: 'No microphone', more: 'I could not find a microphone on this phone.', go: 'Start again' },
+  offline: { say: 'No connection', more: `The first visit has to fetch ${MODEL_MB} MB. After that I work with no connection.`, go: 'Start again' },
   offer: { say: 'No ears here', more: 'This browser cannot listen by itself. It can use the phone’s dictation instead. Your voice then goes to Apple or Google, who make the dictation.', go: 'Use dictation', other: 'No, keep my voice here' },
   declined: { say: 'Not listening', more: 'Nothing was sent anywhere. On an iPhone with iOS 16.4 or later, or in Chrome on Android, I can listen by myself.', other: 'Use dictation after all' },
   cannot: { say: 'No ears here', more: 'This browser cannot listen. Try Safari on an iPhone with iOS 16.4 or later, or Chrome on Android.' },
@@ -55,7 +55,7 @@ function show(name, moreText) {
   other.hidden = !s.other;
   other.textContent = s.other || '';
   $('promise').textContent = name === 'offer' || dictation ? AWAY : HERE;
-  $('recordings').hidden = OPEN.includes(name);
+  $('recordings').hidden = OPEN.includes(name) || name === 'offer';
   if (name !== 'listening') {
     heard.textContent = '';
     stage.style.setProperty('--level', 0);

@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-18T00:00:00Z",
+  "title": "Design System: Storybook Ears",
+  "extensions": {
+    "colorMeta": {
+      "lamp": {
+        "role": "primary",
+        "displayName": "Lamp Yellow",
+        "canonical": "#ffd77a",
+        "tonalRamp": [
+          "oklch(20% 0.04 88)",
+          "oklch(32% 0.07 88)",
+          "oklch(45% 0.09 88)",
+          "oklch(58% 0.11 88)",
+          "oklch(70% 0.13 88)",
+          "oklch(80% 0.13 88)",
+          "oklch(89% 0.12 88)",
+          "oklch(95% 0.06 88)"
+        ]
+      },
+      "cloth": {
+        "role": "secondary",
+        "displayName": "Book Cloth Red",
+        "canonical": "#8a2f16",
+        "tonalRamp": [
+          "oklch(18% 0.05 38)",
+          "oklch(28% 0.09 38)",
+          "oklch(36% 0.12 38)",
+          "oklch(43% 0.13 38)",
+          "oklch(55% 0.13 38)",
+          "oklch(68% 0.11 38)",
+          "oklch(82% 0.07 38)",
+          "oklch(94% 0.03 38)"
+        ]
+      },
+      "cloth-lit": {
+        "role": "secondary",
+        "displayName": "Lit Cloth",
+        "canonical": "#a8431f",
+        "tonalRamp": [
+          "oklch(18% 0.05 42)",
+          "oklch(29% 0.09 42)",
+          "oklch(40% 0.12 42)",
+          "oklch(51% 0.14 42)",
+          "oklch(62% 0.13 42)",
+          "oklch(73% 0.10 42)",
+          "oklch(85% 0.06 42)",
+          "oklch(95% 0.02 42)"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Night Violet",
+        "canonical": "#2a2347",
+        "tonalRamp": [
+          "oklch(15% 0.04 290)",
+          "oklch(22% 0.06 290)",
+          "oklch(28% 0.07 290)",
+          "oklch(40% 0.08 290)",
+          "oklch(54% 0.08 290)",
+          "oklch(68% 0.07 290)",
+          "oklch(82% 0.05 290)",
+          "oklch(95% 0.02 290)"
+        ]
+      },
+      "deep": {
+        "role": "neutral",
+        "displayName": "Deep Violet",
+        "canonical": "#1d1736",
+        "tonalRamp": [
+          "oklch(14% 0.04 290)",
+          "oklch(22% 0.06 290)",
+          "oklch(32% 0.07 290)",
+          "oklch(44% 0.08 290)",
+          "oklch(57% 0.08 290)",
+          "oklch(70% 0.06 290)",
+          "oklch(83% 0.04 290)",
+          "oklch(95% 0.02 290)"
+        ]
+      },
+      "moon": {
+        "role": "neutral",
+        "displayName": "Moon White",
+        "canonical": "#e4ebf6",
+        "tonalRamp": [
+          "oklch(16% 0.02 255)",
+          "oklch(30% 0.03 255)",
+          "oklch(45% 0.03 255)",
+          "oklch(60% 0.03 255)",
+          "oklch(74% 0.03 255)",
+          "oklch(85% 0.02 255)",
+          "oklch(93% 0.017 255)",
+          "oklch(97% 0.008 255)"
+        ]
+      },
+      "pale": {
+        "role": "neutral",
+        "displayName": "Pale Lilac",
+        "canonical": "#d8d0ea",
+        "tonalRamp": [
+          "oklch(16% 0.03 300)",
+          "oklch(30% 0.05 300)",
+          "oklch(45% 0.06 300)",
+          "oklch(60% 0.06 300)",
+          "oklch(74% 0.05 300)",
+          "oklch(87% 0.04 300)",
+          "oklch(92% 0.025 300)",
+          "oklch(96% 0.012 300)"
+        ]
+      },
+      "lilac": {
+        "role": "neutral",
+        "displayName": "Lilac",
+        "canonical": "#c3b9de",
+        "tonalRamp": [
+          "oklch(16% 0.03 295)",
+          "oklch(30% 0.06 295)",
+          "oklch(44% 0.07 295)",
+          "oklch(58% 0.08 295)",
+          "oklch(70% 0.07 295)",
+          "oklch(80% 0.06 295)",
+          "oklch(89% 0.035 295)",
+          "oklch(95% 0.015 295)"
+        ]
+      },
+      "cream": {
+        "role": "neutral",
+        "displayName": "Cream",
+        "canonical": "#fff3d6",
+        "tonalRamp": [
+          "oklch(18% 0.02 88)",
+          "oklch(32% 0.04 88)",
+          "oklch(48% 0.05 88)",
+          "oklch(63% 0.06 88)",
+          "oklch(77% 0.06 88)",
+          "oklch(88% 0.05 88)",
+          "oklch(96.5% 0.04 88)",
+          "oklch(98.5% 0.015 88)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The page's line, one per state. Balanced, held to 9em wide."
+      },
+      "sound-name": {
+        "displayName": "Sound name",
+        "purpose": "The name of a sound while it plays, in cream."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "The heading of the recordings page."
+      },
+      "cloth-label": {
+        "displayName": "Cloth label",
+        "purpose": "The command on the cloth strip."
+      },
+      "heard-line": {
+        "displayName": "Heard line",
+        "purpose": "The words just heard, in lilac, two lines at most."
+      },
+      "name": {
+        "displayName": "Name",
+        "purpose": "\"Storybook Ears\", small, at the top left."
+      },
+      "count": {
+        "displayName": "Count",
+        "purpose": "Megabytes fetched, on the cloth while it is busy. Tabular figures."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "The sentence of explanation under the line, held to 24em."
+      },
+      "text-action": {
+        "displayName": "Text action",
+        "purpose": "The second choice under the cloth, and the check mode button."
+      },
+      "aside": {
+        "displayName": "Aside",
+        "purpose": "The footer promise, field labels, timings and credit rows."
+      }
+    },
+    "shadows": [
+      {
+        "name": "cloth",
+        "value": "0 6px 14px -4px rgba(14,8,30,.6)",
+        "purpose": "One soft fall under the cloth strip, the only shadow on the page."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "The one settling curve for state changes."
+      },
+      {
+        "name": "glow-follow",
+        "value": "opacity .18s linear, transform .18s linear",
+        "purpose": "The glow following the loudness of the reader's voice (--level, 0 to 1)."
+      },
+      {
+        "name": "swell",
+        "value": "1.1s cubic-bezier(.16,1,.3,1): scale .7 to 1, opacity 1 to .55",
+        "purpose": "The glow swelling once when a sound plays."
+      },
+      {
+        "name": "land",
+        "value": ".45s cubic-bezier(.16,1,.3,1): from scale .72, opacity 0, blur 8px",
+        "purpose": "A sound's name arriving in place of the page's line."
+      },
+      {
+        "name": "moon-wake",
+        "value": "fill .5s cubic-bezier(.16,1,.3,1)",
+        "purpose": "The disc brightening or dimming between states."
+      },
+      {
+        "name": "cloth-press",
+        "value": "transform .35s cubic-bezier(.16,1,.3,1), filter .35s cubic-bezier(.16,1,.3,1)",
+        "purpose": "The cloth lifting on hover and sinking when pressed."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "short",
+        "value": "(max-height: 560px)"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Cloth Strip",
+      "kind": "button",
+      "refersTo": "cloth",
+      "description": "The single main action of a state: start, stop, carry on, try again.",
+      "html": "<button class=\"ds-cloth\" type=\"button\">Start listening</button>",
+      "css": ".ds-cloth { width: 100%; max-width: 30rem; min-height: 5.25rem; padding: .62em 1.15em .72em; border: 0; cursor: pointer; font: 700 clamp(1.7rem, 7.4vw, 2.1rem)/1 \"Grenze Gotisch\", serif; color: var(--cream, #fff3d6); background: var(--cloth, #8a2f16); border-radius: 14px 5px 16px 6px / 6px 15px 5px 13px; rotate: -.6deg; box-shadow: 0 6px 14px -4px rgba(14,8,30,.6); transition: transform .35s cubic-bezier(.16,1,.3,1), filter .35s cubic-bezier(.16,1,.3,1); } .ds-cloth:hover { filter: brightness(1.14); transform: translateY(-2px); } .ds-cloth:active { filter: brightness(.92); transform: translateY(2px); } .ds-cloth:focus-visible { outline: 3px solid var(--lamp, #ffd77a); outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-cloth { transition: none; } .ds-cloth:hover, .ds-cloth:active { transform: none; } }"
+    },
+    {
+      "name": "Cloth Strip, fetching",
+      "kind": "button",
+      "refersTo": "cloth-fetching",
+      "description": "The strip while the listening model downloads: a count in plain Grenze, with lit cloth filling from the left.",
+      "html": "<button class=\"ds-cloth-fetching\" type=\"button\" disabled style=\"--done:.4\">24 of 60 MB</button>",
+      "css": ".ds-cloth-fetching { width: 100%; max-width: 30rem; min-height: 5.25rem; padding: .62em 1.15em .72em; border: 0; cursor: progress; font: 600 1.45rem/1 Grenze, serif; font-variant-numeric: tabular-nums; color: var(--cream, #fff3d6); background: linear-gradient(90deg, var(--cloth-lit, #a8431f) calc(var(--done, 0) * 100%), var(--cloth, #8a2f16) calc(var(--done, 0) * 100%)); border-radius: 14px 5px 16px 6px / 6px 15px 5px 13px; rotate: -.6deg; box-shadow: 0 6px 14px -4px rgba(14,8,30,.6); }"
+    },
+    {
+      "name": "Text Action",
+      "kind": "button",
+      "refersTo": "text-action",
+      "description": "The second choice under the cloth, when a state has a real alternative.",
+      "html": "<button class=\"ds-text-action\" type=\"button\">No, keep my voice here</button>",
+      "css": ".ds-text-action { font: 600 1.25rem/1.2 Grenze, serif; color: var(--moon, #e4ebf6); background: none; border: 0; cursor: pointer; padding: .85em .6em; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; } .ds-text-action:hover { color: var(--lamp, #ffd77a); } .ds-text-action:focus-visible { outline: 3px solid var(--lamp, #ffd77a); outline-offset: 3px; }"
+    },
+    {
+      "name": "The Moon",
+      "kind": "custom",
+      "refersTo": "moon",
+      "description": "The page's one picture. Shown listening, with its light at a middling voice level. Asleep it is dimmer and has no glow.",
+      "html": "<div class=\"ds-moon\" style=\"--lit:1; --level:.6\"><span class=\"ds-moon-glow\"></span><svg viewBox=\"0 0 200 200\" aria-hidden=\"true\"><circle class=\"ds-moon-disc\" cx=\"100\" cy=\"100\" r=\"96\"/><g class=\"ds-moon-seas\"><ellipse cx=\"68\" cy=\"70\" rx=\"30\" ry=\"22\" transform=\"rotate(-24 68 70)\"/><ellipse cx=\"118\" cy=\"52\" rx=\"17\" ry=\"11\" transform=\"rotate(14 118 52)\"/><ellipse cx=\"128\" cy=\"112\" rx=\"26\" ry=\"34\" transform=\"rotate(18 128 112)\"/><ellipse cx=\"74\" cy=\"134\" rx=\"15\" ry=\"10\" transform=\"rotate(-10 74 134)\"/><circle cx=\"150\" cy=\"70\" r=\"6\"/><circle cx=\"96\" cy=\"162\" r=\"7\"/></g></svg></div>",
+      "css": ".ds-moon { position: relative; width: clamp(7rem, 34vw, 11rem); aspect-ratio: 1; margin: 5rem auto; } .ds-moon svg { position: relative; display: block; width: 100%; height: 100%; } .ds-moon-disc { fill: #e4ebf6; fill: color-mix(in srgb, #e4ebf6 calc(58% + 42% * var(--lit, 0)), #2a2347); transition: fill .5s cubic-bezier(.16,1,.3,1); } .ds-moon-seas { fill: #c3b9de; opacity: .55; } .ds-moon-glow { position: absolute; inset: -70%; border-radius: 50%; pointer-events: none; background: radial-gradient(closest-side, rgba(255,215,122,0) 40%, rgba(255,215,122,.62) 42%, rgba(255,215,122,.22) 62%, rgba(255,215,122,0)); opacity: calc(var(--lit, 0) * (.42 + .58 * var(--level, 0))); transform: scale(calc(.62 + .38 * var(--level, 0))); transition: opacity .18s linear, transform .18s linear; } @media (prefers-reduced-motion: reduce) { .ds-moon-glow { transform: none; opacity: calc(var(--lit, 0) * .6); transition: none; } }"
+    },
+    {
+      "name": "The Page's Line",
+      "kind": "custom",
+      "refersTo": "page-line",
+      "description": "One line in display type that names the state, with the sentence of explanation under it.",
+      "html": "<div class=\"ds-line-wrap\"><p class=\"ds-line\">Read me a story</p><p class=\"ds-line-more\">Read aloud and I will add the sounds.</p></div>",
+      "css": ".ds-line-wrap { text-align: center; display: flex; flex-direction: column; align-items: center; } .ds-line { margin: 0; font: 700 clamp(3rem, 15.5vw, 6rem)/.92 \"Grenze Gotisch\", serif; letter-spacing: -.01em; text-wrap: balance; max-width: 9em; color: var(--moon, #e4ebf6); } .ds-line-more { margin: 1rem 0 0; font: 400 1.25rem/1.45 Grenze, serif; color: var(--pale, #d8d0ea); max-width: 24em; text-wrap: pretty; }"
+    },
+    {
+      "name": "Sound Name",
+      "kind": "custom",
+      "refersTo": "sound-name",
+      "description": "The name of a sound, in cream, taking the line's place for as long as the sound plays.",
+      "html": "<p class=\"ds-sound-name\">Grass swish</p>",
+      "css": ".ds-sound-name { margin: 0 auto; text-align: center; font: 800 clamp(3.6rem, 21vw, 6rem)/.86 \"Grenze Gotisch\", serif; letter-spacing: -.01em; text-wrap: balance; max-width: 9em; color: var(--cream, #fff3d6); animation: ds-land .45s cubic-bezier(.16,1,.3,1); } @keyframes ds-land { from { transform: scale(.72); opacity: 0; filter: blur(8px); } } @media (prefers-reduced-motion: reduce) { .ds-sound-name { animation: none; } }"
+    },
+    {
+      "name": "Heard Line",
+      "kind": "custom",
+      "refersTo": "heard-line",
+      "description": "The words just heard, above the cloth while listening. Two lines at most.",
+      "html": "<p class=\"ds-heard\">The big dog barked at the garden gate</p>",
+      "css": ".ds-heard { margin: 0 auto; text-align: center; font: 500 1.45rem/1.3 \"Grenze Gotisch\", serif; color: var(--lilac, #c3b9de); max-width: 22em; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }"
+    },
+    {
+      "name": "Check Field",
+      "kind": "input",
+      "refersTo": "check-field",
+      "description": "Check mode only: type a sentence instead of reading it, then hear it.",
+      "html": "<form class=\"ds-typed\" onsubmit=\"return false\"><label for=\"ds-line-in\">Type a sentence instead of reading it</label><div class=\"ds-typed-row\"><input id=\"ds-line-in\" type=\"text\" autocomplete=\"off\"><button type=\"submit\">Hear it</button></div><p class=\"ds-lag\">No sounds timed yet.</p></form>",
+      "css": ".ds-typed { width: 100%; max-width: 30rem; text-align: left; font-family: Grenze, serif; } .ds-typed label { display: block; font-size: 1.1rem; color: var(--pale, #d8d0ea); margin-bottom: .4rem; } .ds-typed-row { display: flex; gap: .5rem; } .ds-typed input { flex: 1; min-width: 0; font: 400 1.25rem/1.2 Grenze, serif; color: var(--moon, #e4ebf6); caret-color: var(--lamp, #ffd77a); background: var(--deep, #1d1736); border: 1px solid var(--lilac, #c3b9de); border-radius: 3px 5px 4px 6px; padding: .7em .8em; } .ds-typed button { font: 600 1.25rem/1.2 Grenze, serif; color: var(--moon, #e4ebf6); background: none; cursor: pointer; border: 1px solid var(--lilac, #c3b9de); border-radius: 3px 5px 4px 6px; padding: .7em 1em; white-space: nowrap; } .ds-typed button:hover { color: var(--lamp, #ffd77a); border-color: var(--lamp, #ffd77a); } .ds-typed input:focus-visible, .ds-typed button:focus-visible { outline: 3px solid var(--lamp, #ffd77a); outline-offset: 3px; } .ds-lag { font-size: 1.1rem; color: var(--pale, #d8d0ea); margin: .5rem 0 0; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Credit Rows",
+      "kind": "custom",
+      "refersTo": "credit-row",
+      "description": "The list of recordings: title as a link, maker, and the sound it is used for.",
+      "html": "<ul class=\"ds-credits\"><li><a href=\"#\">Owl Hoot</a> by Breviceps <span>for owl, CC0 1.0</span></li><li><a href=\"#\">Rooster crow</a> by jsbarrett <span>for rooster, CC0 1.0</span></li></ul>",
+      "css": ".ds-credits { list-style: none; padding: 0; margin: 0; max-width: 44rem; font: 400 1.1rem/1.45 Grenze, serif; color: var(--pale, #d8d0ea); } .ds-credits li { padding: .65rem 0; border-top: 1px solid rgba(195,185,222,.28); } .ds-credits a { color: var(--moon, #e4ebf6); text-decoration-thickness: 1px; text-underline-offset: .2em; } .ds-credits a:hover { color: var(--lamp, #ffd77a); } .ds-credits a:focus-visible { outline: 3px solid var(--lamp, #ffd77a); outline-offset: 3px; } .ds-credits span { display: block; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Moon That Listens",
+    "overview": "The page is a night sky with one moon in it and one thing to tap. The moon is the only picture. Its lamp-yellow light is the page's way of saying \"I can hear you\": it grows and brightens with the measured loudness of the reader's voice, swells once when a sound plays, and sits still in silence. Under the moon, one line in large carved type says what is happening, and it reads from arm's length. At the bottom, one strip of red book cloth does the single thing the state allows: start, stop, carry on, try again.\n\nIt is a sibling of \"Who's That on My Bridge?\": the same violet night, the same moon white words, the same pair of Grenze Gotisch and Grenze. Where that page is made of paintings and bark, this one is made of a moon and a book cover. There are no paintings here, no bark texture and no morning section. The whole page stays in the night.\n\nThe page is quiet by design. It is used in a dim room by someone looking at a book, so nothing moves unless the reader speaks or a sound plays, the ground is dark from edge to edge, and each state shows one line, one sentence of explanation and one action.",
+    "keyCharacteristics": [
+      "One moon, drawn flat, dim when asleep and full white when listening.",
+      "Lamp yellow only as light: the moon's glow, focus, hover, the text cursor and selected text.",
+      "One strip of red book cloth as the single main action, with soft uneven corners and a slight tilt.",
+      "One line of display type per state; a sound's name takes its place, in cream, while the sound plays.",
+      "Two related typefaces: a carved one for what the page says, a plain one for explanation.",
+      "Stillness in silence. Movement is driven by the reader's voice or by a sound starting."
+    ],
+    "rules": [
+      {
+        "name": "The One Lamp Rule",
+        "body": "Yellow is light, never paint. It shows what is lit or being pointed at (the moon's glow, focus, a hovered link, the cursor, a selection) and never fills a button, a strip or a panel.",
+        "section": "colors"
+      },
+      {
+        "name": "The Cloth Is Red Rule",
+        "body": "Red belongs to the cloth strip alone. No text, line or mark elsewhere is red, so the one thing to tap is the one warm object on the page.",
+        "section": "colors"
+      },
+      {
+        "name": "The Cream Means Sound Rule",
+        "body": "On the night ground, cream is kept for the name of a sound that is playing. Every other word on the night is moon white, pale lilac or lilac.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "Grenze Gotisch is for what the page itself says or does: its name, its line, the sound's name, the words it heard, the command on the cloth. Grenze is for explaining: the sentence under the line, the promise, labels, credits, text actions, and numbers.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence Case Rule",
+        "body": "Every label is written as a person would say it: \"Start listening\", \"Carry on\", \"No, keep my voice here\". No all-caps and no tracked-out lettering; the display size is tightened slightly instead.",
+        "section": "typography"
+      },
+      {
+        "name": "The Arm's Length Rule",
+        "body": "The page's line is never smaller than 48px (38.4px on a screen 560px high or less), and a sound's name never smaller than 57.6px.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Object Rule",
+        "body": "Only the cloth strip has a shadow. Words, the moon, fields and list rows sit directly on the night.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Sound Moves Light Rule",
+        "body": "The moon's light moves because something is heard. Its size and strength are scaled by the measured loudness of the reader's voice, and it swells when a sound plays. In silence it is still, and with the microphone closed it is out.",
+        "section": "components"
+      },
+      {
+        "name": "The One Strip Rule",
+        "body": "A state has at most one cloth strip. A second choice is a text action, never a second strip.",
+        "section": "components"
+      },
+      {
+        "name": "The Quiet Rule",
+        "body": "When reduced motion is asked for, the glow keeps a fixed size and a steady strength, a playing sound shows it at full strength without the swell, the sound's name appears without landing, and the cloth does not lift or sink. Nothing is lost but the movement.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do keep the whole page in the night: night violet to deep violet, with moon white, pale lilac and lilac for words.",
+      "Do give each state one line in display type, one sentence of explanation and at most one cloth strip.",
+      "Do write the cloth's label as a short spoken command in sentence case.",
+      "Do tie any movement of the moon's light to the loudness of the voice or to a sound starting.",
+      "Do keep the line readable from arm's length: 48px or more, and a sound's name 57.6px or more.",
+      "Do use the 3px lamp yellow outline, set 3px away, for focus on everything.",
+      "Do say in the footer promise where the voice goes, in plain words, in every state."
+    ],
+    "donts": [
+      "Don't fill a button, strip or panel with lamp yellow.",
+      "Don't use book cloth red for anything but the cloth strip.",
+      "Don't put a second cloth strip in a state; use a text action.",
+      "Don't light the moon fully or show its full glow while the microphone is closed.",
+      "Don't make anything move on its own in silence. There are no loops and no idle animation.",
+      "Don't add a shadow to anything but the cloth strip.",
+      "Don't set labels in all-caps or tracked-out lettering.",
+      "Don't use cream on the night for anything but the name of a sound that is playing."
+    ]
+  }
+}

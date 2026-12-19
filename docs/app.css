@@ -36,10 +36,10 @@ main {
 .moon { position:relative; width:clamp(7rem, 34vw, 11rem); aspect-ratio:1; margin-top:clamp(1.5rem, 7svh, 4.5rem); flex:none; }
 .moon svg { position:relative; display:block; width:100%; height:100%; }
 .disc { fill:var(--moon); fill:color-mix(in srgb, var(--moon) calc(58% + 42% * var(--lit, 0)), var(--night)); transition:fill .5s var(--ease); }
-.seas { fill:var(--lilac); opacity:.55; }
+.seas { fill:var(--lilac); fill:color-mix(in srgb, var(--lilac) calc(45% + 30% * var(--lit, 0)), var(--night)); opacity:.8; transition:fill .5s var(--ease); }
 .glow {
   position:absolute; inset:-70%; border-radius:50%; pointer-events:none;
-  background:radial-gradient(closest-side, rgba(255,215,122,0) 40%, rgba(255,215,122,.62) 42%, rgba(255,215,122,.22) 62%, rgba(255,215,122,0));      /* the light begins at the moon's edge */
+  background:radial-gradient(closest-side, rgba(255,215,122,0) 36%, rgba(255,215,122,.62) 39%, rgba(255,215,122,.22) 62%, rgba(255,215,122,0));      /* the light begins at the moon's edge */
   opacity:calc(var(--lit, 0) * (.42 + .58 * var(--level)));
   transform:scale(calc(.62 + .38 * var(--level)));
   transition:opacity .18s linear, transform .18s linear;
@@ -66,7 +66,7 @@ main {
 .heard:not(:empty) + .typed + .acts, .typed:not([hidden]) + .acts { margin-top:0; }
 
 .cloth {
-  width:100%; min-height:5.25rem; padding:.62em 1.15em .72em; border:0; cursor:pointer; position:static;
+  width:100%; min-height:5.25rem; padding:.62em 1.15em .72em; border:0; cursor:pointer;
   font:700 clamp(1.7rem, 7.4vw, 2.1rem)/1 var(--told); color:var(--cream);
   background:linear-gradient(90deg, var(--cloth-lit) calc(var(--done, 0) * 100%), var(--cloth) calc(var(--done, 0) * 100%));
   border-radius:14px 5px 16px 6px / 6px 15px 5px 13px; rotate:-.6deg;
@@ -123,6 +123,6 @@ footer { padding:.25rem var(--edge) 1rem; text-align:center; font-size:1.1rem; c
   .glow { transform:none; opacity:calc(var(--lit, 0) * .6); transition:none; }
   .sounding .glow, .sounding .say { animation:none; }
   .sounding .glow { opacity:1; }
-  .cloth, .moon svg { transition:none; }
+  .cloth, .disc, .seas { transition:none; }
   .cloth:hover, .cloth:active { transform:none; }
 }
