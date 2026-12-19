@@ -20,6 +20,16 @@ WATCH = """window.__log = []; window.__t0 = performance.now(); window.__state = 
   new MutationObserver(() => { if (heard.textContent !== lastHeard) { lastHeard = heard.textContent; __log.push({ t: at(), heard: lastHeard }); } }).observe(heard, { subtree: true, childList: true, characterData: true });
   window.addEventListener('pagehide', () => { try { localStorage.__left = String(Date.now()); } catch (e) {} });
   1"""
+# REC=<file.wav> keeps what the phone's microphone gave the recogniser (16 kHz), to try other recognisers on later.
+TAPE = """window.__tape = []; const Node = window.AudioWorkletNode;
+  window.AudioWorkletNode = function (ctx, name, o) { const n = new Node(ctx, name, o);
+    n.port.addEventListener('message', (e) => { const x = e.data, y = new Int16Array(x.length);
+      for (let i = 0; i < x.length; i++) y[i] = Math.max(-32768, Math.min(32767, x[i] * 32768)); __tape.push(y); });
+    return n; }; 1"""
+REEL = """(() => { const n = __tape.reduce((a, c) => a + c.length, 0), all = new Uint8Array(n * 2); let at = 0;
+  for (const c of __tape) { all.set(new Uint8Array(c.buffer), at); at += c.length * 2; }
+  window.__reel = ''; for (let i = 0; i < all.length; i += 30000) __reel += btoa(String.fromCharCode.apply(null, all.subarray(i, i + 30000)));
+  return __reel.length; })()"""
 SHOWS = """JSON.stringify({ state: document.getElementById('stage')?.dataset.state, say: document.getElementById('say')?.textContent,
   more: document.getElementById('more')?.textContent, lag: document.getElementById('lag')?.textContent, url: location.href,
   watching: !!window.__log, leaning: document.getElementById('stage')?.dataset.leaning, seen: document.visibilityState })"""
@@ -65,6 +75,7 @@ async def main(base, clips, name, query=''):
             return print(await shows(s))
         marks = json.load(open(f'{clips}/{name}.json'))
         if not (await shows(s))['watching']: await ev(s, WATCH)
+        if os.environ.get('REC'): await ev(s, TAPE)
         if (await shows(s))['state'] in ('first', 'ready'):      # a tap the phone counts as a finger; the plain call does not unlock its sound
             await s.send_and_receive({'method': 'Runtime.evaluate', 'params': {'expression': "document.getElementById('go').click()", 'emulateUserGesture': True}})
         for i in range(240):          # the first visit fetches 60 MB before it can listen
@@ -74,7 +85,7 @@ async def main(base, clips, name, query=''):
             await asyncio.sleep(1)
         else:
             raise SystemExit(f'never started listening: {now}')
-        await ev(s, 'window.__log = []; window.__t0 = performance.now(); 1')
+        await ev(s, 'window.__log = []; window.__t0 = performance.now(); if (window.__tape) __tape.length = 0; 1')
         play = subprocess.Popen(['afplay', f'{clips}/{name}.wav'])
         total = marks[-1]['end'] + 6
         for _ in range(int(total // 5)):
@@ -84,6 +95,12 @@ async def main(base, clips, name, query=''):
         play.terminate()
         log = json.loads(await ev(s, 'JSON.stringify(__log)'))
         end = await shows(s)
+        if os.environ.get('REC'):
+            import base64, wave
+            n, got = await ev(s, REEL), ''
+            while len(got) < n: got += await ev(s, f'__reel.slice({len(got)}, {len(got) + 400000})')
+            w = wave.open(os.environ['REC'], 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(16000)
+            w.writeframes(base64.b64decode(got)); w.close()
     key = lambda x: x.lower().replace(' ', '_')
     hit = want = extra = 0
     for i, m in enumerate(marks):

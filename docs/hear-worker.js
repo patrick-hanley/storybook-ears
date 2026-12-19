@@ -8,7 +8,8 @@ let recognizer = null, stream = null, timing = { quietS: 0.45, restartS: 2 }, fl
 let peak = 0, quietFor = 0, flushed = false, tail = [];
 let last = '', done = 0, seen = 0, lastFlushed = '';
 let lastLoud = 0, audioS = 0, workS = 0;
-const LOUD = 0.01;
+const LOUD = 0.01, FAIR = 0.06;     // FAIR: the loudest tenth of a second of speech should reach about this
+let liftOn = true;
 let lastText = '';
 let hot = 0, words = '', vocab = null;     // the story words the recogniser leans toward, and the word pieces to spell them
 
@@ -78,10 +79,14 @@ function pad(x) {
 function step(x, at) {
   const began = performance.now();
   if (!stream) stream = recognizer.createStream();
-  stream.acceptWaveform(16000, x);
   let flush = false;
   const r = rms(x);
   peak = Math.max(peak * 0.999, r);
+  // The recogniser was taught on speech at a fair level and loses words when it comes in faint (a room recording at an
+  // eighth of its level: 37 of 61 sounds instead of 45, Dec 19). Speech that peaks low is turned up before it listens.
+  const lift = liftOn && peak > 0.0025 ? Math.min(20, Math.max(1, FAIR / peak)) : 1;
+  if (lift > 1) for (let i = 0; i < x.length; i++) x[i] *= lift;
+  stream.acceptWaveform(16000, x);
   // Quiet is well under the loudest speech so far, but never above LOUD: a phone turns its own microphone up and down,
   // so one sentence arrives at 0.5 and the next at 0.03 (iPhone, Dec 19), and the soft one is still speech.
   if (r < Math.max(0.0025, Math.min(LOUD, 0.12 * peak))) {
@@ -128,6 +133,7 @@ self.onmessage = ({ data }) => {
   if (data.type === 'load') {
     timing = { ...timing, ...data.timing };
     flushOn = data.flush !== false;
+    liftOn = data.lift !== false;
     hot = +data.hot || 0;
     const lists = hot ? Promise.all([fetch('hotwords.txt').then((r) => r.text()), fetch('asr/bpe.vocab').then((r) => r.arrayBuffer())])
       .then(([w, v]) => { words = w; vocab = new Uint8Array(v); }).catch(() => {}) : Promise.resolve();

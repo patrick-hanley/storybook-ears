@@ -102,7 +102,24 @@ The first pass on the phone gave 39 of 61 with "The end" caught 4 of 6. One stor
 
 What is left is the small model mishearing the Mac voice's made-up names across a room ("Henny Penny" as "hanny penny", "Turkey Lurkey" as "hercular colonel", "rooster" as "bruces"), and the toys' own repeat rules.
 
-Not measured yet: ten minutes without a reload, any Android phone, and a person's voice through the main page on a phone.
+### Other recognisers, other voices, on the Mac (Dec 19 2026)
+
+Each recogniser run over the six stories off the page, with the page's own rules and player scoring it. Two voices: the Mac's `say`, and Kokoro (a natural-sounding voice). "Room" is the clip played from the Mac's speakers and recorded back through the Mac's microphone.
+
+| Recogniser | Size | Mac voice, clean | Natural voice, clean | Mac voice, room | Natural voice, room | Speed on the Mac |
+|---|---|---|---|---|---|---|
+| zipformer 20M int8 (the page's) | 44 MB | 45 | 45 | 45 | 45 | 0.05 |
+| zipformer 20M, not shrunk | 92 MB | 45 | 46 | 45 | 45 | 0.05 |
+| zipformer 2023-06-26 int8 | 72 MB | 46 | 46 | 41 | 44 | 0.09 |
+| kroko 2025-08-06 | 71 MB | 40 | 39 | 36 | 40 | 0.05 |
+| NeMo fast-conformer 480 ms int8 | 137 MB | 43 | 44 | 44 | 45 | 0.13 |
+| NeMo fast-conformer 80 ms int8 | 137 MB | 43 | 44 | not run | not run | 0.34 |
+
+All out of 61. None beats the one the page has, which is also the smallest. The voice makes no difference, and neither does a room through the Mac's microphone. So the phone's 40 of 61 is lost in the iPhone's own microphone handling, not in the recogniser or the voice.
+
+The same room recording changed three ways, for the page's recogniser: an eighth of the level, 37; turned up until it clips, 43; loudness jumping from sentence to sentence, 43. Faint speech costs the most, so the page now turns speech up before the recogniser hears it when its loudest tenth of a second is under 0.06 (`?lift=0` turns that off). That brings the faint recording back to 45. It matters for a microphone with no gain of its own, which is what an iPhone gives with echo cancellation off (`?ec=0`); that pairing has not run on the phone yet.
+
+Not measured yet: `?ec=0` with the level lift on the phone, ten minutes without a reload, any Android phone, and a person's voice through the main page on a phone.
 
 `docs/proof/` is the check to open on a real phone. On the main page, `?type=1` adds a box to type a sentence and shows the wait from the last word to the sound; `?type=only` does the same with no microphone; `?ec=0` turns echo cancellation off; `?show=paused` draws one state.
 

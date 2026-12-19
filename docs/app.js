@@ -227,7 +227,7 @@ async function start({ again = false } = {}) {
   if (earsReady) return listening();
   if (!ears) {
     await controlled();
-    ears = loadEars({ timing, flush: ask.get('flush') !== '0', hot: +ask.get('hot') || 0, on: onEars });
+    ears = loadEars({ timing, flush: ask.get('flush') !== '0', hot: +ask.get('hot') || 0, lift: ask.get('lift') !== '0', on: onEars });
   }
 }
 
