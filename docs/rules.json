@@ -1,0 +1,550 @@
+{
+ "cues": [
+  [
+   "thunder",
+   "thunder\\w*|lightning",
+   ""
+  ],
+  [
+   "storm",
+   "storm (?:raged|rages|raging|blew|came|broke|howled)|stormy",
+   "storms?"
+  ],
+  [
+   "stream",
+   "rush\\w* (?:\\w+ )?(?:water|stream|river)|babbl\\w*|gurgl\\w*|burbl\\w*|(?:stream|river|brook|creek|water) (?:rushed|flowed|ran|runs|flows|rushes|roared)",
+   "streams?|rivers?|brooks?|creeks?|waterfalls?|rapids"
+  ],
+  [
+   "munch",
+   "munch\\w*|chew\\w*|chomp\\w*|nibbl\\w*|crunch\\w*|graz(?:e|ed|es|ing)|(?:eat|eats|ate|eating|eaten|nibbl\\w*) (?:\\w+ ){0,4}(?:grass|hay|clover|carrots?|apples?|leaves|lettuce|cabbages?)",
+   ""
+  ],
+  [
+   "bridge_creak",
+   "ricket\\w*|wobbl\\w*(?: \\w+){0,2} bridge|bridge (?:wobbled|shook|swayed)",
+   ""
+  ],
+  [
+   "rain",
+   "rain\\w*|drizzl\\w*|pouring",
+   "puddles?|umbrellas?"
+  ],
+  [
+   "wind",
+   "wind (?:blew|howled|whistled|blows)|windy|breeze|gust\\w*",
+   "wind"
+  ],
+  [
+   "knock",
+   "knock\\w*|rapped (?:on|at)|tapp(?:ed|ing) (?:on|at) the (?:door|window)",
+   ""
+  ],
+  [
+   "doorbell",
+   "door ?bell|rang the bell|ding dong",
+   ""
+  ],
+  [
+   "gate_creak",
+   "(?:opened|pushed|swung|unlatched) (?:\\w+ ){0,3}gate|gate (?:\\w+ )?(?:creak\\w*|squeak\\w*|opened|swung)",
+   ""
+  ],
+  [
+   "door_creak",
+   "(?<!gate )creak\\w*|door (?:slowly )?(?:opened|swung)|opened the (?:\\w+ )?door",
+   ""
+  ],
+  [
+   "footsteps",
+   "foot ?steps?|stomp\\w*|tramp(?:ed|ing|led|ling)|(?:up|down) ?(?:the )?stairs",
+   ""
+  ],
+  [
+   "birds",
+   "chirp\\w*|tweet\\w*|(?<!little )(?<!small )(?<!tiny )birds? (?:sang|sing|sings|singing)",
+   "(?<!little )(?<!small )(?<!tiny )birds?|robins?|sparrows?"
+  ],
+  [
+   "little_bird",
+   "chirp\\w*|tweet\\w*|twitter\\w*|birds? (?:sang|sing|sings|singing)",
+   "(?:little|small|tiny) birds?|birdie"
+  ],
+  [
+   "bird_wings",
+   "flap\\w* (?:\\w+ ){0,2}wings?|wings? (?:\\w+ )?(?:flap\\w*|beat\\w*)|flutter\\w*|(?:bird|duck|owl|robin) (?:\\w+ )?(?:flew|flies)",
+   ""
+  ],
+  [
+   "tiptoe",
+   "tip ?toe\\w*|crept|creep(?:s|ing)?|sneak(?:s|ed|ing)?|snuck",
+   ""
+  ],
+  [
+   "running",
+   "running(?! water)|ran (?:away|off|after|for|as fast)|chas(?:ed|es|ing)|raced|dashed",
+   ""
+  ],
+  [
+   "grass_swish",
+   "through the (?:\\w+ ){0,2}(?:grass|meadow)|swish\\w*",
+   "meadows?"
+  ],
+  [
+   "key_lock",
+   "lock(?:ed|s|ing)? (?:\\w+ ){0,3}(?:gate|door)|(?:gate|door) (?:\\w+ )?locked|turned the key|unlock\\w*",
+   ""
+  ],
+  [
+   "gate_slam",
+   "(?:slam\\w*|bang\\w*|shut) (?:\\w+ ){0,2}(?:gate|door)|(?:gate|door) (?:\\w+ )?(?:slammed|banged)",
+   ""
+  ],
+  [
+   "grumble",
+   "grumbl\\w*|grumpy|mutter\\w*|scold\\w*|grand(?:father|pa|dad) was (?:\\w+ )?(?:angry|cross)",
+   ""
+  ],
+  [
+   "gulp",
+   "gulp\\w*|swallow(?:ed|ing)?|ate (?:her|him|them) (?:all )?(?:up|whole)",
+   ""
+  ],
+  [
+   "rope",
+   "lasso\\w*|(?:tied|pulled|tighten\\w*|lowered|let down) (?:\\w+ ){0,3}rope",
+   "ropes?"
+  ],
+  [
+   "wolf_whimper",
+   "whimper\\w*|whin(?:ed|es|ing)",
+   ""
+  ],
+  [
+   "hooray",
+   "hooray|hurrah|hurray|yay",
+   ""
+  ],
+  [
+   "marching_band",
+   "marching band|band (?:marched|played)",
+   "parades?"
+  ],
+  [
+   "marching",
+   "march(?:ed|es|ing)",
+   ""
+  ],
+  [
+   "owl",
+   "hoot\\w*",
+   "owls?"
+  ],
+  [
+   "dog",
+   "bark\\w*|woof|bow ?wow",
+   "dogs?|pupp(?:y|ies)|hounds?"
+  ],
+  [
+   "donkey",
+   "bray\\w*|hee ?haw",
+   "donkeys?"
+  ],
+  [
+   "glass",
+   "glass (?:clattered|shattered|broke|smashed|crashed)|shatter\\w*|smash\\w*|broke the window|crash\\w*",
+   ""
+  ],
+  [
+   "cat",
+   "meow\\w*|mew(?:ed|ing|s)?|purr\\w*",
+   "cats?|kitt(?:en|ens|y|ies)"
+  ],
+  [
+   "cow",
+   "moo(?:ed|ing|s)?",
+   "cows?"
+  ],
+  [
+   "pig",
+   "oink\\w*",
+   "pigs?|piglets?"
+  ],
+  [
+   "sheep",
+   "baa+(?:ed)?|bleat\\w*",
+   "sheep|lambs?"
+  ],
+  [
+   "duck",
+   "quack\\w*",
+   "ducks?|ducklings?|duck[iy]e?|\\w+ dadd?les?"
+  ],
+  [
+   "hen",
+   "cluck\\w*",
+   "hens?|henny|hen+[iy] ?pen+[iy]|honey ?penny|chickens?"
+  ],
+  [
+   "goose",
+   "honk\\w*",
+   "goose|geese|goos[ei]y?|gander|\\w+ poos\\w*"
+  ],
+  [
+   "turkey",
+   "gobbl\\w+(?! (?:\\w+ ){0,3}up\\b)",
+   "turkeys?|turkey ?lurk\\w*|\\w+ lurk(?:y|ey|ie)|t[eu]r[ck]\\w*l\\w* [ck]\\w+"
+  ],
+  [
+   "goat",
+   "maa+(?:ed)?|bleat\\w*",
+   "(?:billy |nanny )?goats?|billy (?:go|goff|gough|gruff)"
+  ],
+  [
+   "hooves",
+   "tr[ia]m?p\\w* tr[ia]m?p\\w*|clip ?clop\\w*|cli(?:p|ck) ?clo(?:p|ck)\\w*|clipp\\w* clopp\\w*|hoof ?beats?|hoo(?:fs|ves) (?:clattered|pounded|thundered)|gallop\\w*|trott\\w*",
+   ""
+  ],
+  [
+   "puff",
+   "huff\\w*|puff\\w*|bl(?:ow|ew|own) (?:\\w+ )?house (?:in|down)",
+   ""
+  ],
+  [
+   "slurp",
+   "slurp\\w*|lapp(?:ed|ing) (?:it )?up",
+   "porridge"
+  ],
+  [
+   "sword",
+   "clash\\w*|clang\\w*|drew (?:his|her|the|a) sword",
+   "swords?"
+  ],
+  [
+   "drum_roll",
+   "drum ?rolls?",
+   ""
+  ],
+  [
+   "timpani",
+   "kettle ?drums?|timpani|hunters? (?:\\w+ ){0,3}(?:shot|shooting|fired|firing)|(?:shot|shooting|fired|firing) (?:\\w+ ){0,3}guns?",
+   ""
+  ],
+  [
+   "drum",
+   "drumm\\w*|beat (?:\\w+ )?drums?",
+   "(?<!kettle )drums?(?! ?rolls?)"
+  ],
+  [
+   "hunting_horn",
+   "blew (?:\\w+ ){0,3}horns?|hunting horns?",
+   "hunters?|huntsm[ae]n"
+  ],
+  [
+   "french_horn",
+   "play\\w* (?:\\w+ )?(?:french )?horns?|horns? (?:play\\w*|sounded)",
+   "french horns?"
+  ],
+  [
+   "flute",
+   "play\\w* (?:\\w+ )?flutes?|flutes? play\\w*",
+   "flutes?"
+  ],
+  [
+   "oboe",
+   "play\\w* (?:\\w+ )?oboes?|oboes? play\\w*",
+   "oboes?"
+  ],
+  [
+   "clarinet",
+   "play\\w* (?:\\w+ )?clarinets?|clarinets? play\\w*",
+   "clarinets?"
+  ],
+  [
+   "bassoon",
+   "play\\w* (?:\\w+ )?bassoons?|bassoons? play\\w*",
+   "bassoons?"
+  ],
+  [
+   "strings",
+   "(?:violins|strings|orchestra) (?:\\w+ )?play\\w*",
+   "violins|orchestra"
+  ],
+  [
+   "bicycle_bell",
+   "(?:bicycle|bike) bell|ding ding",
+   "bicycles?|bikes?"
+  ],
+  [
+   "fiddle",
+   "play\\w* (?:the |a |an |her |his )?(?:\\w+ )?(?:fiddle|violin)|fiddle (?:played|sang)",
+   "fiddles?|violin"
+  ],
+  [
+   "piano",
+   "play\\w* (?:the |a |her |his )?piano",
+   "pianos?"
+  ],
+  [
+   "rusty_squeak",
+   "rusty|squeak\\w* (?:hinges?|gate|door)",
+   ""
+  ],
+  [
+   "rocking_chair",
+   "rock(?:ed|ing|s) (?:\\w+ )?(?:back and forth|to and fro|chair)",
+   ""
+  ],
+  [
+   "rocket",
+   "blast\\w* off|lift ?off|rocket (?:launched|zoomed|flew|took off)",
+   "rockets?|spaceships?"
+  ],
+  [
+   "cry",
+   "sobb\\w*|weeping|wept|crying|burst into tears",
+   ""
+  ],
+  [
+   "fire_crackle",
+   "crackl\\w*",
+   "fireplace|bonfires?|campfires?"
+  ],
+  [
+   "egg_crack",
+   "hatch\\w*|(?<=egg )(?:crack\\w*|broke)|crack\\w* (?:\\w+ )?eggs?",
+   ""
+  ],
+  [
+   "crack",
+   "crack\\w*|(?:broke|broken) (?:\\w+ ){0,2}(?:in|to|into) (?:two|half|pieces|bits)|snapped in (?:two|half)",
+   ""
+  ],
+  [
+   "snore_big",
+   "snor\\w*|fast asleep|sound asleep",
+   ""
+  ],
+  [
+   "trumpet",
+   "trumpet\\w*|fanfare|bugles?",
+   "procession"
+  ],
+  [
+   "crowd",
+   "murmur\\w*|whisper\\w* to (?:one )?another|all the people|the whole (?:town|city|crowd)",
+   "crowds?"
+  ],
+  [
+   "rooster",
+   "cock a doodle doo|crowed|crowing",
+   "roosters?|cocks?|cockerels?|cocky|\\w+ky lock\\w*|cock\\w*lock\\w*"
+  ],
+  [
+   "frog",
+   "ribbit\\w*|croak\\w*",
+   "frogs?|toads?"
+  ],
+  [
+   "wolf",
+   "howl\\w*",
+   "wolf|wolves"
+  ],
+  [
+   "wolf_growl",
+   "growl\\w*|snarl\\w*",
+   "wolf|wolves"
+  ],
+  [
+   "bee",
+   "buzz\\w*",
+   "bees?"
+  ],
+  [
+   "big_splash",
+   "ker ?splash\\w*|(?:toss\\w*|threw|thrown|throw\\w*|fell|falls?|falling|fallen|crash\\w*|plung\\w*|plopp?\\w*|dropp?\\w*|knock\\w*|butt\\w*|flung|fling\\w*|hurl\\w*|landed|sank|sunk)(?: \\w+){0,3} in(?:to)? the (?:\\w+ )?(?:water|stream|river|lake|pond|sea|ocean)|(?:disappeared|vanished|sank|sunk|went) (?:down )?(?:under|beneath|into) the (?:\\w+ )?water",
+   ""
+  ],
+  [
+   "splash",
+   "splash\\w*|swim(?:s|ming)?|swam|(?:jumped|fell|dived|dove|leaped|hopped|tumbled|tossed|threw|thrown|pushed)(?: \\w+){0,2} in(?:to)? the (?:water|pond|lake|river|stream|sea|ocean|pool|puddle|pot|well)",
+   ""
+  ],
+  [
+   "bubbles",
+   "bubbl\\w*",
+   ""
+  ],
+  [
+   "clock_chime",
+   "clock (?:struck|strikes|chimed|chimes)|struck (?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|midnight)|stroke of midnight",
+   ""
+  ],
+  [
+   "clock",
+   "tick\\w* ?tock|ticking",
+   "(?<!clip )(?<!click )clocks?"
+  ],
+  [
+   "school_bell",
+   "school bell|(?<!bicycle )(?<!bike )bell (?:rang|rings)",
+   ""
+  ],
+  [
+   "applause",
+   "clapp\\w*|applau\\w*|cheered|cheering",
+   ""
+  ],
+  [
+   "yawn",
+   "yawn\\w*",
+   ""
+  ],
+  [
+   "giggle",
+   "giggl\\w*|laughed|laughing",
+   ""
+  ],
+  [
+   "sigh",
+   "sigh\\w*",
+   ""
+  ],
+  [
+   "witch_cackle",
+   "cackl\\w*",
+   "witch(?:es)?"
+  ],
+  [
+   "ghost_boo",
+   "boo",
+   "ghosts?"
+  ],
+  [
+   "ghost_moan",
+   "moan\\w*",
+   ""
+  ],
+  [
+   "cauldron",
+   "cauldron|potion",
+   ""
+  ],
+  [
+   "crow",
+   "caw\\w*",
+   "crows?|ravens?"
+  ],
+  [
+   "bones",
+   "rattl\\w*",
+   "skeletons?|bones"
+  ],
+  [
+   "cat_yowl",
+   "yowl\\w*|caterwaul\\w*|cats? (?:\\w+ )?(?:screeched|shrieked)",
+   ""
+  ],
+  [
+   "cat_hiss",
+   "hiss\\w*",
+   ""
+  ],
+  [
+   "spooky_organ",
+   "organ",
+   "haunted"
+  ],
+  [
+   "monster_laugh",
+   "monster laughed|evil laugh",
+   "monsters?"
+  ],
+  [
+   "bats",
+   "bats (?:flew|flapped)",
+   "bats"
+  ],
+  [
+   "dino_roar",
+   "roar\\w*",
+   "dinosaurs?|t ?rex|dragons?"
+  ],
+  [
+   "troll",
+   "roar\\w*|boom\\w*|bellow\\w*|growl\\w*|snarl\\w*|loom\\w*",
+   "trolls?|ogres?|giants?"
+  ],
+  [
+   "dino_growl",
+   "growl\\w*|snarl\\w*",
+   "bears?"
+  ],
+  [
+   "penguin_honk",
+   "honk\\w*",
+   "penguins?"
+  ],
+  [
+   "sparkle",
+   "sparkl\\w*|twinkl\\w*|magic wand",
+   "magic\\w*|fair(?:y|ies)"
+  ],
+  [
+   "pumpkin_thump",
+   "thump\\w*|thud|whack\\w*|bonk\\w*",
+   ""
+  ],
+  [
+   "candle_flicker",
+   "flicker\\w*",
+   "candles?"
+  ]
+ ],
+ "borrows": {
+  "troll": [
+   "dino_roar"
+  ]
+ },
+ "not": "\\b(?:no|not|never|without|didnt|did not|wasnt|isnt|couldnt|wouldnt|stopped)(?: \\w+)?$",
+ "notClause": "\\b(?:no|not|never|without|cannot|cant|wont|dont|(?:did|does|was|were|is|are|has|have|had|could|would|should)nt)\\b",
+ "like": "\\blike(?: \\w+){0,2}$",
+ "clauseWord": "\\b(?:and|but|so|then)\\b",
+ "clauseMark": "[,;]",
+ "troll": "\\b(?:trolls?|ogres?|giants?)\\b",
+ "dino": "\\b(?:dinosaurs?|t ?rex|dragons?)\\b",
+ "end": "(?:^|[.!?,;]\\s*)(?:and\\s+)?(?:that'?s\\s+|that is\\s+)?the end[.!\\s]*$|ever after[,.!]?\\s+the end[.!\\s]*$",
+ "endSaid": "\\b(?:story|book) is (?:over|done|finished)\\b|\\b(?:im|i am|were|we are) (?:all )?(?:done|finished)(?: reading| with (?:the|my|this) (?:story|book))?$|\\b(?:done|finished) reading\\b|\\bfinished (?:the|my|this) (?:story|book)\\b|\\bthats the whole story$",
+ "endAlone": "^(?:\\w+ )?(?:and )?(?:thats )?the end$",
+ "endAloneNot": [
+  "in",
+  "at",
+  "to",
+  "by",
+  "near",
+  "until",
+  "till",
+  "from",
+  "before",
+  "is",
+  "was"
+ ],
+ "reported": "\\b(?:said|says|cried|shouted|yelled|asked|whispered|replied|called|told|sang|growled|roared)\\b",
+ "stop": "^(?:ok(?:ay)?\\s+|please\\s+|hey\\s+|toys\\s+|guys\\s+|(?:dyno|sage|penny)\\s+)*(?:stop|shh+|hush|quiet|be quiet|enough|thats enough|zip it|dont talk(?! about)|shut up|no (?:more )?talking)\\b|\\bstop talking\\b|\\bbe quiet\\b|\\bplease stop\\b|\\bcan you (?:all )?stop\\b|\\bstop it\\b|\\bquiet please\\b|\\bstop please\\b|\\b(?:everybody|everyone|all of you|you guys|toys|guys) (?:hush|quiet|shh+)\\b",
+ "stopNot": "\\bstop (?:sign|light|watch)\\b|\\bbus stop\\b|\\bquiet game\\b",
+ "stopMaxWords": 8,
+ "commandMaxWords": 4,
+ "timing": {
+  "repeatS": 10.0,
+  "mentionRepeatS": 45.0,
+  "joinS": 4.0,
+  "cutAfterS": 1.2,
+  "soundMaxS": 10.0,
+  "fadeS": 0.8,
+  "most": 4,
+  "severalS": 1.3,
+  "twiceUnderS": 0.7,
+  "pauseMs": 600,
+  "idleS": 60.0
+ }
+}

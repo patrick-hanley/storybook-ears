@@ -1,0 +1,6939 @@
+{
+ "picks": [
+  {
+   "text": "A man had a donkey who had carried sacks to the mill for many years.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "donkey"
+   ]
+  },
+  {
+   "text": "A man had a donkey who had carried sacks to the mill for many years.",
+   "skip": [
+    "donkey"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "A man had a donkey who had carried sacks to the mill for many years.",
+   "skip": [],
+   "rest": [
+    "donkey"
+   ],
+   "want": []
+  },
+  {
+   "text": "a man had a donkey who had carried sacks to the mill for many years",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "donkey"
+   ]
+  },
+  {
+   "text": "a man had a donkey who had carried sacks to the mill for many years",
+   "skip": [
+    "donkey"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "a man had a donkey who had carried sacks to the mill for many years",
+   "skip": [],
+   "rest": [
+    "donkey"
+   ],
+   "want": []
+  },
+  {
+   "text": "On the road he found a hound, lying and panting.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "dog"
+   ]
+  },
+  {
+   "text": "On the road he found a hound, lying and panting.",
+   "skip": [
+    "dog"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "On the road he found a hound, lying and panting.",
+   "skip": [],
+   "rest": [
+    "dog"
+   ],
+   "want": []
+  },
+  {
+   "text": "on the road he found a hound lying and panting",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "dog"
+   ]
+  },
+  {
+   "text": "on the road he found a hound lying and panting",
+   "skip": [
+    "dog"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "on the road he found a hound lying and panting",
+   "skip": [],
+   "rest": [
+    "dog"
+   ],
+   "want": []
+  },
+  {
+   "text": "Then they came to a cat, sitting on the path, with a face like three rainy days.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "cat"
+   ]
+  },
+  {
+   "text": "Then they came to a cat, sitting on the path, with a face like three rainy days.",
+   "skip": [
+    "cat"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Then they came to a cat, sitting on the path, with a face like three rainy days.",
+   "skip": [],
+   "rest": [
+    "cat"
+   ],
+   "want": []
+  },
+  {
+   "text": "then they came to a cat sitting on the path with a face like three rainy days",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "cat"
+   ]
+  },
+  {
+   "text": "then they came to a cat sitting on the path with a face like three rainy days",
+   "skip": [
+    "cat"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "then they came to a cat sitting on the path with a face like three rainy days",
+   "skip": [],
+   "rest": [
+    "cat"
+   ],
+   "want": []
+  },
+  {
+   "text": "A rooster sat on the gate, crowing with all his might.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "rooster"
+   ]
+  },
+  {
+   "text": "A rooster sat on the gate, crowing with all his might.",
+   "skip": [
+    "rooster"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "A rooster sat on the gate, crowing with all his might.",
+   "skip": [],
+   "rest": [
+    "rooster"
+   ],
+   "want": [
+    "rooster"
+   ]
+  },
+  {
+   "text": "a rooster sat on the gate crowing with all his might",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "rooster"
+   ]
+  },
+  {
+   "text": "a rooster sat on the gate crowing with all his might",
+   "skip": [
+    "rooster"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "a rooster sat on the gate crowing with all his might",
+   "skip": [],
+   "rest": [
+    "rooster"
+   ],
+   "want": [
+    "rooster"
+   ]
+  },
+  {
+   "text": "They saw a light far away and walked toward it.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "they saw a light far away and walked toward it",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Inside the house, robbers were sitting at a table full of good food.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "inside the house robbers were sitting at a table full of good food",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "The donkey brayed, the hound barked, the cat mewed, and the rooster crowed.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "donkey",
+    "dog",
+    "cat",
+    "rooster"
+   ]
+  },
+  {
+   "text": "The donkey brayed, the hound barked, the cat mewed, and the rooster crowed.",
+   "skip": [
+    "donkey"
+   ],
+   "rest": [],
+   "want": [
+    "dog",
+    "cat",
+    "rooster"
+   ]
+  },
+  {
+   "text": "The donkey brayed, the hound barked, the cat mewed, and the rooster crowed.",
+   "skip": [],
+   "rest": [
+    "donkey",
+    "dog",
+    "cat",
+    "rooster"
+   ],
+   "want": [
+    "donkey",
+    "dog",
+    "cat",
+    "rooster"
+   ]
+  },
+  {
+   "text": "the donkey brayed the hound barked the cat mewed and the rooster crowed",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "donkey",
+    "dog",
+    "cat",
+    "rooster"
+   ]
+  },
+  {
+   "text": "the donkey brayed the hound barked the cat mewed and the rooster crowed",
+   "skip": [
+    "donkey"
+   ],
+   "rest": [],
+   "want": [
+    "dog",
+    "cat",
+    "rooster"
+   ]
+  },
+  {
+   "text": "the donkey brayed the hound barked the cat mewed and the rooster crowed",
+   "skip": [],
+   "rest": [
+    "donkey",
+    "dog",
+    "cat",
+    "rooster"
+   ],
+   "want": [
+    "donkey",
+    "dog",
+    "cat",
+    "rooster"
+   ]
+  },
+  {
+   "text": "Then they burst through the window, so that the glass clattered.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "glass"
+   ]
+  },
+  {
+   "text": "Then they burst through the window, so that the glass clattered.",
+   "skip": [
+    "glass"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Then they burst through the window, so that the glass clattered.",
+   "skip": [],
+   "rest": [
+    "glass"
+   ],
+   "want": [
+    "glass"
+   ]
+  },
+  {
+   "text": "then they burst through the window so that the glass clattered",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "glass"
+   ]
+  },
+  {
+   "text": "then they burst through the window so that the glass clattered",
+   "skip": [
+    "glass"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "then they burst through the window so that the glass clattered",
+   "skip": [],
+   "rest": [
+    "glass"
+   ],
+   "want": [
+    "glass"
+   ]
+  },
+  {
+   "text": "And the four musicians lived happily in the house.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "and the four musicians lived happily in the house",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Once upon a time there were three billy goats, and the name of all three was Gruff.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "goat"
+   ]
+  },
+  {
+   "text": "Once upon a time there were three billy goats, and the name of all three was Gruff.",
+   "skip": [
+    "goat"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Once upon a time there were three billy goats, and the name of all three was Gruff.",
+   "skip": [],
+   "rest": [
+    "goat"
+   ],
+   "want": []
+  },
+  {
+   "text": "once upon a time there were three billy goats and the name of all three was gruff",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "goat"
+   ]
+  },
+  {
+   "text": "once upon a time there were three billy goats and the name of all three was gruff",
+   "skip": [
+    "goat"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "once upon a time there were three billy goats and the name of all three was gruff",
+   "skip": [],
+   "rest": [
+    "goat"
+   ],
+   "want": []
+  },
+  {
+   "text": "On the way up was a bridge over a stream they had to cross.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "stream"
+   ]
+  },
+  {
+   "text": "On the way up was a bridge over a stream they had to cross.",
+   "skip": [
+    "stream"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "On the way up was a bridge over a stream they had to cross.",
+   "skip": [],
+   "rest": [
+    "stream"
+   ],
+   "want": []
+  },
+  {
+   "text": "on the way up was a bridge over a stream they had to cross",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "stream"
+   ]
+  },
+  {
+   "text": "on the way up was a bridge over a stream they had to cross",
+   "skip": [
+    "stream"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "on the way up was a bridge over a stream they had to cross",
+   "skip": [],
+   "rest": [
+    "stream"
+   ],
+   "want": []
+  },
+  {
+   "text": "Under the bridge lived a great ugly troll, with eyes as big as saucers.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "troll"
+   ]
+  },
+  {
+   "text": "Under the bridge lived a great ugly troll, with eyes as big as saucers.",
+   "skip": [
+    "troll"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Under the bridge lived a great ugly troll, with eyes as big as saucers.",
+   "skip": [],
+   "rest": [
+    "troll"
+   ],
+   "want": []
+  },
+  {
+   "text": "under the bridge lived a great ugly troll with eyes as big as saucers",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "troll"
+   ]
+  },
+  {
+   "text": "under the bridge lived a great ugly troll with eyes as big as saucers",
+   "skip": [
+    "troll"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "under the bridge lived a great ugly troll with eyes as big as saucers",
+   "skip": [],
+   "rest": [
+    "troll"
+   ],
+   "want": []
+  },
+  {
+   "text": "First of all came the youngest billy goat Gruff to cross the bridge.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "goat"
+   ]
+  },
+  {
+   "text": "First of all came the youngest billy goat Gruff to cross the bridge.",
+   "skip": [
+    "goat"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "First of all came the youngest billy goat Gruff to cross the bridge.",
+   "skip": [],
+   "rest": [
+    "goat"
+   ],
+   "want": []
+  },
+  {
+   "text": "first of all came the youngest billy goat gruff to cross the bridge",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "goat"
+   ]
+  },
+  {
+   "text": "first of all came the youngest billy goat gruff to cross the bridge",
+   "skip": [
+    "goat"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "first of all came the youngest billy goat gruff to cross the bridge",
+   "skip": [],
+   "rest": [
+    "goat"
+   ],
+   "want": []
+  },
+  {
+   "text": "Trip, trap, trip, trap, went the bridge.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "hooves"
+   ]
+  },
+  {
+   "text": "Trip, trap, trip, trap, went the bridge.",
+   "skip": [
+    "hooves"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Trip, trap, trip, trap, went the bridge.",
+   "skip": [],
+   "rest": [
+    "hooves"
+   ],
+   "want": [
+    "hooves"
+   ]
+  },
+  {
+   "text": "trip trap trip trap went the bridge",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "hooves"
+   ]
+  },
+  {
+   "text": "trip trap trip trap went the bridge",
+   "skip": [
+    "hooves"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "trip trap trip trap went the bridge",
+   "skip": [],
+   "rest": [
+    "hooves"
+   ],
+   "want": [
+    "hooves"
+   ]
+  },
+  {
+   "text": "Who's that tripping over my bridge, roared the troll.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "troll"
+   ]
+  },
+  {
+   "text": "Who's that tripping over my bridge, roared the troll.",
+   "skip": [
+    "troll"
+   ],
+   "rest": [],
+   "want": [
+    "dino_roar"
+   ]
+  },
+  {
+   "text": "Who's that tripping over my bridge, roared the troll.",
+   "skip": [],
+   "rest": [
+    "troll"
+   ],
+   "want": [
+    "troll"
+   ]
+  },
+  {
+   "text": "who's that tripping over my bridge roared the troll",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "troll"
+   ]
+  },
+  {
+   "text": "who's that tripping over my bridge roared the troll",
+   "skip": [
+    "troll"
+   ],
+   "rest": [],
+   "want": [
+    "dino_roar"
+   ]
+  },
+  {
+   "text": "who's that tripping over my bridge roared the troll",
+   "skip": [],
+   "rest": [
+    "troll"
+   ],
+   "want": [
+    "troll"
+   ]
+  },
+  {
+   "text": "Oh, it is only I, the tiniest billy goat Gruff, said the goat in a small voice.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "goat"
+   ]
+  },
+  {
+   "text": "Oh, it is only I, the tiniest billy goat Gruff, said the goat in a small voice.",
+   "skip": [
+    "goat"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Oh, it is only I, the tiniest billy goat Gruff, said the goat in a small voice.",
+   "skip": [],
+   "rest": [
+    "goat"
+   ],
+   "want": []
+  },
+  {
+   "text": "oh it is only i the tiniest billy goat gruff said the goat in a small voice",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "goat"
+   ]
+  },
+  {
+   "text": "oh it is only i the tiniest billy goat gruff said the goat in a small voice",
+   "skip": [
+    "goat"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "oh it is only i the tiniest billy goat gruff said the goat in a small voice",
+   "skip": [],
+   "rest": [
+    "goat"
+   ],
+   "want": []
+  },
+  {
+   "text": "Then came the big billy goat Gruff, trip, trap, trip, trap, and the bridge creaked and groaned under him.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "goat",
+    "hooves",
+    "door_creak"
+   ]
+  },
+  {
+   "text": "Then came the big billy goat Gruff, trip, trap, trip, trap, and the bridge creaked and groaned under him.",
+   "skip": [
+    "goat"
+   ],
+   "rest": [],
+   "want": [
+    "hooves",
+    "door_creak"
+   ]
+  },
+  {
+   "text": "Then came the big billy goat Gruff, trip, trap, trip, trap, and the bridge creaked and groaned under him.",
+   "skip": [],
+   "rest": [
+    "goat",
+    "hooves",
+    "door_creak"
+   ],
+   "want": [
+    "hooves",
+    "door_creak"
+   ]
+  },
+  {
+   "text": "then came the big billy goat gruff trip trap trip trap and the bridge creaked and groaned under him",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "goat",
+    "hooves",
+    "door_creak"
+   ]
+  },
+  {
+   "text": "then came the big billy goat gruff trip trap trip trap and the bridge creaked and groaned under him",
+   "skip": [
+    "goat"
+   ],
+   "rest": [],
+   "want": [
+    "hooves",
+    "door_creak"
+   ]
+  },
+  {
+   "text": "then came the big billy goat gruff trip trap trip trap and the bridge creaked and groaned under him",
+   "skip": [],
+   "rest": [
+    "goat",
+    "hooves",
+    "door_creak"
+   ],
+   "want": [
+    "hooves",
+    "door_creak"
+   ]
+  },
+  {
+   "text": "He flew at the troll and tossed him out into the river.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "troll",
+    "big_splash",
+    "stream"
+   ]
+  },
+  {
+   "text": "He flew at the troll and tossed him out into the river.",
+   "skip": [
+    "troll"
+   ],
+   "rest": [],
+   "want": [
+    "big_splash",
+    "stream"
+   ]
+  },
+  {
+   "text": "He flew at the troll and tossed him out into the river.",
+   "skip": [],
+   "rest": [
+    "troll",
+    "big_splash",
+    "stream"
+   ],
+   "want": [
+    "big_splash"
+   ]
+  },
+  {
+   "text": "he flew at the troll and tossed him out into the river",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "troll",
+    "big_splash",
+    "stream"
+   ]
+  },
+  {
+   "text": "he flew at the troll and tossed him out into the river",
+   "skip": [
+    "troll"
+   ],
+   "rest": [],
+   "want": [
+    "big_splash",
+    "stream"
+   ]
+  },
+  {
+   "text": "he flew at the troll and tossed him out into the river",
+   "skip": [],
+   "rest": [
+    "troll",
+    "big_splash",
+    "stream"
+   ],
+   "want": [
+    "big_splash"
+   ]
+  },
+  {
+   "text": "Snip, snap, snout, this tale's told out.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "snip snap snout this tale's told out",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "There was an old sow with three little pigs.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "pig"
+   ]
+  },
+  {
+   "text": "There was an old sow with three little pigs.",
+   "skip": [
+    "pig"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "There was an old sow with three little pigs.",
+   "skip": [],
+   "rest": [
+    "pig"
+   ],
+   "want": []
+  },
+  {
+   "text": "there was an old sow with three little pigs",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "pig"
+   ]
+  },
+  {
+   "text": "there was an old sow with three little pigs",
+   "skip": [
+    "pig"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "there was an old sow with three little pigs",
+   "skip": [],
+   "rest": [
+    "pig"
+   ],
+   "want": []
+  },
+  {
+   "text": "The first little pig built his house of straw.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "pig"
+   ]
+  },
+  {
+   "text": "The first little pig built his house of straw.",
+   "skip": [
+    "pig"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "The first little pig built his house of straw.",
+   "skip": [],
+   "rest": [
+    "pig"
+   ],
+   "want": []
+  },
+  {
+   "text": "the first little pig built his house of straw",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "pig"
+   ]
+  },
+  {
+   "text": "the first little pig built his house of straw",
+   "skip": [
+    "pig"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "the first little pig built his house of straw",
+   "skip": [],
+   "rest": [
+    "pig"
+   ],
+   "want": []
+  },
+  {
+   "text": "Presently along came a wolf, and knocked at the door.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "wolf",
+    "knock"
+   ]
+  },
+  {
+   "text": "Presently along came a wolf, and knocked at the door.",
+   "skip": [
+    "wolf"
+   ],
+   "rest": [],
+   "want": [
+    "wolf_growl",
+    "knock"
+   ]
+  },
+  {
+   "text": "Presently along came a wolf, and knocked at the door.",
+   "skip": [],
+   "rest": [
+    "wolf",
+    "knock"
+   ],
+   "want": [
+    "wolf_growl",
+    "knock"
+   ]
+  },
+  {
+   "text": "presently along came a wolf and knocked at the door",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "wolf",
+    "knock"
+   ]
+  },
+  {
+   "text": "presently along came a wolf and knocked at the door",
+   "skip": [
+    "wolf"
+   ],
+   "rest": [],
+   "want": [
+    "wolf_growl",
+    "knock"
+   ]
+  },
+  {
+   "text": "presently along came a wolf and knocked at the door",
+   "skip": [],
+   "rest": [
+    "wolf",
+    "knock"
+   ],
+   "want": [
+    "wolf_growl",
+    "knock"
+   ]
+  },
+  {
+   "text": "Little pig, little pig, let me come in.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "pig"
+   ]
+  },
+  {
+   "text": "Little pig, little pig, let me come in.",
+   "skip": [
+    "pig"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Little pig, little pig, let me come in.",
+   "skip": [],
+   "rest": [
+    "pig"
+   ],
+   "want": []
+  },
+  {
+   "text": "little pig little pig let me come in",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "pig"
+   ]
+  },
+  {
+   "text": "little pig little pig let me come in",
+   "skip": [
+    "pig"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "little pig little pig let me come in",
+   "skip": [],
+   "rest": [
+    "pig"
+   ],
+   "want": []
+  },
+  {
+   "text": "No, no, by the hair of my chinny chin chin.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "no no by the hair of my chinny chin chin",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Then I'll huff, and I'll puff, and I'll blow your house in.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "puff"
+   ]
+  },
+  {
+   "text": "Then I'll huff, and I'll puff, and I'll blow your house in.",
+   "skip": [
+    "puff"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Then I'll huff, and I'll puff, and I'll blow your house in.",
+   "skip": [],
+   "rest": [
+    "puff"
+   ],
+   "want": [
+    "puff"
+   ]
+  },
+  {
+   "text": "then i'll huff and i'll puff and i'll blow your house in",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "puff"
+   ]
+  },
+  {
+   "text": "then i'll huff and i'll puff and i'll blow your house in",
+   "skip": [
+    "puff"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "then i'll huff and i'll puff and i'll blow your house in",
+   "skip": [],
+   "rest": [
+    "puff"
+   ],
+   "want": [
+    "puff"
+   ]
+  },
+  {
+   "text": "So he huffed, and he puffed, and he blew the house in.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "puff"
+   ]
+  },
+  {
+   "text": "So he huffed, and he puffed, and he blew the house in.",
+   "skip": [
+    "puff"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "So he huffed, and he puffed, and he blew the house in.",
+   "skip": [],
+   "rest": [
+    "puff"
+   ],
+   "want": [
+    "puff"
+   ]
+  },
+  {
+   "text": "so he huffed and he puffed and he blew the house in",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "puff"
+   ]
+  },
+  {
+   "text": "so he huffed and he puffed and he blew the house in",
+   "skip": [
+    "puff"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "so he huffed and he puffed and he blew the house in",
+   "skip": [],
+   "rest": [
+    "puff"
+   ],
+   "want": [
+    "puff"
+   ]
+  },
+  {
+   "text": "The third little pig built his house of bricks.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "pig"
+   ]
+  },
+  {
+   "text": "The third little pig built his house of bricks.",
+   "skip": [
+    "pig"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "The third little pig built his house of bricks.",
+   "skip": [],
+   "rest": [
+    "pig"
+   ],
+   "want": []
+  },
+  {
+   "text": "the third little pig built his house of bricks",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "pig"
+   ]
+  },
+  {
+   "text": "the third little pig built his house of bricks",
+   "skip": [
+    "pig"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "the third little pig built his house of bricks",
+   "skip": [],
+   "rest": [
+    "pig"
+   ],
+   "want": []
+  },
+  {
+   "text": "The wolf huffed and puffed, but he could not get the house down.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "wolf",
+    "puff"
+   ]
+  },
+  {
+   "text": "The wolf huffed and puffed, but he could not get the house down.",
+   "skip": [
+    "wolf"
+   ],
+   "rest": [],
+   "want": [
+    "wolf_growl",
+    "puff"
+   ]
+  },
+  {
+   "text": "The wolf huffed and puffed, but he could not get the house down.",
+   "skip": [],
+   "rest": [
+    "wolf",
+    "puff"
+   ],
+   "want": [
+    "wolf_growl",
+    "puff"
+   ]
+  },
+  {
+   "text": "the wolf huffed and puffed but he could not get the house down",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "wolf",
+    "puff"
+   ]
+  },
+  {
+   "text": "the wolf huffed and puffed but he could not get the house down",
+   "skip": [
+    "wolf"
+   ],
+   "rest": [],
+   "want": [
+    "wolf_growl",
+    "puff"
+   ]
+  },
+  {
+   "text": "the wolf huffed and puffed but he could not get the house down",
+   "skip": [],
+   "rest": [
+    "wolf",
+    "puff"
+   ],
+   "want": [
+    "wolf_growl",
+    "puff"
+   ]
+  },
+  {
+   "text": "The little pig hung a pot full of water over a blazing fire.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "pig"
+   ]
+  },
+  {
+   "text": "The little pig hung a pot full of water over a blazing fire.",
+   "skip": [
+    "pig"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "The little pig hung a pot full of water over a blazing fire.",
+   "skip": [],
+   "rest": [
+    "pig"
+   ],
+   "want": []
+  },
+  {
+   "text": "the little pig hung a pot full of water over a blazing fire",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "pig"
+   ]
+  },
+  {
+   "text": "the little pig hung a pot full of water over a blazing fire",
+   "skip": [
+    "pig"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "the little pig hung a pot full of water over a blazing fire",
+   "skip": [],
+   "rest": [
+    "pig"
+   ],
+   "want": []
+  },
+  {
+   "text": "The wolf came down the chimney and fell into the pot with a great splash.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "wolf",
+    "splash"
+   ]
+  },
+  {
+   "text": "The wolf came down the chimney and fell into the pot with a great splash.",
+   "skip": [
+    "wolf"
+   ],
+   "rest": [],
+   "want": [
+    "wolf_growl",
+    "splash"
+   ]
+  },
+  {
+   "text": "The wolf came down the chimney and fell into the pot with a great splash.",
+   "skip": [],
+   "rest": [
+    "wolf",
+    "splash"
+   ],
+   "want": [
+    "wolf_growl",
+    "splash"
+   ]
+  },
+  {
+   "text": "the wolf came down the chimney and fell into the pot with a great splash",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "wolf",
+    "splash"
+   ]
+  },
+  {
+   "text": "the wolf came down the chimney and fell into the pot with a great splash",
+   "skip": [
+    "wolf"
+   ],
+   "rest": [],
+   "want": [
+    "wolf_growl",
+    "splash"
+   ]
+  },
+  {
+   "text": "the wolf came down the chimney and fell into the pot with a great splash",
+   "skip": [],
+   "rest": [
+    "wolf",
+    "splash"
+   ],
+   "want": [
+    "wolf_growl",
+    "splash"
+   ]
+  },
+  {
+   "text": "And the little pig lived happily ever afterwards.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "pig"
+   ]
+  },
+  {
+   "text": "And the little pig lived happily ever afterwards.",
+   "skip": [
+    "pig"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "And the little pig lived happily ever afterwards.",
+   "skip": [],
+   "rest": [
+    "pig"
+   ],
+   "want": []
+  },
+  {
+   "text": "and the little pig lived happily ever afterwards",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "pig"
+   ]
+  },
+  {
+   "text": "and the little pig lived happily ever afterwards",
+   "skip": [
+    "pig"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "and the little pig lived happily ever afterwards",
+   "skip": [],
+   "rest": [
+    "pig"
+   ],
+   "want": []
+  },
+  {
+   "text": "Once upon a time there were three bears who lived together in a house in a wood.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "dino_growl"
+   ]
+  },
+  {
+   "text": "Once upon a time there were three bears who lived together in a house in a wood.",
+   "skip": [
+    "dino_growl"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Once upon a time there were three bears who lived together in a house in a wood.",
+   "skip": [],
+   "rest": [
+    "dino_growl"
+   ],
+   "want": []
+  },
+  {
+   "text": "once upon a time there were three bears who lived together in a house in a wood",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "dino_growl"
+   ]
+  },
+  {
+   "text": "once upon a time there were three bears who lived together in a house in a wood",
+   "skip": [
+    "dino_growl"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "once upon a time there were three bears who lived together in a house in a wood",
+   "skip": [],
+   "rest": [
+    "dino_growl"
+   ],
+   "want": []
+  },
+  {
+   "text": "They made porridge for their breakfast and poured it into their bowls.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "slurp"
+   ]
+  },
+  {
+   "text": "They made porridge for their breakfast and poured it into their bowls.",
+   "skip": [
+    "slurp"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "They made porridge for their breakfast and poured it into their bowls.",
+   "skip": [],
+   "rest": [
+    "slurp"
+   ],
+   "want": []
+  },
+  {
+   "text": "they made porridge for their breakfast and poured it into their bowls",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "slurp"
+   ]
+  },
+  {
+   "text": "they made porridge for their breakfast and poured it into their bowls",
+   "skip": [
+    "slurp"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "they made porridge for their breakfast and poured it into their bowls",
+   "skip": [],
+   "rest": [
+    "slurp"
+   ],
+   "want": []
+  },
+  {
+   "text": "A little girl named Goldilocks came to the house and knocked at the door.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "knock"
+   ]
+  },
+  {
+   "text": "A little girl named Goldilocks came to the house and knocked at the door.",
+   "skip": [
+    "knock"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "A little girl named Goldilocks came to the house and knocked at the door.",
+   "skip": [],
+   "rest": [
+    "knock"
+   ],
+   "want": [
+    "knock"
+   ]
+  },
+  {
+   "text": "a little girl named goldilocks came to the house and knocked at the door",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "knock"
+   ]
+  },
+  {
+   "text": "a little girl named goldilocks came to the house and knocked at the door",
+   "skip": [
+    "knock"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "a little girl named goldilocks came to the house and knocked at the door",
+   "skip": [],
+   "rest": [
+    "knock"
+   ],
+   "want": [
+    "knock"
+   ]
+  },
+  {
+   "text": "She tasted the porridge of the little wee bear, and ate it all up.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "slurp",
+    "dino_growl"
+   ]
+  },
+  {
+   "text": "She tasted the porridge of the little wee bear, and ate it all up.",
+   "skip": [
+    "slurp"
+   ],
+   "rest": [],
+   "want": [
+    "dino_growl"
+   ]
+  },
+  {
+   "text": "She tasted the porridge of the little wee bear, and ate it all up.",
+   "skip": [],
+   "rest": [
+    "slurp",
+    "dino_growl"
+   ],
+   "want": []
+  },
+  {
+   "text": "she tasted the porridge of the little wee bear and ate it all up",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "slurp",
+    "dino_growl"
+   ]
+  },
+  {
+   "text": "she tasted the porridge of the little wee bear and ate it all up",
+   "skip": [
+    "slurp"
+   ],
+   "rest": [],
+   "want": [
+    "dino_growl"
+   ]
+  },
+  {
+   "text": "she tasted the porridge of the little wee bear and ate it all up",
+   "skip": [],
+   "rest": [
+    "slurp",
+    "dino_growl"
+   ],
+   "want": []
+  },
+  {
+   "text": "Then she sat in the little chair, and it broke all to pieces.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "crack"
+   ]
+  },
+  {
+   "text": "Then she sat in the little chair, and it broke all to pieces.",
+   "skip": [
+    "crack"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Then she sat in the little chair, and it broke all to pieces.",
+   "skip": [],
+   "rest": [
+    "crack"
+   ],
+   "want": [
+    "crack"
+   ]
+  },
+  {
+   "text": "then she sat in the little chair and it broke all to pieces",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "crack"
+   ]
+  },
+  {
+   "text": "then she sat in the little chair and it broke all to pieces",
+   "skip": [
+    "crack"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "then she sat in the little chair and it broke all to pieces",
+   "skip": [],
+   "rest": [
+    "crack"
+   ],
+   "want": [
+    "crack"
+   ]
+  },
+  {
+   "text": "Then Goldilocks went upstairs and fell fast asleep in the little bed.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "footsteps",
+    "snore_big"
+   ]
+  },
+  {
+   "text": "Then Goldilocks went upstairs and fell fast asleep in the little bed.",
+   "skip": [
+    "footsteps"
+   ],
+   "rest": [],
+   "want": [
+    "snore_big"
+   ]
+  },
+  {
+   "text": "Then Goldilocks went upstairs and fell fast asleep in the little bed.",
+   "skip": [],
+   "rest": [
+    "footsteps",
+    "snore_big"
+   ],
+   "want": [
+    "footsteps",
+    "snore_big"
+   ]
+  },
+  {
+   "text": "then goldilocks went upstairs and fell fast asleep in the little bed",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "footsteps",
+    "snore_big"
+   ]
+  },
+  {
+   "text": "then goldilocks went upstairs and fell fast asleep in the little bed",
+   "skip": [
+    "footsteps"
+   ],
+   "rest": [],
+   "want": [
+    "snore_big"
+   ]
+  },
+  {
+   "text": "then goldilocks went upstairs and fell fast asleep in the little bed",
+   "skip": [],
+   "rest": [
+    "footsteps",
+    "snore_big"
+   ],
+   "want": [
+    "footsteps",
+    "snore_big"
+   ]
+  },
+  {
+   "text": "Somebody has been eating my porridge, said the great big bear in his great, rough, gruff voice.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "slurp",
+    "dino_growl"
+   ]
+  },
+  {
+   "text": "Somebody has been eating my porridge, said the great big bear in his great, rough, gruff voice.",
+   "skip": [
+    "slurp"
+   ],
+   "rest": [],
+   "want": [
+    "dino_growl"
+   ]
+  },
+  {
+   "text": "Somebody has been eating my porridge, said the great big bear in his great, rough, gruff voice.",
+   "skip": [],
+   "rest": [
+    "slurp",
+    "dino_growl"
+   ],
+   "want": []
+  },
+  {
+   "text": "somebody has been eating my porridge said the great big bear in his great rough gruff voice",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "slurp",
+    "dino_growl"
+   ]
+  },
+  {
+   "text": "somebody has been eating my porridge said the great big bear in his great rough gruff voice",
+   "skip": [
+    "slurp"
+   ],
+   "rest": [],
+   "want": [
+    "dino_growl"
+   ]
+  },
+  {
+   "text": "somebody has been eating my porridge said the great big bear in his great rough gruff voice",
+   "skip": [],
+   "rest": [
+    "slurp",
+    "dino_growl"
+   ],
+   "want": []
+  },
+  {
+   "text": "Somebody has been sitting in my chair, and has broken it all to pieces, cried the little wee bear.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "crack",
+    "dino_growl"
+   ]
+  },
+  {
+   "text": "Somebody has been sitting in my chair, and has broken it all to pieces, cried the little wee bear.",
+   "skip": [
+    "crack"
+   ],
+   "rest": [],
+   "want": [
+    "dino_growl"
+   ]
+  },
+  {
+   "text": "Somebody has been sitting in my chair, and has broken it all to pieces, cried the little wee bear.",
+   "skip": [],
+   "rest": [
+    "crack",
+    "dino_growl"
+   ],
+   "want": [
+    "crack"
+   ]
+  },
+  {
+   "text": "somebody has been sitting in my chair and has broken it all to pieces cried the little wee bear",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "crack",
+    "dino_growl"
+   ]
+  },
+  {
+   "text": "somebody has been sitting in my chair and has broken it all to pieces cried the little wee bear",
+   "skip": [
+    "crack"
+   ],
+   "rest": [],
+   "want": [
+    "dino_growl"
+   ]
+  },
+  {
+   "text": "somebody has been sitting in my chair and has broken it all to pieces cried the little wee bear",
+   "skip": [],
+   "rest": [
+    "crack",
+    "dino_growl"
+   ],
+   "want": [
+    "crack"
+   ]
+  },
+  {
+   "text": "Goldilocks woke up, jumped out of the window, and ran away.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "running"
+   ]
+  },
+  {
+   "text": "Goldilocks woke up, jumped out of the window, and ran away.",
+   "skip": [
+    "running"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Goldilocks woke up, jumped out of the window, and ran away.",
+   "skip": [],
+   "rest": [
+    "running"
+   ],
+   "want": [
+    "running"
+   ]
+  },
+  {
+   "text": "goldilocks woke up jumped out of the window and ran away",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "running"
+   ]
+  },
+  {
+   "text": "goldilocks woke up jumped out of the window and ran away",
+   "skip": [
+    "running"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "goldilocks woke up jumped out of the window and ran away",
+   "skip": [],
+   "rest": [
+    "running"
+   ],
+   "want": [
+    "running"
+   ]
+  },
+  {
+   "text": "One day Henny Penny was picking up corn in the yard when, whack, an acorn hit her upon the head.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "hen",
+    "pumpkin_thump"
+   ]
+  },
+  {
+   "text": "One day Henny Penny was picking up corn in the yard when, whack, an acorn hit her upon the head.",
+   "skip": [
+    "hen"
+   ],
+   "rest": [],
+   "want": [
+    "pumpkin_thump"
+   ]
+  },
+  {
+   "text": "One day Henny Penny was picking up corn in the yard when, whack, an acorn hit her upon the head.",
+   "skip": [],
+   "rest": [
+    "hen",
+    "pumpkin_thump"
+   ],
+   "want": [
+    "pumpkin_thump"
+   ]
+  },
+  {
+   "text": "one day henny penny was picking up corn in the yard when whack an acorn hit her upon the head",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "hen",
+    "pumpkin_thump"
+   ]
+  },
+  {
+   "text": "one day henny penny was picking up corn in the yard when whack an acorn hit her upon the head",
+   "skip": [
+    "hen"
+   ],
+   "rest": [],
+   "want": [
+    "pumpkin_thump"
+   ]
+  },
+  {
+   "text": "one day henny penny was picking up corn in the yard when whack an acorn hit her upon the head",
+   "skip": [],
+   "rest": [
+    "hen",
+    "pumpkin_thump"
+   ],
+   "want": [
+    "pumpkin_thump"
+   ]
+  },
+  {
+   "text": "Goodness gracious me, said Henny Penny, the sky is falling, I must go and tell the king.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "hen"
+   ]
+  },
+  {
+   "text": "Goodness gracious me, said Henny Penny, the sky is falling, I must go and tell the king.",
+   "skip": [
+    "hen"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Goodness gracious me, said Henny Penny, the sky is falling, I must go and tell the king.",
+   "skip": [],
+   "rest": [
+    "hen"
+   ],
+   "want": []
+  },
+  {
+   "text": "goodness gracious me said henny penny the sky is falling i must go and tell the king",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "hen"
+   ]
+  },
+  {
+   "text": "goodness gracious me said henny penny the sky is falling i must go and tell the king",
+   "skip": [
+    "hen"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "goodness gracious me said henny penny the sky is falling i must go and tell the king",
+   "skip": [],
+   "rest": [
+    "hen"
+   ],
+   "want": []
+  },
+  {
+   "text": "She went along until she met Cocky Locky.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "rooster"
+   ]
+  },
+  {
+   "text": "She went along until she met Cocky Locky.",
+   "skip": [
+    "rooster"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "She went along until she met Cocky Locky.",
+   "skip": [],
+   "rest": [
+    "rooster"
+   ],
+   "want": []
+  },
+  {
+   "text": "she went along until she met cocky locky",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "rooster"
+   ]
+  },
+  {
+   "text": "she went along until she met cocky locky",
+   "skip": [
+    "rooster"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "she went along until she met cocky locky",
+   "skip": [],
+   "rest": [
+    "rooster"
+   ],
+   "want": []
+  },
+  {
+   "text": "Then they met Ducky Daddles.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "duck"
+   ]
+  },
+  {
+   "text": "Then they met Ducky Daddles.",
+   "skip": [
+    "duck"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Then they met Ducky Daddles.",
+   "skip": [],
+   "rest": [
+    "duck"
+   ],
+   "want": []
+  },
+  {
+   "text": "then they met ducky daddles",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "duck"
+   ]
+  },
+  {
+   "text": "then they met ducky daddles",
+   "skip": [
+    "duck"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "then they met ducky daddles",
+   "skip": [],
+   "rest": [
+    "duck"
+   ],
+   "want": []
+  },
+  {
+   "text": "Then they met Goosey Poosey.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "goose"
+   ]
+  },
+  {
+   "text": "Then they met Goosey Poosey.",
+   "skip": [
+    "goose"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Then they met Goosey Poosey.",
+   "skip": [],
+   "rest": [
+    "goose"
+   ],
+   "want": []
+  },
+  {
+   "text": "then they met goosey poosey",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "goose"
+   ]
+  },
+  {
+   "text": "then they met goosey poosey",
+   "skip": [
+    "goose"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "then they met goosey poosey",
+   "skip": [],
+   "rest": [
+    "goose"
+   ],
+   "want": []
+  },
+  {
+   "text": "Then they met Turkey Lurkey.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "turkey"
+   ]
+  },
+  {
+   "text": "Then they met Turkey Lurkey.",
+   "skip": [
+    "turkey"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Then they met Turkey Lurkey.",
+   "skip": [],
+   "rest": [
+    "turkey"
+   ],
+   "want": []
+  },
+  {
+   "text": "then they met turkey lurkey",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "turkey"
+   ]
+  },
+  {
+   "text": "then they met turkey lurkey",
+   "skip": [
+    "turkey"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "then they met turkey lurkey",
+   "skip": [],
+   "rest": [
+    "turkey"
+   ],
+   "want": []
+  },
+  {
+   "text": "So they all went along until they met Foxy Woxy.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "so they all went along until they met foxy woxy",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Foxy Woxy said, I know the proper way, shall I show it to you?",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "foxy woxy said i know the proper way shall i show it to you",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "They went into a dark, narrow hole, the door of Foxy Woxy's cave.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "they went into a dark narrow hole the door of foxy woxy's cave",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Henny Penny turned tail and ran back home, so she never told the king the sky was falling.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "hen"
+   ]
+  },
+  {
+   "text": "Henny Penny turned tail and ran back home, so she never told the king the sky was falling.",
+   "skip": [
+    "hen"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Henny Penny turned tail and ran back home, so she never told the king the sky was falling.",
+   "skip": [],
+   "rest": [
+    "hen"
+   ],
+   "want": []
+  },
+  {
+   "text": "henny penny turned tail and ran back home so she never told the king the sky was falling",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "hen"
+   ]
+  },
+  {
+   "text": "henny penny turned tail and ran back home so she never told the king the sky was falling",
+   "skip": [
+    "hen"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "henny penny turned tail and ran back home so she never told the king the sky was falling",
+   "skip": [],
+   "rest": [
+    "hen"
+   ],
+   "want": []
+  },
+  {
+   "text": "Many years ago there was an emperor who was so fond of new clothes that he spent all his money on them.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "many years ago there was an emperor who was so fond of new clothes that he spent all his money on them",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "One day two swindlers came, and said they could weave the finest cloth anyone could imagine.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "one day two swindlers came and said they could weave the finest cloth anyone could imagine",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "So the emperor walked in the procession under the beautiful canopy.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "trumpet"
+   ]
+  },
+  {
+   "text": "So the emperor walked in the procession under the beautiful canopy.",
+   "skip": [
+    "trumpet"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "So the emperor walked in the procession under the beautiful canopy.",
+   "skip": [],
+   "rest": [
+    "trumpet"
+   ],
+   "want": []
+  },
+  {
+   "text": "so the emperor walked in the procession under the beautiful canopy",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "trumpet"
+   ]
+  },
+  {
+   "text": "so the emperor walked in the procession under the beautiful canopy",
+   "skip": [
+    "trumpet"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "so the emperor walked in the procession under the beautiful canopy",
+   "skip": [],
+   "rest": [
+    "trumpet"
+   ],
+   "want": []
+  },
+  {
+   "text": "All the people in the street said, how beautiful the emperor's new clothes are!",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "crowd"
+   ]
+  },
+  {
+   "text": "All the people in the street said, how beautiful the emperor's new clothes are!",
+   "skip": [
+    "crowd"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "All the people in the street said, how beautiful the emperor's new clothes are!",
+   "skip": [],
+   "rest": [
+    "crowd"
+   ],
+   "want": [
+    "crowd"
+   ]
+  },
+  {
+   "text": "all the people in the street said how beautiful the emperor's new clothes are",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "crowd"
+   ]
+  },
+  {
+   "text": "all the people in the street said how beautiful the emperor's new clothes are",
+   "skip": [
+    "crowd"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "all the people in the street said how beautiful the emperor's new clothes are",
+   "skip": [],
+   "rest": [
+    "crowd"
+   ],
+   "want": [
+    "crowd"
+   ]
+  },
+  {
+   "text": "But he has nothing on at all, said a little child.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "but he has nothing on at all said a little child",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "And one whispered to another what the child had said.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "crowd"
+   ]
+  },
+  {
+   "text": "And one whispered to another what the child had said.",
+   "skip": [
+    "crowd"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "And one whispered to another what the child had said.",
+   "skip": [],
+   "rest": [
+    "crowd"
+   ],
+   "want": [
+    "crowd"
+   ]
+  },
+  {
+   "text": "and one whispered to another what the child had said",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "crowd"
+   ]
+  },
+  {
+   "text": "and one whispered to another what the child had said",
+   "skip": [
+    "crowd"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "and one whispered to another what the child had said",
+   "skip": [],
+   "rest": [
+    "crowd"
+   ],
+   "want": [
+    "crowd"
+   ]
+  },
+  {
+   "text": "But he has nothing on at all, cried all the people at last.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "crowd"
+   ]
+  },
+  {
+   "text": "But he has nothing on at all, cried all the people at last.",
+   "skip": [
+    "crowd"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "But he has nothing on at all, cried all the people at last.",
+   "skip": [],
+   "rest": [
+    "crowd"
+   ],
+   "want": [
+    "crowd"
+   ]
+  },
+  {
+   "text": "but he has nothing on at all cried all the people at last",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "crowd"
+   ]
+  },
+  {
+   "text": "but he has nothing on at all cried all the people at last",
+   "skip": [
+    "crowd"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "but he has nothing on at all cried all the people at last",
+   "skip": [],
+   "rest": [
+    "crowd"
+   ],
+   "want": [
+    "crowd"
+   ]
+  },
+  {
+   "text": "And the chamberlains walked on, holding the train that was not there.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "and the chamberlains walked on holding the train that was not there",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "She was glad that Peter had not closed the gate and decided to take a nice swim in the deep pond in the meadow",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "splash",
+    "grass_swish"
+   ]
+  },
+  {
+   "text": "She was glad that Peter had not closed the gate and decided to take a nice swim in the deep pond in the meadow",
+   "skip": [
+    "splash"
+   ],
+   "rest": [],
+   "want": [
+    "grass_swish"
+   ]
+  },
+  {
+   "text": "She was glad that Peter had not closed the gate and decided to take a nice swim in the deep pond in the meadow",
+   "skip": [],
+   "rest": [
+    "splash",
+    "grass_swish"
+   ],
+   "want": [
+    "splash"
+   ]
+  },
+  {
+   "text": "she was glad that peter had not closed the gate and decided to take a nice swim in the deep pond in the meadow",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "splash",
+    "grass_swish"
+   ]
+  },
+  {
+   "text": "she was glad that peter had not closed the gate and decided to take a nice swim in the deep pond in the meadow",
+   "skip": [
+    "splash"
+   ],
+   "rest": [],
+   "want": [
+    "grass_swish"
+   ]
+  },
+  {
+   "text": "she was glad that peter had not closed the gate and decided to take a nice swim in the deep pond in the meadow",
+   "skip": [],
+   "rest": [
+    "splash",
+    "grass_swish"
+   ],
+   "want": [
+    "splash"
+   ]
+  },
+  {
+   "text": "The dog barked at the cat.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "dog",
+    "cat"
+   ]
+  },
+  {
+   "text": "The dog barked at the cat.",
+   "skip": [
+    "dog"
+   ],
+   "rest": [],
+   "want": [
+    "cat"
+   ]
+  },
+  {
+   "text": "The dog barked at the cat.",
+   "skip": [],
+   "rest": [
+    "dog",
+    "cat"
+   ],
+   "want": [
+    "dog"
+   ]
+  },
+  {
+   "text": "the dog barked at the cat",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "dog",
+    "cat"
+   ]
+  },
+  {
+   "text": "the dog barked at the cat",
+   "skip": [
+    "dog"
+   ],
+   "rest": [],
+   "want": [
+    "cat"
+   ]
+  },
+  {
+   "text": "the dog barked at the cat",
+   "skip": [],
+   "rest": [
+    "dog",
+    "cat"
+   ],
+   "want": [
+    "dog"
+   ]
+  },
+  {
+   "text": "The dog did not bark.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "the dog did not bark",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "The donkey brayed, the dog barked, the cat mewed and the rooster crowed.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "donkey",
+    "dog",
+    "cat",
+    "rooster"
+   ]
+  },
+  {
+   "text": "The donkey brayed, the dog barked, the cat mewed and the rooster crowed.",
+   "skip": [
+    "donkey"
+   ],
+   "rest": [],
+   "want": [
+    "dog",
+    "cat",
+    "rooster"
+   ]
+  },
+  {
+   "text": "The donkey brayed, the dog barked, the cat mewed and the rooster crowed.",
+   "skip": [],
+   "rest": [
+    "donkey",
+    "dog",
+    "cat",
+    "rooster"
+   ],
+   "want": [
+    "donkey",
+    "dog",
+    "cat",
+    "rooster"
+   ]
+  },
+  {
+   "text": "the donkey brayed the dog barked the cat mewed and the rooster crowed",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "donkey",
+    "dog",
+    "cat",
+    "rooster"
+   ]
+  },
+  {
+   "text": "the donkey brayed the dog barked the cat mewed and the rooster crowed",
+   "skip": [
+    "donkey"
+   ],
+   "rest": [],
+   "want": [
+    "dog",
+    "cat",
+    "rooster"
+   ]
+  },
+  {
+   "text": "the donkey brayed the dog barked the cat mewed and the rooster crowed",
+   "skip": [],
+   "rest": [
+    "donkey",
+    "dog",
+    "cat",
+    "rooster"
+   ],
+   "want": [
+    "donkey",
+    "dog",
+    "cat",
+    "rooster"
+   ]
+  },
+  {
+   "text": "The dog, the cat, the cow, the pig and the sheep went to town.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "dog",
+    "cat",
+    "cow",
+    "pig"
+   ]
+  },
+  {
+   "text": "The dog, the cat, the cow, the pig and the sheep went to town.",
+   "skip": [
+    "dog"
+   ],
+   "rest": [],
+   "want": [
+    "cat",
+    "cow",
+    "pig",
+    "sheep"
+   ]
+  },
+  {
+   "text": "The dog, the cat, the cow, the pig and the sheep went to town.",
+   "skip": [],
+   "rest": [
+    "dog",
+    "cat",
+    "cow",
+    "pig"
+   ],
+   "want": [
+    "sheep"
+   ]
+  },
+  {
+   "text": "the dog the cat the cow the pig and the sheep went to town",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "dog",
+    "cat",
+    "cow",
+    "pig"
+   ]
+  },
+  {
+   "text": "the dog the cat the cow the pig and the sheep went to town",
+   "skip": [
+    "dog"
+   ],
+   "rest": [],
+   "want": [
+    "cat",
+    "cow",
+    "pig",
+    "sheep"
+   ]
+  },
+  {
+   "text": "the dog the cat the cow the pig and the sheep went to town",
+   "skip": [],
+   "rest": [
+    "dog",
+    "cat",
+    "cow",
+    "pig"
+   ],
+   "want": [
+    "sheep"
+   ]
+  },
+  {
+   "text": "The penguin honked.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "penguin_honk"
+   ]
+  },
+  {
+   "text": "The penguin honked.",
+   "skip": [
+    "penguin_honk"
+   ],
+   "rest": [],
+   "want": [
+    "goose"
+   ]
+  },
+  {
+   "text": "The penguin honked.",
+   "skip": [],
+   "rest": [
+    "penguin_honk"
+   ],
+   "want": [
+    "penguin_honk"
+   ]
+  },
+  {
+   "text": "the penguin honked",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "penguin_honk"
+   ]
+  },
+  {
+   "text": "the penguin honked",
+   "skip": [
+    "penguin_honk"
+   ],
+   "rest": [],
+   "want": [
+    "goose"
+   ]
+  },
+  {
+   "text": "the penguin honked",
+   "skip": [],
+   "rest": [
+    "penguin_honk"
+   ],
+   "want": [
+    "penguin_honk"
+   ]
+  },
+  {
+   "text": "The goose honked.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "goose"
+   ]
+  },
+  {
+   "text": "The goose honked.",
+   "skip": [
+    "goose"
+   ],
+   "rest": [],
+   "want": [
+    "penguin_honk"
+   ]
+  },
+  {
+   "text": "The goose honked.",
+   "skip": [],
+   "rest": [
+    "goose"
+   ],
+   "want": [
+    "goose"
+   ]
+  },
+  {
+   "text": "the goose honked",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "goose"
+   ]
+  },
+  {
+   "text": "the goose honked",
+   "skip": [
+    "goose"
+   ],
+   "rest": [],
+   "want": [
+    "penguin_honk"
+   ]
+  },
+  {
+   "text": "the goose honked",
+   "skip": [],
+   "rest": [
+    "goose"
+   ],
+   "want": [
+    "goose"
+   ]
+  },
+  {
+   "text": "A car honked.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "goose"
+   ]
+  },
+  {
+   "text": "A car honked.",
+   "skip": [
+    "goose"
+   ],
+   "rest": [],
+   "want": [
+    "penguin_honk"
+   ]
+  },
+  {
+   "text": "A car honked.",
+   "skip": [],
+   "rest": [
+    "goose"
+   ],
+   "want": [
+    "goose"
+   ]
+  },
+  {
+   "text": "a car honked",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "goose"
+   ]
+  },
+  {
+   "text": "a car honked",
+   "skip": [
+    "goose"
+   ],
+   "rest": [],
+   "want": [
+    "penguin_honk"
+   ]
+  },
+  {
+   "text": "a car honked",
+   "skip": [],
+   "rest": [
+    "goose"
+   ],
+   "want": [
+    "goose"
+   ]
+  },
+  {
+   "text": "Peter had not closed the gate and the duck quacked.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "duck"
+   ]
+  },
+  {
+   "text": "Peter had not closed the gate and the duck quacked.",
+   "skip": [
+    "duck"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Peter had not closed the gate and the duck quacked.",
+   "skip": [],
+   "rest": [
+    "duck"
+   ],
+   "want": [
+    "duck"
+   ]
+  },
+  {
+   "text": "peter had not closed the gate and the duck quacked",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "duck"
+   ]
+  },
+  {
+   "text": "peter had not closed the gate and the duck quacked",
+   "skip": [
+    "duck"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "peter had not closed the gate and the duck quacked",
+   "skip": [],
+   "rest": [
+    "duck"
+   ],
+   "want": [
+    "duck"
+   ]
+  },
+  {
+   "text": "She did not see the wolf.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "she did not see the wolf",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "There was no dog, and the cat mewed.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "cat"
+   ]
+  },
+  {
+   "text": "There was no dog, and the cat mewed.",
+   "skip": [
+    "cat"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "There was no dog, and the cat mewed.",
+   "skip": [],
+   "rest": [
+    "cat"
+   ],
+   "want": [
+    "cat"
+   ]
+  },
+  {
+   "text": "there was no dog and the cat mewed",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "cat"
+   ]
+  },
+  {
+   "text": "there was no dog and the cat mewed",
+   "skip": [
+    "cat"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "there was no dog and the cat mewed",
+   "skip": [],
+   "rest": [
+    "cat"
+   ],
+   "want": [
+    "cat"
+   ]
+  },
+  {
+   "text": "There was no dog, the cat mewed.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "cat"
+   ]
+  },
+  {
+   "text": "There was no dog, the cat mewed.",
+   "skip": [
+    "cat"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "There was no dog, the cat mewed.",
+   "skip": [],
+   "rest": [
+    "cat"
+   ],
+   "want": [
+    "cat"
+   ]
+  },
+  {
+   "text": "there was no dog the cat mewed",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "He never heard the owl but the frog croaked.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "frog"
+   ]
+  },
+  {
+   "text": "He never heard the owl but the frog croaked.",
+   "skip": [
+    "frog"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "He never heard the owl but the frog croaked.",
+   "skip": [],
+   "rest": [
+    "frog"
+   ],
+   "want": [
+    "frog"
+   ]
+  },
+  {
+   "text": "he never heard the owl but the frog croaked",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "frog"
+   ]
+  },
+  {
+   "text": "he never heard the owl but the frog croaked",
+   "skip": [
+    "frog"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "he never heard the owl but the frog croaked",
+   "skip": [],
+   "rest": [
+    "frog"
+   ],
+   "want": [
+    "frog"
+   ]
+  },
+  {
+   "text": "A face like three rainy days.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "a face like three rainy days",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "It was a dark night and the rain fell on the roof.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "rain"
+   ]
+  },
+  {
+   "text": "It was a dark night and the rain fell on the roof.",
+   "skip": [
+    "rain"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "It was a dark night and the rain fell on the roof.",
+   "skip": [],
+   "rest": [
+    "rain"
+   ],
+   "want": [
+    "rain"
+   ]
+  },
+  {
+   "text": "it was a dark night and the rain fell on the roof",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "rain"
+   ]
+  },
+  {
+   "text": "it was a dark night and the rain fell on the roof",
+   "skip": [
+    "rain"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "it was a dark night and the rain fell on the roof",
+   "skip": [],
+   "rest": [
+    "rain"
+   ],
+   "want": [
+    "rain"
+   ]
+  },
+  {
+   "text": "Someone knocked on the door.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "knock"
+   ]
+  },
+  {
+   "text": "Someone knocked on the door.",
+   "skip": [
+    "knock"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Someone knocked on the door.",
+   "skip": [],
+   "rest": [
+    "knock"
+   ],
+   "want": [
+    "knock"
+   ]
+  },
+  {
+   "text": "someone knocked on the door",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "knock"
+   ]
+  },
+  {
+   "text": "someone knocked on the door",
+   "skip": [
+    "knock"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "someone knocked on the door",
+   "skip": [],
+   "rest": [
+    "knock"
+   ],
+   "want": [
+    "knock"
+   ]
+  },
+  {
+   "text": "A little dog ran to the park.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "dog"
+   ]
+  },
+  {
+   "text": "A little dog ran to the park.",
+   "skip": [
+    "dog"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "A little dog ran to the park.",
+   "skip": [],
+   "rest": [
+    "dog"
+   ],
+   "want": []
+  },
+  {
+   "text": "a little dog ran to the park",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "dog"
+   ]
+  },
+  {
+   "text": "a little dog ran to the park",
+   "skip": [
+    "dog"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "a little dog ran to the park",
+   "skip": [],
+   "rest": [
+    "dog"
+   ],
+   "want": []
+  },
+  {
+   "text": "The frog jumped into the pond.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "frog",
+    "splash"
+   ]
+  },
+  {
+   "text": "The frog jumped into the pond.",
+   "skip": [
+    "frog"
+   ],
+   "rest": [],
+   "want": [
+    "splash"
+   ]
+  },
+  {
+   "text": "The frog jumped into the pond.",
+   "skip": [],
+   "rest": [
+    "frog",
+    "splash"
+   ],
+   "want": [
+    "splash"
+   ]
+  },
+  {
+   "text": "the frog jumped into the pond",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "frog",
+    "splash"
+   ]
+  },
+  {
+   "text": "the frog jumped into the pond",
+   "skip": [
+    "frog"
+   ],
+   "rest": [],
+   "want": [
+    "splash"
+   ]
+  },
+  {
+   "text": "the frog jumped into the pond",
+   "skip": [],
+   "rest": [
+    "frog",
+    "splash"
+   ],
+   "want": [
+    "splash"
+   ]
+  },
+  {
+   "text": "The big dinosaur roared.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "dino_roar"
+   ]
+  },
+  {
+   "text": "The big dinosaur roared.",
+   "skip": [
+    "dino_roar"
+   ],
+   "rest": [],
+   "want": [
+    "troll"
+   ]
+  },
+  {
+   "text": "The big dinosaur roared.",
+   "skip": [],
+   "rest": [
+    "dino_roar"
+   ],
+   "want": [
+    "dino_roar"
+   ]
+  },
+  {
+   "text": "the big dinosaur roared",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "dino_roar"
+   ]
+  },
+  {
+   "text": "the big dinosaur roared",
+   "skip": [
+    "dino_roar"
+   ],
+   "rest": [],
+   "want": [
+    "troll"
+   ]
+  },
+  {
+   "text": "the big dinosaur roared",
+   "skip": [],
+   "rest": [
+    "dino_roar"
+   ],
+   "want": [
+    "dino_roar"
+   ]
+  },
+  {
+   "text": "She put on her shoes and went outside.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "she put on her shoes and went outside",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Once upon a time there was a girl named Mia.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "once upon a time there was a girl named mia",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Over a rickety bridge, over a stream.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "bridge_creak",
+    "stream"
+   ]
+  },
+  {
+   "text": "Over a rickety bridge, over a stream.",
+   "skip": [
+    "bridge_creak"
+   ],
+   "rest": [],
+   "want": [
+    "stream"
+   ]
+  },
+  {
+   "text": "Over a rickety bridge, over a stream.",
+   "skip": [],
+   "rest": [
+    "bridge_creak",
+    "stream"
+   ],
+   "want": [
+    "bridge_creak"
+   ]
+  },
+  {
+   "text": "over a rickety bridge over a stream",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "bridge_creak",
+    "stream"
+   ]
+  },
+  {
+   "text": "over a rickety bridge over a stream",
+   "skip": [
+    "bridge_creak"
+   ],
+   "rest": [],
+   "want": [
+    "stream"
+   ]
+  },
+  {
+   "text": "over a rickety bridge over a stream",
+   "skip": [],
+   "rest": [
+    "bridge_creak",
+    "stream"
+   ],
+   "want": [
+    "bridge_creak"
+   ]
+  },
+  {
+   "text": "They love to eat sweet grass.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "munch"
+   ]
+  },
+  {
+   "text": "They love to eat sweet grass.",
+   "skip": [
+    "munch"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "They love to eat sweet grass.",
+   "skip": [],
+   "rest": [
+    "munch"
+   ],
+   "want": [
+    "munch"
+   ]
+  },
+  {
+   "text": "they love to eat sweet grass",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "munch"
+   ]
+  },
+  {
+   "text": "they love to eat sweet grass",
+   "skip": [
+    "munch"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "they love to eat sweet grass",
+   "skip": [],
+   "rest": [
+    "munch"
+   ],
+   "want": [
+    "munch"
+   ]
+  },
+  {
+   "text": "And out from under the bridge loomed the troll.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "troll"
+   ]
+  },
+  {
+   "text": "And out from under the bridge loomed the troll.",
+   "skip": [
+    "troll"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "And out from under the bridge loomed the troll.",
+   "skip": [],
+   "rest": [
+    "troll"
+   ],
+   "want": [
+    "troll"
+   ]
+  },
+  {
+   "text": "and out from under the bridge loomed the troll",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "troll"
+   ]
+  },
+  {
+   "text": "and out from under the bridge loomed the troll",
+   "skip": [
+    "troll"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "and out from under the bridge loomed the troll",
+   "skip": [],
+   "rest": [
+    "troll"
+   ],
+   "want": [
+    "troll"
+   ]
+  },
+  {
+   "text": "Who's that trip trapping over my bridge? he roared.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "hooves",
+    "dino_roar"
+   ]
+  },
+  {
+   "text": "Who's that trip trapping over my bridge? he roared.",
+   "skip": [
+    "hooves"
+   ],
+   "rest": [],
+   "want": [
+    "dino_roar"
+   ]
+  },
+  {
+   "text": "Who's that trip trapping over my bridge? he roared.",
+   "skip": [],
+   "rest": [
+    "hooves",
+    "dino_roar"
+   ],
+   "want": [
+    "hooves",
+    "dino_roar"
+   ]
+  },
+  {
+   "text": "who's that trip trapping over my bridge he roared",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "hooves",
+    "dino_roar"
+   ]
+  },
+  {
+   "text": "who's that trip trapping over my bridge he roared",
+   "skip": [
+    "hooves"
+   ],
+   "rest": [],
+   "want": [
+    "dino_roar"
+   ]
+  },
+  {
+   "text": "who's that trip trapping over my bridge he roared",
+   "skip": [],
+   "rest": [
+    "hooves",
+    "dino_roar"
+   ],
+   "want": [
+    "hooves",
+    "dino_roar"
+   ]
+  },
+  {
+   "text": "Who's that trip trapping over my bridge? roared the troll.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "hooves",
+    "troll"
+   ]
+  },
+  {
+   "text": "Who's that trip trapping over my bridge? roared the troll.",
+   "skip": [
+    "hooves"
+   ],
+   "rest": [],
+   "want": [
+    "troll"
+   ]
+  },
+  {
+   "text": "Who's that trip trapping over my bridge? roared the troll.",
+   "skip": [],
+   "rest": [
+    "hooves",
+    "troll"
+   ],
+   "want": [
+    "hooves",
+    "troll"
+   ]
+  },
+  {
+   "text": "who's that trip trapping over my bridge roared the troll",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "hooves",
+    "troll"
+   ]
+  },
+  {
+   "text": "who's that trip trapping over my bridge roared the troll",
+   "skip": [
+    "hooves"
+   ],
+   "rest": [],
+   "want": [
+    "troll"
+   ]
+  },
+  {
+   "text": "who's that trip trapping over my bridge roared the troll",
+   "skip": [],
+   "rest": [
+    "hooves",
+    "troll"
+   ],
+   "want": [
+    "hooves",
+    "troll"
+   ]
+  },
+  {
+   "text": "him in his horns and tossing him into the stream below.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "big_splash",
+    "stream"
+   ]
+  },
+  {
+   "text": "him in his horns and tossing him into the stream below.",
+   "skip": [
+    "big_splash"
+   ],
+   "rest": [],
+   "want": [
+    "stream"
+   ]
+  },
+  {
+   "text": "him in his horns and tossing him into the stream below.",
+   "skip": [],
+   "rest": [
+    "big_splash",
+    "stream"
+   ],
+   "want": [
+    "big_splash"
+   ]
+  },
+  {
+   "text": "him in his horns and tossing him into the stream below",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "big_splash",
+    "stream"
+   ]
+  },
+  {
+   "text": "him in his horns and tossing him into the stream below",
+   "skip": [
+    "big_splash"
+   ],
+   "rest": [],
+   "want": [
+    "stream"
+   ]
+  },
+  {
+   "text": "him in his horns and tossing him into the stream below",
+   "skip": [],
+   "rest": [
+    "big_splash",
+    "stream"
+   ],
+   "want": [
+    "big_splash"
+   ]
+  },
+  {
+   "text": "The water rushed under the bridge.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "stream"
+   ]
+  },
+  {
+   "text": "The water rushed under the bridge.",
+   "skip": [
+    "stream"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "The water rushed under the bridge.",
+   "skip": [],
+   "rest": [
+    "stream"
+   ],
+   "want": [
+    "stream"
+   ]
+  },
+  {
+   "text": "the water rushed under the bridge",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "stream"
+   ]
+  },
+  {
+   "text": "the water rushed under the bridge",
+   "skip": [
+    "stream"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "the water rushed under the bridge",
+   "skip": [],
+   "rest": [
+    "stream"
+   ],
+   "want": [
+    "stream"
+   ]
+  },
+  {
+   "text": "Their swords clashed.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "sword"
+   ]
+  },
+  {
+   "text": "Their swords clashed.",
+   "skip": [
+    "sword"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Their swords clashed.",
+   "skip": [],
+   "rest": [
+    "sword"
+   ],
+   "want": [
+    "sword"
+   ]
+  },
+  {
+   "text": "their swords clashed",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "sword"
+   ]
+  },
+  {
+   "text": "their swords clashed",
+   "skip": [
+    "sword"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "their swords clashed",
+   "skip": [],
+   "rest": [
+    "sword"
+   ],
+   "want": [
+    "sword"
+   ]
+  },
+  {
+   "text": "The egg cracked open.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "egg_crack"
+   ]
+  },
+  {
+   "text": "The egg cracked open.",
+   "skip": [
+    "egg_crack"
+   ],
+   "rest": [],
+   "want": [
+    "crack"
+   ]
+  },
+  {
+   "text": "The egg cracked open.",
+   "skip": [],
+   "rest": [
+    "egg_crack"
+   ],
+   "want": [
+    "egg_crack"
+   ]
+  },
+  {
+   "text": "the egg cracked open",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "egg_crack"
+   ]
+  },
+  {
+   "text": "the egg cracked open",
+   "skip": [
+    "egg_crack"
+   ],
+   "rest": [],
+   "want": [
+    "crack"
+   ]
+  },
+  {
+   "text": "the egg cracked open",
+   "skip": [],
+   "rest": [
+    "egg_crack"
+   ],
+   "want": [
+    "egg_crack"
+   ]
+  },
+  {
+   "text": "The fire crackled.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "fire_crackle"
+   ]
+  },
+  {
+   "text": "The fire crackled.",
+   "skip": [
+    "fire_crackle"
+   ],
+   "rest": [],
+   "want": [
+    "crack"
+   ]
+  },
+  {
+   "text": "The fire crackled.",
+   "skip": [],
+   "rest": [
+    "fire_crackle"
+   ],
+   "want": [
+    "fire_crackle"
+   ]
+  },
+  {
+   "text": "the fire crackled",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "fire_crackle"
+   ]
+  },
+  {
+   "text": "the fire crackled",
+   "skip": [
+    "fire_crackle"
+   ],
+   "rest": [],
+   "want": [
+    "crack"
+   ]
+  },
+  {
+   "text": "the fire crackled",
+   "skip": [],
+   "rest": [
+    "fire_crackle"
+   ],
+   "want": [
+    "fire_crackle"
+   ]
+  },
+  {
+   "text": "The chair cracked.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "crack"
+   ]
+  },
+  {
+   "text": "The chair cracked.",
+   "skip": [
+    "crack"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "The chair cracked.",
+   "skip": [],
+   "rest": [
+    "crack"
+   ],
+   "want": [
+    "crack"
+   ]
+  },
+  {
+   "text": "the chair cracked",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "crack"
+   ]
+  },
+  {
+   "text": "the chair cracked",
+   "skip": [
+    "crack"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "the chair cracked",
+   "skip": [],
+   "rest": [
+    "crack"
+   ],
+   "want": [
+    "crack"
+   ]
+  },
+  {
+   "text": "She sat down and sobbed.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "cry"
+   ]
+  },
+  {
+   "text": "She sat down and sobbed.",
+   "skip": [
+    "cry"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "She sat down and sobbed.",
+   "skip": [],
+   "rest": [
+    "cry"
+   ],
+   "want": [
+    "cry"
+   ]
+  },
+  {
+   "text": "she sat down and sobbed",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "cry"
+   ]
+  },
+  {
+   "text": "she sat down and sobbed",
+   "skip": [
+    "cry"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "she sat down and sobbed",
+   "skip": [],
+   "rest": [
+    "cry"
+   ],
+   "want": [
+    "cry"
+   ]
+  },
+  {
+   "text": "Come back! cried the wolf.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "wolf"
+   ]
+  },
+  {
+   "text": "Come back! cried the wolf.",
+   "skip": [
+    "wolf"
+   ],
+   "rest": [],
+   "want": [
+    "wolf_growl"
+   ]
+  },
+  {
+   "text": "Come back! cried the wolf.",
+   "skip": [],
+   "rest": [
+    "wolf"
+   ],
+   "want": [
+    "wolf_growl"
+   ]
+  },
+  {
+   "text": "come back cried the wolf",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "wolf"
+   ]
+  },
+  {
+   "text": "come back cried the wolf",
+   "skip": [
+    "wolf"
+   ],
+   "rest": [],
+   "want": [
+    "wolf_growl"
+   ]
+  },
+  {
+   "text": "come back cried the wolf",
+   "skip": [],
+   "rest": [
+    "wolf"
+   ],
+   "want": [
+    "wolf_growl"
+   ]
+  },
+  {
+   "text": "He beat his drum.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "drum"
+   ]
+  },
+  {
+   "text": "He beat his drum.",
+   "skip": [
+    "drum"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "He beat his drum.",
+   "skip": [],
+   "rest": [
+    "drum"
+   ],
+   "want": [
+    "drum"
+   ]
+  },
+  {
+   "text": "he beat his drum",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "drum"
+   ]
+  },
+  {
+   "text": "he beat his drum",
+   "skip": [
+    "drum"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "he beat his drum",
+   "skip": [],
+   "rest": [
+    "drum"
+   ],
+   "want": [
+    "drum"
+   ]
+  },
+  {
+   "text": "The rocket blasted off.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "rocket"
+   ]
+  },
+  {
+   "text": "The rocket blasted off.",
+   "skip": [
+    "rocket"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "The rocket blasted off.",
+   "skip": [],
+   "rest": [
+    "rocket"
+   ],
+   "want": [
+    "rocket"
+   ]
+  },
+  {
+   "text": "the rocket blasted off",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "rocket"
+   ]
+  },
+  {
+   "text": "the rocket blasted off",
+   "skip": [
+    "rocket"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "the rocket blasted off",
+   "skip": [],
+   "rest": [
+    "rocket"
+   ],
+   "want": [
+    "rocket"
+   ]
+  },
+  {
+   "text": "Her bicycle bell rang.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "bicycle_bell"
+   ]
+  },
+  {
+   "text": "Her bicycle bell rang.",
+   "skip": [
+    "bicycle_bell"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Her bicycle bell rang.",
+   "skip": [],
+   "rest": [
+    "bicycle_bell"
+   ],
+   "want": [
+    "bicycle_bell"
+   ]
+  },
+  {
+   "text": "her bicycle bell rang",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "bicycle_bell"
+   ]
+  },
+  {
+   "text": "her bicycle bell rang",
+   "skip": [
+    "bicycle_bell"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "her bicycle bell rang",
+   "skip": [],
+   "rest": [
+    "bicycle_bell"
+   ],
+   "want": [
+    "bicycle_bell"
+   ]
+  },
+  {
+   "text": "A little bird sang in a tall tree",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "little_bird"
+   ]
+  },
+  {
+   "text": "A little bird sang in a tall tree",
+   "skip": [
+    "little_bird"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "A little bird sang in a tall tree",
+   "skip": [],
+   "rest": [
+    "little_bird"
+   ],
+   "want": [
+    "little_bird"
+   ]
+  },
+  {
+   "text": "a little bird sang in a tall tree",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "little_bird"
+   ]
+  },
+  {
+   "text": "a little bird sang in a tall tree",
+   "skip": [
+    "little_bird"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "a little bird sang in a tall tree",
+   "skip": [],
+   "rest": [
+    "little_bird"
+   ],
+   "want": [
+    "little_bird"
+   ]
+  },
+  {
+   "text": "A cat crept through the long grass",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "cat",
+    "tiptoe",
+    "grass_swish"
+   ]
+  },
+  {
+   "text": "A cat crept through the long grass",
+   "skip": [
+    "cat"
+   ],
+   "rest": [],
+   "want": [
+    "tiptoe",
+    "grass_swish"
+   ]
+  },
+  {
+   "text": "A cat crept through the long grass",
+   "skip": [],
+   "rest": [
+    "cat",
+    "tiptoe",
+    "grass_swish"
+   ],
+   "want": [
+    "tiptoe",
+    "grass_swish"
+   ]
+  },
+  {
+   "text": "a cat crept through the long grass",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "cat",
+    "tiptoe",
+    "grass_swish"
+   ]
+  },
+  {
+   "text": "a cat crept through the long grass",
+   "skip": [
+    "cat"
+   ],
+   "rest": [],
+   "want": [
+    "tiptoe",
+    "grass_swish"
+   ]
+  },
+  {
+   "text": "a cat crept through the long grass",
+   "skip": [],
+   "rest": [
+    "cat",
+    "tiptoe",
+    "grass_swish"
+   ],
+   "want": [
+    "tiptoe",
+    "grass_swish"
+   ]
+  },
+  {
+   "text": "He took Peter home and locked the gate",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "key_lock"
+   ]
+  },
+  {
+   "text": "He took Peter home and locked the gate",
+   "skip": [
+    "key_lock"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "He took Peter home and locked the gate",
+   "skip": [],
+   "rest": [
+    "key_lock"
+   ],
+   "want": [
+    "key_lock"
+   ]
+  },
+  {
+   "text": "he took peter home and locked the gate",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "key_lock"
+   ]
+  },
+  {
+   "text": "he took peter home and locked the gate",
+   "skip": [
+    "key_lock"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "he took peter home and locked the gate",
+   "skip": [],
+   "rest": [
+    "key_lock"
+   ],
+   "want": [
+    "key_lock"
+   ]
+  },
+  {
+   "text": "The wolf growled",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "wolf_growl"
+   ]
+  },
+  {
+   "text": "The wolf growled",
+   "skip": [
+    "wolf_growl"
+   ],
+   "rest": [],
+   "want": [
+    "wolf",
+    "troll"
+   ]
+  },
+  {
+   "text": "The wolf growled",
+   "skip": [],
+   "rest": [
+    "wolf_growl"
+   ],
+   "want": [
+    "wolf",
+    "wolf_growl"
+   ]
+  },
+  {
+   "text": "the wolf growled",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "wolf_growl"
+   ]
+  },
+  {
+   "text": "the wolf growled",
+   "skip": [
+    "wolf_growl"
+   ],
+   "rest": [],
+   "want": [
+    "wolf",
+    "troll"
+   ]
+  },
+  {
+   "text": "the wolf growled",
+   "skip": [],
+   "rest": [
+    "wolf_growl"
+   ],
+   "want": [
+    "wolf",
+    "wolf_growl"
+   ]
+  },
+  {
+   "text": "The bear growled",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "dino_growl"
+   ]
+  },
+  {
+   "text": "The bear growled",
+   "skip": [
+    "dino_growl"
+   ],
+   "rest": [],
+   "want": [
+    "wolf_growl"
+   ]
+  },
+  {
+   "text": "The bear growled",
+   "skip": [],
+   "rest": [
+    "dino_growl"
+   ],
+   "want": [
+    "dino_growl"
+   ]
+  },
+  {
+   "text": "the bear growled",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "dino_growl"
+   ]
+  },
+  {
+   "text": "the bear growled",
+   "skip": [
+    "dino_growl"
+   ],
+   "rest": [],
+   "want": [
+    "wolf_growl"
+   ]
+  },
+  {
+   "text": "the bear growled",
+   "skip": [],
+   "rest": [
+    "dino_growl"
+   ],
+   "want": [
+    "dino_growl"
+   ]
+  },
+  {
+   "text": "The wolf swallowed her in one gulp",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "wolf",
+    "gulp"
+   ]
+  },
+  {
+   "text": "The wolf swallowed her in one gulp",
+   "skip": [
+    "wolf"
+   ],
+   "rest": [],
+   "want": [
+    "wolf_growl",
+    "gulp"
+   ]
+  },
+  {
+   "text": "The wolf swallowed her in one gulp",
+   "skip": [],
+   "rest": [
+    "wolf",
+    "gulp"
+   ],
+   "want": [
+    "wolf_growl",
+    "gulp"
+   ]
+  },
+  {
+   "text": "the wolf swallowed her in one gulp",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "wolf",
+    "gulp"
+   ]
+  },
+  {
+   "text": "the wolf swallowed her in one gulp",
+   "skip": [
+    "wolf"
+   ],
+   "rest": [],
+   "want": [
+    "wolf_growl",
+    "gulp"
+   ]
+  },
+  {
+   "text": "the wolf swallowed her in one gulp",
+   "skip": [],
+   "rest": [
+    "wolf",
+    "gulp"
+   ],
+   "want": [
+    "wolf_growl",
+    "gulp"
+   ]
+  },
+  {
+   "text": "He ate it all up",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "he ate it all up",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "The hunters came out of the woods, shooting their guns",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "hunting_horn",
+    "timpani"
+   ]
+  },
+  {
+   "text": "The hunters came out of the woods, shooting their guns",
+   "skip": [
+    "hunting_horn"
+   ],
+   "rest": [],
+   "want": [
+    "timpani"
+   ]
+  },
+  {
+   "text": "The hunters came out of the woods, shooting their guns",
+   "skip": [],
+   "rest": [
+    "hunting_horn",
+    "timpani"
+   ],
+   "want": [
+    "timpani"
+   ]
+  },
+  {
+   "text": "the hunters came out of the woods shooting their guns",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "hunting_horn",
+    "timpani"
+   ]
+  },
+  {
+   "text": "the hunters came out of the woods shooting their guns",
+   "skip": [
+    "hunting_horn"
+   ],
+   "rest": [],
+   "want": [
+    "timpani"
+   ]
+  },
+  {
+   "text": "the hunters came out of the woods shooting their guns",
+   "skip": [],
+   "rest": [
+    "hunting_horn",
+    "timpani"
+   ],
+   "want": [
+    "timpani"
+   ]
+  },
+  {
+   "text": "They all marched to the zoo",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "marching"
+   ]
+  },
+  {
+   "text": "They all marched to the zoo",
+   "skip": [
+    "marching"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "They all marched to the zoo",
+   "skip": [],
+   "rest": [
+    "marching"
+   ],
+   "want": [
+    "marching"
+   ]
+  },
+  {
+   "text": "they all marched to the zoo",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "marching"
+   ]
+  },
+  {
+   "text": "they all marched to the zoo",
+   "skip": [
+    "marching"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "they all marched to the zoo",
+   "skip": [],
+   "rest": [
+    "marching"
+   ],
+   "want": [
+    "marching"
+   ]
+  },
+  {
+   "text": "The violins play for Peter",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "strings"
+   ]
+  },
+  {
+   "text": "The violins play for Peter",
+   "skip": [
+    "strings"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "The violins play for Peter",
+   "skip": [],
+   "rest": [
+    "strings"
+   ],
+   "want": [
+    "strings"
+   ]
+  },
+  {
+   "text": "the violins play for peter",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "strings"
+   ]
+  },
+  {
+   "text": "the violins play for peter",
+   "skip": [
+    "strings"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "the violins play for peter",
+   "skip": [],
+   "rest": [
+    "strings"
+   ],
+   "want": [
+    "strings"
+   ]
+  },
+  {
+   "text": "The kettledrums are the hunters",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "timpani",
+    "hunting_horn"
+   ]
+  },
+  {
+   "text": "The kettledrums are the hunters",
+   "skip": [
+    "timpani"
+   ],
+   "rest": [],
+   "want": [
+    "hunting_horn"
+   ]
+  },
+  {
+   "text": "The kettledrums are the hunters",
+   "skip": [],
+   "rest": [
+    "timpani",
+    "hunting_horn"
+   ],
+   "want": [
+    "timpani"
+   ]
+  },
+  {
+   "text": "the kettledrums are the hunters",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "timpani",
+    "hunting_horn"
+   ]
+  },
+  {
+   "text": "the kettledrums are the hunters",
+   "skip": [
+    "timpani"
+   ],
+   "rest": [],
+   "want": [
+    "hunting_horn"
+   ]
+  },
+  {
+   "text": "the kettledrums are the hunters",
+   "skip": [],
+   "rest": [
+    "timpani",
+    "hunting_horn"
+   ],
+   "want": [
+    "timpani"
+   ]
+  },
+  {
+   "text": "The little bird flew away",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "little_bird",
+    "bird_wings"
+   ]
+  },
+  {
+   "text": "The little bird flew away",
+   "skip": [
+    "little_bird"
+   ],
+   "rest": [],
+   "want": [
+    "bird_wings"
+   ]
+  },
+  {
+   "text": "The little bird flew away",
+   "skip": [],
+   "rest": [
+    "little_bird",
+    "bird_wings"
+   ],
+   "want": [
+    "bird_wings"
+   ]
+  },
+  {
+   "text": "the little bird flew away",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "little_bird",
+    "bird_wings"
+   ]
+  },
+  {
+   "text": "the little bird flew away",
+   "skip": [
+    "little_bird"
+   ],
+   "rest": [],
+   "want": [
+    "bird_wings"
+   ]
+  },
+  {
+   "text": "the little bird flew away",
+   "skip": [],
+   "rest": [
+    "little_bird",
+    "bird_wings"
+   ],
+   "want": [
+    "bird_wings"
+   ]
+  },
+  {
+   "text": "The little Billy Goat reached the bridge.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "goat"
+   ]
+  },
+  {
+   "text": "The little Billy Goat reached the bridge.",
+   "skip": [
+    "goat"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "The little Billy Goat reached the bridge.",
+   "skip": [],
+   "rest": [
+    "goat"
+   ],
+   "want": []
+  },
+  {
+   "text": "the little billy goat reached the bridge",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "goat"
+   ]
+  },
+  {
+   "text": "the little billy goat reached the bridge",
+   "skip": [
+    "goat"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "the little billy goat reached the bridge",
+   "skip": [],
+   "rest": [
+    "goat"
+   ],
+   "want": []
+  },
+  {
+   "text": "The goat bleated loudly.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "goat"
+   ]
+  },
+  {
+   "text": "The goat bleated loudly.",
+   "skip": [
+    "goat"
+   ],
+   "rest": [],
+   "want": [
+    "sheep"
+   ]
+  },
+  {
+   "text": "The goat bleated loudly.",
+   "skip": [],
+   "rest": [
+    "goat"
+   ],
+   "want": [
+    "goat"
+   ]
+  },
+  {
+   "text": "the goat bleated loudly",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "goat"
+   ]
+  },
+  {
+   "text": "the goat bleated loudly",
+   "skip": [
+    "goat"
+   ],
+   "rest": [],
+   "want": [
+    "sheep"
+   ]
+  },
+  {
+   "text": "the goat bleated loudly",
+   "skip": [],
+   "rest": [
+    "goat"
+   ],
+   "want": [
+    "goat"
+   ]
+  },
+  {
+   "text": "He gobbled it all up.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "he gobbled it all up",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "The bridge groaned.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "the bridge groaned",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "The end.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "the end",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "And they lived happily ever after. The end.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "and they lived happily ever after the end",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "I'm done reading.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "i'm done reading",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "That's the end!",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "that's the end",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "They walked to the end of the road.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "they walked to the end of the road",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "At the end of the day the fox slept.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "at the end of the day the fox slept",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Stop!",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "stop",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "\"Stop!\" cried the wolf.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "wolf"
+   ]
+  },
+  {
+   "text": "\"Stop!\" cried the wolf.",
+   "skip": [
+    "wolf"
+   ],
+   "rest": [],
+   "want": [
+    "wolf_growl"
+   ]
+  },
+  {
+   "text": "\"Stop!\" cried the wolf.",
+   "skip": [],
+   "rest": [
+    "wolf"
+   ],
+   "want": [
+    "wolf_growl"
+   ]
+  },
+  {
+   "text": "stop cried the wolf",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "wolf"
+   ]
+  },
+  {
+   "text": "stop cried the wolf",
+   "skip": [
+    "wolf"
+   ],
+   "rest": [],
+   "want": [
+    "wolf_growl"
+   ]
+  },
+  {
+   "text": "stop cried the wolf",
+   "skip": [],
+   "rest": [
+    "wolf"
+   ],
+   "want": [
+    "wolf_growl"
+   ]
+  },
+  {
+   "text": "be quiet",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "They waited at the bus stop.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "they waited at the bus stop",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "Stop it please.",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "stop it please",
+   "skip": [],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "The cart stopped by the river.",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "stream"
+   ]
+  },
+  {
+   "text": "The cart stopped by the river.",
+   "skip": [
+    "stream"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "The cart stopped by the river.",
+   "skip": [],
+   "rest": [
+    "stream"
+   ],
+   "want": []
+  },
+  {
+   "text": "the cart stopped by the river",
+   "skip": [],
+   "rest": [],
+   "want": [
+    "stream"
+   ]
+  },
+  {
+   "text": "the cart stopped by the river",
+   "skip": [
+    "stream"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "the cart stopped by the river",
+   "skip": [],
+   "rest": [
+    "stream"
+   ],
+   "want": []
+  }
+ ],
+ "says": [
+  {
+   "text": "A man had a donkey who had carried sacks to the mill for many years.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "a man had a donkey who had carried sacks to the mill for many years",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "On the road he found a hound, lying and panting.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "on the road he found a hound lying and panting",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Then they came to a cat, sitting on the path, with a face like three rainy days.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "then they came to a cat sitting on the path with a face like three rainy days",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "A rooster sat on the gate, crowing with all his might.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "a rooster sat on the gate crowing with all his might",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "They saw a light far away and walked toward it.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "they saw a light far away and walked toward it",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Inside the house, robbers were sitting at a table full of good food.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "inside the house robbers were sitting at a table full of good food",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The donkey brayed, the hound barked, the cat mewed, and the rooster crowed.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the donkey brayed the hound barked the cat mewed and the rooster crowed",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Then they burst through the window, so that the glass clattered.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "then they burst through the window so that the glass clattered",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "And the four musicians lived happily in the house.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "and the four musicians lived happily in the house",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Once upon a time there were three billy goats, and the name of all three was Gruff.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "once upon a time there were three billy goats and the name of all three was gruff",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "On the way up was a bridge over a stream they had to cross.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "on the way up was a bridge over a stream they had to cross",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Under the bridge lived a great ugly troll, with eyes as big as saucers.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "under the bridge lived a great ugly troll with eyes as big as saucers",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "First of all came the youngest billy goat Gruff to cross the bridge.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "first of all came the youngest billy goat gruff to cross the bridge",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Trip, trap, trip, trap, went the bridge.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "trip trap trip trap went the bridge",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Who's that tripping over my bridge, roared the troll.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "who's that tripping over my bridge roared the troll",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Oh, it is only I, the tiniest billy goat Gruff, said the goat in a small voice.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "oh it is only i the tiniest billy goat gruff said the goat in a small voice",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Then came the big billy goat Gruff, trip, trap, trip, trap, and the bridge creaked and groaned under him.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "then came the big billy goat gruff trip trap trip trap and the bridge creaked and groaned under him",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "He flew at the troll and tossed him out into the river.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "he flew at the troll and tossed him out into the river",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Snip, snap, snout, this tale's told out.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "snip snap snout this tale's told out",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "There was an old sow with three little pigs.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "there was an old sow with three little pigs",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The first little pig built his house of straw.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the first little pig built his house of straw",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Presently along came a wolf, and knocked at the door.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "presently along came a wolf and knocked at the door",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Little pig, little pig, let me come in.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "little pig little pig let me come in",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "No, no, by the hair of my chinny chin chin.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "no no by the hair of my chinny chin chin",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Then I'll huff, and I'll puff, and I'll blow your house in.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "then i'll huff and i'll puff and i'll blow your house in",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "So he huffed, and he puffed, and he blew the house in.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "so he huffed and he puffed and he blew the house in",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The third little pig built his house of bricks.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the third little pig built his house of bricks",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The wolf huffed and puffed, but he could not get the house down.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the wolf huffed and puffed but he could not get the house down",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The little pig hung a pot full of water over a blazing fire.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the little pig hung a pot full of water over a blazing fire",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The wolf came down the chimney and fell into the pot with a great splash.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the wolf came down the chimney and fell into the pot with a great splash",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "And the little pig lived happily ever afterwards.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "and the little pig lived happily ever afterwards",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Once upon a time there were three bears who lived together in a house in a wood.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "once upon a time there were three bears who lived together in a house in a wood",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "They made porridge for their breakfast and poured it into their bowls.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "they made porridge for their breakfast and poured it into their bowls",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "A little girl named Goldilocks came to the house and knocked at the door.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "a little girl named goldilocks came to the house and knocked at the door",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "She tasted the porridge of the little wee bear, and ate it all up.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "she tasted the porridge of the little wee bear and ate it all up",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Then she sat in the little chair, and it broke all to pieces.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "then she sat in the little chair and it broke all to pieces",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Then Goldilocks went upstairs and fell fast asleep in the little bed.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "then goldilocks went upstairs and fell fast asleep in the little bed",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Somebody has been eating my porridge, said the great big bear in his great, rough, gruff voice.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "somebody has been eating my porridge said the great big bear in his great rough gruff voice",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Somebody has been sitting in my chair, and has broken it all to pieces, cried the little wee bear.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "somebody has been sitting in my chair and has broken it all to pieces cried the little wee bear",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Goldilocks woke up, jumped out of the window, and ran away.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "goldilocks woke up jumped out of the window and ran away",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "One day Henny Penny was picking up corn in the yard when, whack, an acorn hit her upon the head.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "one day henny penny was picking up corn in the yard when whack an acorn hit her upon the head",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Goodness gracious me, said Henny Penny, the sky is falling, I must go and tell the king.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "goodness gracious me said henny penny the sky is falling i must go and tell the king",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "She went along until she met Cocky Locky.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "she went along until she met cocky locky",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Then they met Ducky Daddles.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "then they met ducky daddles",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Then they met Goosey Poosey.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "then they met goosey poosey",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Then they met Turkey Lurkey.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "then they met turkey lurkey",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "So they all went along until they met Foxy Woxy.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "so they all went along until they met foxy woxy",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Foxy Woxy said, I know the proper way, shall I show it to you?",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "foxy woxy said i know the proper way shall i show it to you",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "They went into a dark, narrow hole, the door of Foxy Woxy's cave.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "they went into a dark narrow hole the door of foxy woxy's cave",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Henny Penny turned tail and ran back home, so she never told the king the sky was falling.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "henny penny turned tail and ran back home so she never told the king the sky was falling",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Many years ago there was an emperor who was so fond of new clothes that he spent all his money on them.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "many years ago there was an emperor who was so fond of new clothes that he spent all his money on them",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "One day two swindlers came, and said they could weave the finest cloth anyone could imagine.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "one day two swindlers came and said they could weave the finest cloth anyone could imagine",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "So the emperor walked in the procession under the beautiful canopy.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "so the emperor walked in the procession under the beautiful canopy",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "All the people in the street said, how beautiful the emperor's new clothes are!",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "all the people in the street said how beautiful the emperor's new clothes are",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "But he has nothing on at all, said a little child.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "but he has nothing on at all said a little child",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "And one whispered to another what the child had said.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "and one whispered to another what the child had said",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "But he has nothing on at all, cried all the people at last.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "but he has nothing on at all cried all the people at last",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "And the chamberlains walked on, holding the train that was not there.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "and the chamberlains walked on holding the train that was not there",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "She was glad that Peter had not closed the gate and decided to take a nice swim in the deep pond in the meadow",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "she was glad that peter had not closed the gate and decided to take a nice swim in the deep pond in the meadow",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The dog barked at the cat.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the dog barked at the cat",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The dog did not bark.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the dog did not bark",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The donkey brayed, the dog barked, the cat mewed and the rooster crowed.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the donkey brayed the dog barked the cat mewed and the rooster crowed",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The dog, the cat, the cow, the pig and the sheep went to town.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the dog the cat the cow the pig and the sheep went to town",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The penguin honked.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the penguin honked",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The goose honked.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the goose honked",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "A car honked.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "a car honked",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Peter had not closed the gate and the duck quacked.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "peter had not closed the gate and the duck quacked",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "She did not see the wolf.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "she did not see the wolf",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "There was no dog, and the cat mewed.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "there was no dog and the cat mewed",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "There was no dog, the cat mewed.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "there was no dog the cat mewed",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "He never heard the owl but the frog croaked.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "he never heard the owl but the frog croaked",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "A face like three rainy days.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "a face like three rainy days",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "It was a dark night and the rain fell on the roof.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "it was a dark night and the rain fell on the roof",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Someone knocked on the door.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "someone knocked on the door",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "A little dog ran to the park.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "a little dog ran to the park",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The frog jumped into the pond.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the frog jumped into the pond",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The big dinosaur roared.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the big dinosaur roared",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "She put on her shoes and went outside.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "she put on her shoes and went outside",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Once upon a time there was a girl named Mia.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "once upon a time there was a girl named mia",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Over a rickety bridge, over a stream.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "over a rickety bridge over a stream",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "They love to eat sweet grass.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "they love to eat sweet grass",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "And out from under the bridge loomed the troll.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "and out from under the bridge loomed the troll",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Who's that trip trapping over my bridge? he roared.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "who's that trip trapping over my bridge he roared",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Who's that trip trapping over my bridge? roared the troll.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "who's that trip trapping over my bridge roared the troll",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "him in his horns and tossing him into the stream below.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "him in his horns and tossing him into the stream below",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The water rushed under the bridge.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the water rushed under the bridge",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Their swords clashed.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "their swords clashed",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The egg cracked open.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the egg cracked open",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The fire crackled.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the fire crackled",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The chair cracked.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the chair cracked",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "She sat down and sobbed.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "she sat down and sobbed",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Come back! cried the wolf.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "come back cried the wolf",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "He beat his drum.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "he beat his drum",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The rocket blasted off.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the rocket blasted off",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Her bicycle bell rang.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "her bicycle bell rang",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "A little bird sang in a tall tree",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "a little bird sang in a tall tree",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "A cat crept through the long grass",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "a cat crept through the long grass",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "He took Peter home and locked the gate",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "he took peter home and locked the gate",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The wolf growled",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the wolf growled",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The bear growled",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the bear growled",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The wolf swallowed her in one gulp",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the wolf swallowed her in one gulp",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "He ate it all up",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "he ate it all up",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The hunters came out of the woods, shooting their guns",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the hunters came out of the woods shooting their guns",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "They all marched to the zoo",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "they all marched to the zoo",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The violins play for Peter",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the violins play for peter",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The kettledrums are the hunters",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the kettledrums are the hunters",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The little bird flew away",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the little bird flew away",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The little Billy Goat reached the bridge.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the little billy goat reached the bridge",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The goat bleated loudly.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the goat bleated loudly",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "He gobbled it all up.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "he gobbled it all up",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The bridge groaned.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the bridge groaned",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "The end.",
+   "end": true,
+   "stop": false
+  },
+  {
+   "text": "the end",
+   "end": true,
+   "stop": false
+  },
+  {
+   "text": "And they lived happily ever after. The end.",
+   "end": true,
+   "stop": false
+  },
+  {
+   "text": "and they lived happily ever after the end",
+   "end": true,
+   "stop": false
+  },
+  {
+   "text": "I'm done reading.",
+   "end": true,
+   "stop": false
+  },
+  {
+   "text": "i'm done reading",
+   "end": true,
+   "stop": false
+  },
+  {
+   "text": "That's the end!",
+   "end": true,
+   "stop": false
+  },
+  {
+   "text": "that's the end",
+   "end": true,
+   "stop": false
+  },
+  {
+   "text": "They walked to the end of the road.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "they walked to the end of the road",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "At the end of the day the fox slept.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "at the end of the day the fox slept",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Stop!",
+   "end": false,
+   "stop": true
+  },
+  {
+   "text": "stop",
+   "end": false,
+   "stop": true
+  },
+  {
+   "text": "\"Stop!\" cried the wolf.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "stop cried the wolf",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "be quiet",
+   "end": false,
+   "stop": true
+  },
+  {
+   "text": "They waited at the bus stop.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "they waited at the bus stop",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "Stop it please.",
+   "end": false,
+   "stop": true
+  },
+  {
+   "text": "stop it please",
+   "end": false,
+   "stop": true
+  },
+  {
+   "text": "The cart stopped by the river.",
+   "end": false,
+   "stop": false
+  },
+  {
+   "text": "the cart stopped by the river",
+   "end": false,
+   "stop": false
+  }
+ ],
+ "turns": [
+  {
+   "name": "owl",
+   "n": 0,
+   "have": [
+    "owl",
+    "owl2",
+    "owl3",
+    "troll",
+    "dino_roar",
+    "dino_growl",
+    "bridge_creak",
+    "bridge_creak2",
+    "bee"
+   ],
+   "want": "owl"
+  },
+  {
+   "name": "owl",
+   "n": 1,
+   "have": [
+    "owl",
+    "owl2",
+    "owl3",
+    "troll",
+    "dino_roar",
+    "dino_growl",
+    "bridge_creak",
+    "bridge_creak2",
+    "bee"
+   ],
+   "want": "owl2"
+  },
+  {
+   "name": "owl",
+   "n": 2,
+   "have": [
+    "owl",
+    "owl2",
+    "owl3",
+    "troll",
+    "dino_roar",
+    "dino_growl",
+    "bridge_creak",
+    "bridge_creak2",
+    "bee"
+   ],
+   "want": "owl3"
+  },
+  {
+   "name": "owl",
+   "n": 3,
+   "have": [
+    "owl",
+    "owl2",
+    "owl3",
+    "troll",
+    "dino_roar",
+    "dino_growl",
+    "bridge_creak",
+    "bridge_creak2",
+    "bee"
+   ],
+   "want": "owl"
+  },
+  {
+   "name": "troll",
+   "n": 0,
+   "have": [
+    "owl",
+    "owl2",
+    "owl3",
+    "troll",
+    "dino_roar",
+    "dino_growl",
+    "bridge_creak",
+    "bridge_creak2",
+    "bee"
+   ],
+   "want": "troll"
+  },
+  {
+   "name": "troll",
+   "n": 1,
+   "have": [
+    "owl",
+    "owl2",
+    "owl3",
+    "troll",
+    "dino_roar",
+    "dino_growl",
+    "bridge_creak",
+    "bridge_creak2",
+    "bee"
+   ],
+   "want": "dino_roar"
+  },
+  {
+   "name": "troll",
+   "n": 2,
+   "have": [
+    "owl",
+    "owl2",
+    "owl3",
+    "troll",
+    "dino_roar",
+    "dino_growl",
+    "bridge_creak",
+    "bridge_creak2",
+    "bee"
+   ],
+   "want": "troll"
+  },
+  {
+   "name": "troll",
+   "n": 3,
+   "have": [
+    "owl",
+    "owl2",
+    "owl3",
+    "troll",
+    "dino_roar",
+    "dino_growl",
+    "bridge_creak",
+    "bridge_creak2",
+    "bee"
+   ],
+   "want": "dino_roar"
+  },
+  {
+   "name": "bee",
+   "n": 0,
+   "have": [
+    "owl",
+    "owl2",
+    "owl3",
+    "troll",
+    "dino_roar",
+    "dino_growl",
+    "bridge_creak",
+    "bridge_creak2",
+    "bee"
+   ],
+   "want": "bee"
+  },
+  {
+   "name": "bee",
+   "n": 1,
+   "have": [
+    "owl",
+    "owl2",
+    "owl3",
+    "troll",
+    "dino_roar",
+    "dino_growl",
+    "bridge_creak",
+    "bridge_creak2",
+    "bee"
+   ],
+   "want": "bee"
+  },
+  {
+   "name": "bee",
+   "n": 2,
+   "have": [
+    "owl",
+    "owl2",
+    "owl3",
+    "troll",
+    "dino_roar",
+    "dino_growl",
+    "bridge_creak",
+    "bridge_creak2",
+    "bee"
+   ],
+   "want": "bee"
+  },
+  {
+   "name": "bee",
+   "n": 3,
+   "have": [
+    "owl",
+    "owl2",
+    "owl3",
+    "troll",
+    "dino_roar",
+    "dino_growl",
+    "bridge_creak",
+    "bridge_creak2",
+    "bee"
+   ],
+   "want": "bee"
+  },
+  {
+   "name": "frog",
+   "n": 0,
+   "have": [
+    "owl",
+    "owl2",
+    "owl3",
+    "troll",
+    "dino_roar",
+    "dino_growl",
+    "bridge_creak",
+    "bridge_creak2",
+    "bee"
+   ],
+   "want": "frog"
+  },
+  {
+   "name": "frog",
+   "n": 1,
+   "have": [
+    "owl",
+    "owl2",
+    "owl3",
+    "troll",
+    "dino_roar",
+    "dino_growl",
+    "bridge_creak",
+    "bridge_creak2",
+    "bee"
+   ],
+   "want": "frog"
+  },
+  {
+   "name": "frog",
+   "n": 2,
+   "have": [
+    "owl",
+    "owl2",
+    "owl3",
+    "troll",
+    "dino_roar",
+    "dino_growl",
+    "bridge_creak",
+    "bridge_creak2",
+    "bee"
+   ],
+   "want": "frog"
+  },
+  {
+   "name": "frog",
+   "n": 3,
+   "have": [
+    "owl",
+    "owl2",
+    "owl3",
+    "troll",
+    "dino_roar",
+    "dino_growl",
+    "bridge_creak",
+    "bridge_creak2",
+    "bee"
+   ],
+   "want": "frog"
+  }
+ ],
+ "trolls": [
+  {
+   "names": [
+    "dino_roar",
+    "dog"
+   ],
+   "story": "a terrible troll lived under the bridge",
+   "want": [
+    "troll",
+    "dog"
+   ]
+  },
+  {
+   "names": [
+    "dino_roar",
+    "dog"
+   ],
+   "story": "a dinosaur met a troll",
+   "want": [
+    "dino_roar",
+    "dog"
+   ]
+  },
+  {
+   "names": [
+    "dino_roar",
+    "dog"
+   ],
+   "story": "once there was a giant",
+   "want": [
+    "troll",
+    "dog"
+   ]
+  },
+  {
+   "names": [
+    "dino_roar",
+    "dog"
+   ],
+   "story": "the dog sat down",
+   "want": [
+    "dino_roar",
+    "dog"
+   ]
+  }
+ ]
+}

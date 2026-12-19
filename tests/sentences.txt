@@ -1,0 +1,69 @@
+# Sentences checked against the toys' own rules, on top of the six stories in the toys' tools/story_lines.py.
+# tools/sync.py asks the toys' code for each answer; nothing here says what the answer is.
+She was glad that Peter had not closed the gate and decided to take a nice swim in the deep pond in the meadow
+The dog barked at the cat.
+The dog did not bark.
+The wolf huffed and puffed, but he could not get the house down.
+The donkey brayed, the dog barked, the cat mewed and the rooster crowed.
+The dog, the cat, the cow, the pig and the sheep went to town.
+The penguin honked.
+The goose honked.
+A car honked.
+Peter had not closed the gate and the duck quacked.
+She did not see the wolf.
+There was no dog, and the cat mewed.
+There was no dog, the cat mewed.
+He never heard the owl but the frog croaked.
+A face like three rainy days.
+It was a dark night and the rain fell on the roof.
+Someone knocked on the door.
+A little dog ran to the park.
+The frog jumped into the pond.
+The big dinosaur roared.
+She put on her shoes and went outside.
+Once upon a time there was a girl named Mia.
+Over a rickety bridge, over a stream.
+They love to eat sweet grass.
+And out from under the bridge loomed the troll.
+Who's that trip trapping over my bridge? he roared.
+Who's that trip trapping over my bridge? roared the troll.
+him in his horns and tossing him into the stream below.
+The water rushed under the bridge.
+Their swords clashed.
+The egg cracked open.
+The fire crackled.
+The chair cracked.
+She sat down and sobbed.
+Come back! cried the wolf.
+He beat his drum.
+The rocket blasted off.
+Her bicycle bell rang.
+A little bird sang in a tall tree
+A cat crept through the long grass
+He took Peter home and locked the gate
+The wolf growled
+The bear growled
+The wolf swallowed her in one gulp
+He ate it all up
+The hunters came out of the woods, shooting their guns
+They all marched to the zoo
+The violins play for Peter
+The kettledrums are the hunters
+The little bird flew away
+The little Billy Goat reached the bridge.
+The goat bleated loudly.
+He gobbled it all up.
+The bridge groaned.
+The end.
+And they lived happily ever after. The end.
+I'm done reading.
+That's the end!
+They walked to the end of the road.
+At the end of the day the fox slept.
+Stop!
+"Stop!" cried the wolf.
+stop
+be quiet
+They waited at the bus stop.
+Stop it please.
+The cart stopped by the river.
