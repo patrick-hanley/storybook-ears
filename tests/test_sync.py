@@ -121,5 +121,17 @@ class SyncTests(unittest.TestCase):
         self.assertIn("rainy days", r.stdout)
 
 
+
+class PublishedVersion(unittest.TestCase):
+    def test_version_file_matches_the_page(self):
+        """Phones keep the old page until docs/version.js changes: run tools/sync.py after any edit in docs/."""
+        import importlib.util
+        root = Path(__file__).resolve().parent.parent
+        spec = importlib.util.spec_from_file_location("sync", root / "tools" / "sync.py")
+        sync = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(sync)
+        self.assertEqual((root / "docs" / "version.js").read_text(), sync.version(root / "docs"))
+
+
 if __name__ == "__main__":
     unittest.main()

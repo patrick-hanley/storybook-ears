@@ -126,9 +126,18 @@ def parity(toys: Path, story, camera) -> dict:
 def credits(names: dict) -> str:
     rows = "\n".join(
         f'      <li><a href="{html.escape(r["url"])}">{html.escape(r["title"] or name)}</a> by {html.escape(r["author"])} '
-        f'<span>{html.escape(name.replace("_", " "))}, {html.escape(r["license"])}</span></li>'
+        f'<span>for {html.escape(re.sub(r"[0-9]+$", "", name).replace("_", " "))}, {html.escape(r["license"])}</span></li>'
         for name, r in names.items())
     return (ROOT / "tools" / "credits.html").read_text().replace("<!-- recordings -->", rows).replace("<!-- count -->", str(len(names)))
+
+
+def version(docs: Path) -> str:
+    """What docs/version.js must say: phones keep the old page until this changes."""
+    h = hashlib.sha256()
+    for p in sorted(docs.rglob("*")):
+        if p.is_file() and p.name != "version.js" and not p.name.startswith("."):
+            h.update(p.relative_to(docs.parent).as_posix().encode() + b"\0" + p.read_bytes())
+    return f'self.VERSION = "{h.hexdigest()[:12]}";\n'
 
 
 def main() -> None:
@@ -151,11 +160,7 @@ def main() -> None:
     write(ROOT / "docs" / "rules.json", dump(data), said)
     write(ROOT / "docs" / "credits.html", credits(names).encode(), said)
     write(ROOT / "tests" / "parity.json", dump(parity(toys, story, camera)), said)
-    h = hashlib.sha256()
-    for p in sorted((ROOT / "docs").rglob("*")):
-        if p.is_file() and p.name != "version.js":
-            h.update(p.relative_to(ROOT).as_posix().encode() + b"\0" + p.read_bytes())
-    write(ROOT / "docs" / "version.js", f'self.VERSION = "{h.hexdigest()[:12]}";\n'.encode(), said)
+    write(ROOT / "docs" / "version.js", version(ROOT / "docs").encode(), said)
     print("\n".join(said) if said else "nothing changed")
     print(f"{len(names)} recordings of {len({re.sub(r'[0-9]+$', '', n) for n in names})} sounds, "
           f"{sum(p.stat().st_size for p in (ROOT / 'docs' / 'snd').glob('*.mp3')) / 1e6:.1f} MB")

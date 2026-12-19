@@ -23,15 +23,20 @@ export function makeAudio() {
 
   async function listen({ echoCancellation = true, onSamples, onEnded }) {
     const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation, noiseSuppression: true, autoGainControl: true, channelCount: 1 } });
-    await ctx.audioWorklet.addModule(new URL('./mic-worklet.js', import.meta.url));
-    const source = ctx.createMediaStreamSource(stream);
-    const node = new AudioWorkletNode(ctx, 'mic');
-    node.port.onmessage = ({ data }) => onSamples(data);
-    const mute = ctx.createGain();      // Safari only runs a node that leads to the speaker; this lead is silent
-    mute.gain.value = 0;
-    source.connect(node).connect(mute).connect(ctx.destination);
-    stream.getAudioTracks()[0].addEventListener('ended', () => onEnded && onEnded());
-    mic = { stream, source, node, mute };
+    try {
+      await ctx.audioWorklet.addModule(new URL('./mic-worklet.js', import.meta.url));
+      const source = ctx.createMediaStreamSource(stream);
+      const node = new AudioWorkletNode(ctx, 'mic');
+      node.port.onmessage = ({ data }) => onSamples(data);
+      const mute = ctx.createGain();      // Safari only runs a node that leads to the speaker; this lead is silent
+      mute.gain.value = 0;
+      source.connect(node).connect(mute).connect(ctx.destination);
+      stream.getAudioTracks()[0].addEventListener('ended', () => onEnded && onEnded());
+      mic = { stream, source, node, mute };
+    } catch (e) {                         // never leave the microphone open behind an error
+      stream.getTracks().forEach((t) => t.stop());
+      throw e;
+    }
     return stream.getAudioTracks()[0].getSettings();
   }
 

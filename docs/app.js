@@ -22,18 +22,20 @@ const STATES = {
   listening: { say: 'Listening', more: 'No sound? Turn the volume up.', go: 'Stop' },
   paused: { say: 'Paused', more: 'I stop listening when the phone goes to something else.', go: 'Carry on', wide: true },
   silent: { say: 'Sound is off', more: 'The phone stopped my sound. Tap to turn it back on.', go: 'Turn the sound on', wide: true },
-  refused: { say: 'I cannot hear', more: 'The microphone is turned off for this page. Turn it on in the browser’s settings for this site, then try again.', go: 'Try again' },
+  refused: { say: 'Microphone is off', more: 'The microphone is turned off for this page. Turn it on in the browser’s settings for this site, then try again.', go: 'Try again' },
   nomic: { say: 'No microphone', more: 'I could not find a microphone on this phone.', go: 'Try again' },
   offline: { say: 'No connection', more: `The first visit has to fetch ${MODEL_MB} MB. After that I work with no connection.`, go: 'Try again' },
-  offer: { say: 'I cannot listen here', more: 'This browser cannot listen by itself. It can use the phone’s dictation instead. Your voice then goes to Apple or Google, who make the dictation.', go: 'Use dictation', other: 'No, keep my voice here' },
+  offer: { say: 'No ears here', more: 'This browser cannot listen by itself. It can use the phone’s dictation instead. Your voice then goes to Apple or Google, who make the dictation.', go: 'Use dictation', other: 'No, keep my voice here' },
   declined: { say: 'Not listening', more: 'Nothing was sent anywhere. On an iPhone with iOS 16.4 or later, or in Chrome on Android, I can listen by myself.', other: 'Use dictation after all' },
-  cannot: { say: 'I cannot listen here', more: 'This browser cannot listen. Try Safari on an iPhone with iOS 16.4 or later, or Chrome on Android.' },
+  cannot: { say: 'No ears here', more: 'This browser cannot listen. Try Safari on an iPhone with iOS 16.4 or later, or Chrome on Android.' },
   end: { say: 'The end', more: 'I have stopped listening. Read me another?', go: 'Start again', wide: true },
   stopped: { say: 'Stopped', more: 'I am not listening now.', go: 'Start again', wide: true },
   idle: { say: 'Stopped', more: 'A minute went by with no reading, so I stopped listening.', go: 'Start again', wide: true },
 };
 
 let state = 'ready', rules, timing, sounds, player, audio, ears, earsReady = false, dictation = null;
+const HERE = 'Your voice stays on this phone.', AWAY = 'Dictation sends your voice to Apple or Google.';
+const OPEN = ['listening', 'waking', 'fetching'];      // the states with the microphone open
 let lock = null, lastWords = 0, idleTimer = null, sayTimer = null, played = false, agreed = false, pending = null;
 const lags = [];
 
@@ -52,6 +54,8 @@ function show(name, moreText) {
   $('golabel').textContent = s.go || '';
   other.hidden = !s.other;
   other.textContent = s.other || '';
+  $('promise').textContent = name === 'offer' || dictation ? AWAY : HERE;
+  $('recordings').hidden = OPEN.includes(name);
   if (name !== 'listening') {
     heard.textContent = '';
     stage.style.setProperty('--level', 0);
@@ -85,7 +89,10 @@ function sounded(name, recording) {
 // One sentence, as the reader paused. `sinceMs` is how long ago their last word was, when that is known.
 function sentence(text, sinceMs) {
   lastWords = Date.now();
-  if (rules.isStop(text)) return stop('stopped');
+  if (rules.isStop(text)) {
+    stop('stopped');
+    return [];
+  }
   if (!pending && sinceMs !== null) pending = { sinceMs, at: Date.now() };
   const names = player.heard(text);
   if (!names.length) pending = null;
@@ -101,17 +108,19 @@ function timed(ms) {
 
 function onEars(m) {
   if (m.type === 'progress') {
-    if (state !== 'fetching') show('fetching');
+    if (state === 'waking') show('fetching');
+    if (state !== 'fetching') return;
     $('golabel').textContent = `${Math.round(m.loaded / 1e6)} of ${Math.round(m.total / 1e6)} MB`;
     go.style.setProperty('--done', m.total ? m.loaded / m.total : 0);
   } else if (m.type === 'ready') {
     earsReady = true;
-    if (state === 'fetching' || state === 'waking') listening();
+    if (state === 'fetching' || state === 'waking') listening();     // away from the page, pause() has already closed the microphone
     if (navigator.serviceWorker?.controller) navigator.serviceWorker.controller.postMessage({ type: 'sounds', names: Object.keys(sounds) });
   } else if (m.type === 'failed') {
-    ears.close();
+    ears?.close();
     ears = null;
     earsReady = false;
+    if (!OPEN.includes(state)) return;     // a late failure must not replace "Stopped"
     hush();
     cannotHear();
   } else if (m.type === 'words' && state === 'listening') {
@@ -131,7 +140,7 @@ async function cannotHear() {
 function level(samples) {
   let sum = 0;
   for (let i = 0; i < samples.length; i += 4) sum += samples[i] * samples[i];
-  stage.style.setProperty('--level', Math.min(1, Math.sqrt(sum / (samples.length / 4)) * 9).toFixed(2));
+  stage.style.setProperty('--level', Math.min(1, Math.sqrt(Math.sqrt(sum / (samples.length / 4)) * 12)).toFixed(2));     // speech sits near 0.05, so the root lifts it into sight
 }
 
 function hush() {
@@ -154,7 +163,7 @@ function stop(why) {
 }
 
 function pause(why = 'paused') {
-  if (state !== 'listening') return;
+  if (!OPEN.includes(state)) return;
   hush();
   player.quiet();
   show(why);
@@ -165,7 +174,11 @@ async function listening() {
   if (played) more.textContent = '';
   lastWords = Date.now();
   idleTimer = setInterval(() => Date.now() - lastWords > timing.idleS * 1000 && stop('idle'), 5000);
-  try { lock = await navigator.wakeLock.request('screen'); } catch { /* the screen may sleep; the idle minute still applies */ }
+  try {
+    const l = await navigator.wakeLock.request('screen');
+    if (state === 'listening') lock = l;
+    else l.release().catch(() => {});
+  } catch { /* the screen may sleep; the idle minute still applies */ }
 }
 
 // The reader tapped: open the sound and the microphone inside the tap, then the recogniser.
@@ -176,7 +189,8 @@ async function start({ again = false } = {}) {
     player = makePlayer({ rules, timing, sounds, out: audio.out, clock: audio.clock, onSound: sounded });
   }
   if (ask.get('session') && navigator.audioSession) navigator.audioSession.type = ask.get('session');
-  audio.ctx.resume();
+  await audio.ctx.resume().catch(() => {});
+  if (audio.ctx.state !== 'running') return show('silent');     // a phone call can hold the sound
   if (!again) {
     player.fresh();
     if (ears) ears.fresh();
@@ -196,8 +210,11 @@ async function start({ again = false } = {}) {
       onEnded: () => pause(),
     });
   } catch (e) {
-    return show(e.name === 'NotFoundError' || e.name === 'OverconstrainedError' ? 'nomic' : 'refused');
+    if (e.name === 'NotAllowedError' || e.name === 'SecurityError') return show('refused');
+    if (e.name === 'NotFoundError' || e.name === 'OverconstrainedError') return show('nomic');
+    return cannotHear();
   }
+  if (state !== 'waking') return audio.deaf();     // the reader left while the phone was asking
   if (earsReady) return listening();
   if (!ears) {
     await controlled();
@@ -210,7 +227,7 @@ function controlled() {
   if (!navigator.serviceWorker || navigator.serviceWorker.controller) return Promise.resolve();
   return Promise.race([
     new Promise((done) => navigator.serviceWorker.addEventListener('controllerchange', done, { once: true })),
-    new Promise((done) => setTimeout(done, 3000)),
+    new Promise((done) => setTimeout(done, 20000)),
   ]);
 }
 
@@ -229,17 +246,18 @@ function dictate() {
     }
   };
   d.onerror = (e) => {
-    if (e.error !== 'not-allowed' && e.error !== 'service-not-allowed') return;
-    dictation = null;
-    stop('refused');
+    if (e.error === 'no-speech' || e.error === 'aborted') return;      // quiet, or the phone's own restart
+    stop(e.error === 'network' ? 'offline' : e.error === 'audio-capture' ? 'nomic' : 'refused');
   };
   d.onend = () => {                        // dictation stops itself every so often
+    if (dictation !== d) return;
     try { d.start(); } catch { pause(); }
   };
   dictation = d;
   agreed = true;
   try { d.start(); } catch { return show('cannot'); }
-  listening().then(() => { more.textContent = 'Using the phone’s dictation.'; });
+  listening();
+  more.textContent = 'Using the phone’s dictation.';
 }
 
 go.onclick = () => {
@@ -250,6 +268,8 @@ go.onclick = () => {
 };
 other.onclick = () => (state === 'offer' ? show('declined') : dictate());
 document.addEventListener('visibilitychange', () => document.hidden && pause());
+// Before it listens, a tap anywhere on the stage starts it: nobody should have to aim.
+stage.onclick = (e) => stage.classList.contains('wide') && !e.target.closest('button, a, form') && go.click();
 
 $('typed').onsubmit = (e) => {
   e.preventDefault();
@@ -270,10 +290,16 @@ async function begin() {
   } catch (e) {
     return show(e instanceof SyntaxError ? 'cannot' : 'offline', e instanceof SyntaxError ? 'This phone’s software is too old for me. I need iOS 16.4 or later, or a current Chrome on Android.' : 'I could not load. Check the connection and open the page again.');
   }
-  if (navigator.serviceWorker) navigator.serviceWorker.register('sw.js').catch(() => {});
+  if (navigator.serviceWorker) navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {});
   $('typed').hidden = !typing;
   const kept = window.caches && await caches.open(MODEL_CACHE).then((c) => c.match(new URL(MODEL_FILE, location.href)), () => null);
   show(STATES[ask.get('show')] ? ask.get('show') : kept ? 'ready' : 'first');     // ?show=paused draws one state, for checking the look
   if (ask.get('heard')) heard.textContent = ask.get('heard');
+  if (ask.get('level')) stage.style.setProperty('--level', ask.get('level'));
+  if (ask.get('sound')) {
+    say.textContent = title(ask.get('sound'));
+    more.textContent = '';
+    stage.classList.add('sounding');
+  }
 }
 begin();
