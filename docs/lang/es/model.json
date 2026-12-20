@@ -1,0 +1,21 @@
+{
+ "files": {
+  "encoder.onnx": [
+   "encoder.onnx.0",
+   "encoder.onnx.1"
+  ],
+  "decoder.onnx": [
+   "decoder.onnx"
+  ],
+  "joiner.onnx": [
+   "joiner.onnx"
+  ],
+  "tokens.txt": [
+   "tokens.txt"
+  ]
+ },
+ "bytes": 155838792,
+ "model": "sherpa-onnx-streaming-zipformer-es-kroko-2025-08-06",
+ "licence": "Kroko ASR community model (Banafo), CC BY-SA",
+ "source": "https://huggingface.co/Banafo/Kroko-ASR"
+}

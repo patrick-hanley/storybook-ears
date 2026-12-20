@@ -6,9 +6,33 @@ export function norm(text) {
   return (text || '').toLowerCase().replace(/’/g, "'").replace(/'/g, '').replace(/[^a-z0-9 ]/g, ' ').split(' ').filter(Boolean).join(' ');
 }
 
+// Other languages (docs/lang/<code>/rules.json says which): `plain` is Latin letters with the accents taken off, so the
+// same patterns work ("cantó" is "canto"); `unicode` keeps the letters of any script; `cjk` is a script written
+// without spaces. In these an apostrophe parts two words ("l'histoire").
+const LETTER = '[\\p{L}\\p{M}\\p{N}]';
+export function normFor(script, fold = []) {
+  if (!script) return norm;
+  return (text) => {
+    let t = (text || '').toLowerCase().normalize(script === 'plain' ? 'NFD' : 'NFC');
+    for (const [a, b] of fold) t = t.split(a).join(b);
+    if (script === 'plain') t = t.replace(/\p{M}/gu, '').replace(/ß/g, 'ss').replace(/œ/g, 'oe').replace(/æ/g, 'ae').replace(/[^a-z0-9 ]/g, ' ');
+    else t = t.replace(/[^\p{L}\p{M}\p{N} ]/gu, ' ');
+    if (script === 'cjk') return t.replace(/ /g, '');
+    return t.split(' ').filter(Boolean).join(' ');
+  };
+}
+// A pattern written with \b and \w, made to mean the same for any script's letters.
+function widen(p, script) {
+  if (!script || script === 'plain') return p;
+  const edge = script === 'cjk' ? '' : `(?:(?<!${LETTER})(?=${LETTER})|(?<=${LETTER})(?!${LETTER}))`;
+  return p.replace(/\\b/g, edge).replace(/\\w/g, LETTER);
+}
+
 export function makeRules(data) {
-  const cues = data.cues.map(([name, act, thing]) => [name, act ? new RegExp(`\\b(?:${act})\\b`, 'g') : null, thing ? new RegExp(`\\b(?:${thing})\\b`, 'g') : null]);
-  const rx = (p, flags = '') => new RegExp(p, flags);
+  const script = data.script || '', wide = script && script !== 'plain' ? 'u' : '';
+  const norm = normFor(script, data.fold);
+  const rx = (p, flags = '') => new RegExp(widen(p, script), flags + wide);
+  const cues = data.cues.map(([name, act, thing]) => [name, act ? rx(`\\b(?:${act})\\b`, 'g') : null, thing ? rx(`\\b(?:${thing})\\b`, 'g') : null]);
   const NOT = rx(data.not), NOT_CLAUSE = rx(data.notClause), LIKE = rx(data.like);
   const CLAUSE_WORD = rx(data.clauseWord, 'g'), CLAUSE_MARK = rx(data.clauseMark);
   const TROLL = rx(data.troll), DINO = rx(data.dino);

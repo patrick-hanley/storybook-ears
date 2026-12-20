@@ -25,8 +25,28 @@ a { color:inherit; text-decoration-thickness:1px; text-underline-offset:.2em; }
 a:hover { color:var(--lamp); }
 :focus-visible { outline:3px solid var(--lamp); outline-offset:3px; }
 
-header { padding:1rem var(--edge) 0; }
+header { padding:1rem var(--edge) 0; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.25rem .75rem; }
 h1 { font:600 1.45rem/1 var(--told); color:var(--pale); }
+
+/* The language button: a globe and the language's own name, in the same hand as the text actions. */
+.lang {
+  display:inline-flex; align-items:center; gap:.5rem; min-height:2.75rem; min-width:2.75rem; padding:.4em .8em; cursor:pointer;
+  font:600 1.1rem/1.2 var(--plain); color:var(--moon); background:none; border:1px solid var(--lilac); border-radius:3px 5px 4px 6px;
+  touch-action:manipulation;
+}
+.lang:hover { color:var(--lamp); border-color:var(--lamp); }
+.lang[hidden], .sheet[hidden] { display:none; }
+.lang svg { width:1.4rem; height:1.4rem; flex:none; fill:none; stroke:currentColor; stroke-width:1.5; }
+.sheet { position:fixed; inset:0; z-index:5; overflow-y:auto; background:var(--deep); padding:max(1rem, env(safe-area-inset-top)) var(--edge) max(1rem, env(safe-area-inset-bottom)); }
+.sheet-head { display:flex; align-items:center; justify-content:space-between; gap:.75rem; max-width:34rem; margin:0 auto 1rem; }
+.sheet h2 { margin:0; font:700 1.45rem/1.1 var(--told); color:var(--pale); }
+.sheet ul { list-style:none; margin:0 auto; padding:0; max-width:34rem; display:grid; grid-template-columns:repeat(auto-fill, minmax(8rem, 1fr)); gap:.5rem; }
+.sheet li button {
+  width:100%; min-height:3rem; padding:.5em .8em; cursor:pointer; text-align:start;
+  font:600 1.25rem/1.2 var(--plain); color:var(--moon); background:none; border:1px solid rgba(195,185,222,.4); border-radius:3px 5px 4px 6px;
+}
+.sheet li button:hover { color:var(--lamp); border-color:var(--lamp); }
+.sheet li button[aria-current="true"] { border-color:var(--lamp); color:var(--cream); background:rgba(255,215,122,.1); }
 
 /* The stage: a moon, the page's line, the words just heard, and one strip of book cloth to tap. */
 main {
@@ -50,10 +70,10 @@ main {
 @keyframes swell { 0% { transform:scale(.7); opacity:1; } 100% { transform:scale(1); opacity:.55; } }
 
 .say {
-  font:700 clamp(3rem, 15.5vw, 6rem)/.92 var(--told); letter-spacing:-.01em; text-wrap:balance;
+  font:700 max(2rem, min(clamp(3rem, 15.5vw, 6rem), calc(176vw / var(--words, 1))))/.92 var(--told); letter-spacing:-.01em; text-wrap:balance;
   margin-top:clamp(1.25rem, 5svh, 3rem); max-width:9em; overflow-wrap:anywhere;
 }
-.sounding .say { color:var(--cream); font-weight:800; font-size:clamp(3.6rem, 21vw, 6rem); line-height:.86; animation:land .45s var(--ease); }
+.sounding .say { color:var(--cream); font-weight:800; font-size:max(2rem, min(clamp(3.6rem, 21vw, 6rem), calc(176vw / var(--words, 1)))); line-height:.86; animation:land .45s var(--ease); }
 @keyframes land { from { transform:scale(.72); opacity:0; filter:blur(8px); } }
 .more { color:var(--pale); max-width:24em; margin-top:1rem; text-wrap:pretty; }
 .more:empty, .heard:empty { display:none; }
@@ -86,7 +106,7 @@ main {
 }
 .text-action:hover { color:var(--lamp); }
 
-.typed { width:100%; max-width:30rem; margin-top:auto; padding-top:1.5rem; text-align:left; }
+.typed { width:100%; max-width:30rem; margin-top:auto; padding-top:1.5rem; text-align:start; }
 .typed[hidden] { display:none; }
 .typed label { display:block; font-size:1.1rem; color:var(--pale); margin-bottom:.4rem; }
 .row { display:flex; gap:.5rem; }
@@ -105,7 +125,7 @@ footer { padding:.25rem var(--edge) 1rem; text-align:center; font-size:1.1rem; c
 
 /* The list of recordings. */
 .credits { display:block; }
-.credits main { display:block; text-align:left; max-width:44rem; margin:0 auto; padding:1.5rem var(--edge) 3rem; }
+.credits main { display:block; text-align:start; max-width:44rem; margin:0 auto; padding:1.5rem var(--edge) 3rem; }
 .credits h1 { font:700 clamp(2.6rem, 7vw, 5rem)/.95 var(--told); color:var(--moon); margin:2.5rem 0 1rem; }
 .credits ul { list-style:none; padding:0; margin:2rem 0 0; }
 .credits li { padding:.65rem 0; border-top:1px solid rgba(195,185,222,.28); font-size:1.1rem; color:var(--pale); }
@@ -126,3 +146,8 @@ footer { padding:.25rem var(--edge) 1rem; text-align:center; font-size:1.1rem; c
   .cloth, .disc, .seas { transition:none; }
   .cloth:hover, .cloth:active { transform:none; }
 }
+
+/* Scripts the bundled fonts do not draw: the phone's own fonts take over, and the tall lines get room. */
+html:lang(zh), html:lang(ja), html:lang(ko), html:lang(hi), html:lang(bn), html:lang(ar) { --told:system-ui, sans-serif; --plain:system-ui, sans-serif; }
+html:lang(zh) .say, html:lang(ja) .say, html:lang(ko) .say, html:lang(hi) .say, html:lang(bn) .say, html:lang(ar) .say { line-height:1.2; letter-spacing:0; }
+html:lang(zh) .sounding .say, html:lang(ja) .sounding .say, html:lang(ko) .sounding .say, html:lang(hi) .sounding .say, html:lang(bn) .sounding .say, html:lang(ar) .sounding .say { line-height:1.2; }

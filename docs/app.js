@@ -3,66 +3,89 @@
 import { makeRules } from './rules.js';
 import { makePlayer } from './player.js';
 import { loadEars, makeAudio } from './hear.js';
+import { LANGS, LISTENS, pick, dirOf, t, soundName, saved, save } from './i18n.js';
 
-const MODEL_MB = 60;
-const MODEL_CACHE = 'ears-model-1';          // the same name as in sw.js
-const MODEL_FILE = 'asr/sherpa-onnx-wasm-main-asr.data';
+const MODEL_CACHE = 'ears-model-1', LANG_CACHE = 'ears-lang-1';          // the same names as in sw.js
 const ask = new URLSearchParams(location.search);
 const typing = ask.has('type');              // the check mode: type a sentence, see how long the sound took
 const $ = (id) => document.getElementById(id);
 const stage = $('stage'), say = $('say'), more = $('more'), heard = $('heard'), go = $('go'), other = $('other');
 const Dictation = window.SpeechRecognition || window.webkitSpeechRecognition;
 
-// What each state says, and what its one big action is. `wide` lets a tap anywhere on the stage do it.
+// What each state says, as ids in i18n.js, and what its one big action is. `wide` lets a tap anywhere on the stage do it.
+// `more: null` is the line that depends on whether the listening understands this language yet (see `ready`).
 const STATES = {
-  first: { say: 'Read me a story', more: `First I fetch my ears: ${MODEL_MB} MB, once, so use wifi. After that I work with no connection.`, go: 'Fetch my ears and start', wide: true },
-  ready: { say: 'Read me a story', more: 'Read aloud and I will add the sounds. Say “the end” when you are done.', go: 'Start listening', wide: true },
-  waking: { say: 'Waking up', more: 'Say yes if the phone asks about the microphone.' },
-  fetching: { say: 'Fetching my ears', more: 'Keep this page open. This happens once.', go: `0 of ${MODEL_MB} MB`, busy: true },
-  listening: { say: 'Listening', more: 'No sound? Turn the volume up.', go: 'Stop' },
-  paused: { say: 'Paused', more: 'I stop listening when the phone goes to something else.', go: 'Carry on', wide: true },
-  silent: { say: 'Sound is off', more: 'The phone stopped my sound. Tap to turn it back on.', go: 'Turn the sound on', wide: true },
-  refused: { say: 'Microphone is off', more: 'The microphone is turned off for this page. Turn it on in the browser’s settings for this site, then try again.', go: 'Start again' },
-  nomic: { say: 'No microphone', more: 'I could not find a microphone on this phone.', go: 'Start again' },
-  offline: { say: 'No connection', more: `The first visit has to fetch ${MODEL_MB} MB. After that I work with no connection.`, go: 'Start again' },
-  offer: { say: 'No ears here', more: 'This browser cannot listen by itself. It can use the phone’s dictation instead. Your voice then goes to Apple or Google, who make the dictation.', go: 'Use dictation', other: 'No, keep my voice here' },
-  declined: { say: 'Not listening', more: 'Nothing was sent anywhere. On an iPhone with iOS 16.4 or later, or in Chrome on Android, I can listen by myself.', other: 'Use dictation after all' },
-  cannot: { say: 'No ears here', more: 'This browser cannot listen. Try Safari on an iPhone with iOS 16.4 or later, or Chrome on Android.' },
-  end: { say: 'The end', more: 'I have stopped listening. Read me another?', go: 'Start again', wide: true },
-  stopped: { say: 'Stopped', more: 'I am not listening now.', go: 'Start again', wide: true },
-  idle: { say: 'Stopped', more: 'A minute went by with no reading, so I stopped listening.', go: 'Start again', wide: true },
+  first: { say: 'readMe', more: null, go: 'fetchGo', wide: true },
+  ready: { say: 'readMe', more: null, go: 'start', wide: true },
+  waking: { say: 'waking', more: 'wakingMore' },
+  fetching: { say: 'fetching', more: 'fetchingMore', busy: true },
+  listening: { say: 'listening', more: 'listeningMore', go: 'stop' },
+  paused: { say: 'paused', more: 'pausedMore', go: 'carryOn', wide: true },
+  silent: { say: 'silent', more: 'silentMore', go: 'soundOn', wide: true },
+  refused: { say: 'refused', more: 'refusedMore', go: 'again' },
+  nomic: { say: 'nomic', more: 'nomicMore', go: 'again' },
+  offline: { say: 'offline', more: 'offlineMore', go: 'again' },
+  offer: { say: 'noEars', more: 'offerMore', go: 'useDictation', other: 'keepVoice' },
+  declined: { say: 'declined', more: 'declinedMore', other: 'dictationAfter' },
+  cannot: { say: 'noEars', more: 'cannotMore' },
+  end: { say: 'end', more: 'endMore', go: 'again', wide: true },
+  stopped: { say: 'stopped', more: 'stoppedMore', go: 'again', wide: true },
+  idle: { say: 'stopped', more: 'idleMore', go: 'again', wide: true },
 };
 
-let state = 'ready', rules, timing, sounds, player, audio, ears, earsReady = false, dictation = null;
-const HERE = 'Your voice stays on this phone.', AWAY = 'Dictation sends your voice to Apple or Google.';
+// The page's words. Which language, and the one place it is looked up.
+let lang = pick(location.search, saved(), navigator.languages || [navigator.language]);
+// The language the listening works in: the page's own where its stories are understood, English anywhere else.
+// English's model is built in (docs/asr); another language's is its own files (docs/lang/<code>), fetched instead.
+const hears = (code) => (LISTENS[code] ? code : 'en');
+const modelMb = () => LISTENS[hears(lang)];
+const modelFile = () => (hears(lang) === 'en' ? 'asr/sherpa-onnx-wasm-main-asr.data' : `lang/${hears(lang)}/tokens.txt`);     // the last one fetched
+let model = null;                            // { base, files, bytes } for loadEars; null is the built-in English
+const T = (id, vars) => t(lang, id, { mb: modelMb(), ...vars });
+const joined = (a, b) => (lang === 'zh' || lang === 'ja' ? a + b : `${a} ${b}`);
+// "Say the end" is only true where the listening understands the language; elsewhere the page says what it does understand.
+const readyMore = () => joined(T('moreReady'), LISTENS[lang] ? T('sayEnd') : T('listensIn'));
+const moreFirst = () => (LISTENS[lang] ? T('moreFirst') : joined(T('moreFirst'), T('listensIn')));
+const moreOf = (name, id) => (id ? T(id) : STATES[name].more ? T(STATES[name].more) : name === 'first' ? moreFirst() : readyMore());
+
+let shown = false, state = 'ready', rules, timing, sounds, player, audio, ears, earsReady = false, dictation = null;
+let moreId = null, lagLine = () => T('lagNone');      // what the line under the moon and the timing line say, kept to be said again in another language
 const OPEN = ['listening', 'waking', 'fetching'];      // the states with the microphone open
 let lock = null, lastWords = 0, idleTimer = null, sayTimer = null, played = false, agreed = false, pending = null;
 const lags = [];
 
-function show(name, moreText) {
+// The big line is sized so its longest word fits the screen: --words is that word's width in half-ems (a Chinese or Japanese character is two; Indian scripts count their marks).
+function setSay(text) {
+  const width = (w) => (/[\u3000-\u9fff\uac00-\ud7af]/.test(w) ? 2 : /[\u0900-\u0dff]/.test(w) ? w.length : w.replace(/\p{M}/gu, '').length);
+  say.textContent = text;
+  say.style.setProperty('--words', Math.max(1, ...text.split(/\s+/).map(width)));
+}
+
+function show(name, override) {
   const s = STATES[name];
   state = name;
+  shown = true;
+  moreId = override ?? null;
   stage.dataset.state = name;
   stage.classList.toggle('wide', !!s.wide);
   stage.classList.remove('sounding');
   clearTimeout(sayTimer);
-  say.textContent = s.say;
-  more.textContent = moreText ?? s.more ?? '';
-  go.hidden = !s.go;
+  setSay(T(s.say));
+  more.textContent = moreOf(name, override);
+  go.hidden = !s.go && !s.busy;
   go.disabled = !!s.busy;
   go.style.setProperty('--done', 0);
-  $('golabel').textContent = s.go || '';
+  $('golabel').textContent = s.busy ? T('mbOf', { done: 0, total: modelMb() }) : s.go ? T(s.go) : '';
   other.hidden = !s.other;
-  other.textContent = s.other || '';
-  $('promise').textContent = name === 'offer' || dictation ? AWAY : HERE;
+  other.textContent = s.other ? T(s.other) : '';
+  $('promise').textContent = T(name === 'offer' || dictation ? 'away' : 'here');
   $('recordings').hidden = OPEN.includes(name) || name === 'offer';
+  $('langbtn').hidden = OPEN.includes(name);          // never while the microphone is open
   if (name !== 'listening') {
     heard.textContent = '';
     stage.style.setProperty('--level', 0);
   }
 }
-
-const title = (name) => name.replace(/_/g, ' ').replace(/^./, (c) => c.toUpperCase());
 
 // A sound started: its name takes the screen for as long as it plays.
 function sounded(name, recording) {
@@ -74,7 +97,8 @@ function sounded(name, recording) {
   if (state !== 'listening') return;
   played = true;
   more.textContent = '';
-  say.textContent = title(name);
+  setSay(soundName(lang, name));
+  $('say').dataset.sound = name.replace(/\d+$/, '');     // the sound itself, whatever language its name is shown in (the checks read this)
   stage.classList.remove('sounding');
   void stage.offsetWidth;                  // so the swell starts again for a second sound
   stage.classList.add('sounding');
@@ -82,7 +106,7 @@ function sounded(name, recording) {
   sayTimer = setTimeout(() => {
     if (state !== 'listening') return;
     stage.classList.remove('sounding');
-    say.textContent = STATES.listening.say;
+    setSay(T('listening'));
   }, Math.max(1300, Math.min(sounds[recording].seconds, timing.soundMaxS) * 1000));
 }
 
@@ -108,14 +132,15 @@ function sentence(text, sinceMs) {
 function timed(ms) {
   lags.push(ms);
   const mid = [...lags].sort((a, b) => a - b)[Math.floor(lags.length / 2)];
-  $('lag').textContent = `Last word to sound: ${Math.round(ms)} ms. Middle of ${lags.length}: ${Math.round(mid)} ms.`;
+  lagLine = () => T('lag', { ms: Math.round(ms), n: lags.length, mid: Math.round(mid) });
+  $('lag').textContent = lagLine();
 }
 
 function onEars(m) {
   if (m.type === 'progress') {
     if (state === 'waking') show('fetching');
     if (state !== 'fetching') return;
-    $('golabel').textContent = `${Math.round(m.loaded / 1e6)} of ${Math.round(m.total / 1e6)} MB`;
+    $('golabel').textContent = T('mbOf', { done: Math.round(m.loaded / 1e6), total: Math.round(m.total / 1e6) });
     go.style.setProperty('--done', m.total ? m.loaded / m.total : 0);
   } else if (m.type === 'ready') {
     earsReady = true;
@@ -227,7 +252,7 @@ async function start({ again = false } = {}) {
   if (earsReady) return listening();
   if (!ears) {
     await controlled();
-    ears = loadEars({ timing, flush: ask.get('flush') !== '0', hot: +ask.get('hot') || 0, lift: ask.get('lift') !== '0', on: onEars });
+    ears = loadEars({ timing, flush: ask.get('flush') !== '0', hot: model ? 0 : +ask.get('hot') || 0, lift: ask.get('lift') !== '0', model, on: onEars });
   }
 }
 
@@ -245,7 +270,7 @@ function dictate() {
   const d = new Dictation();
   d.continuous = true;
   d.interimResults = true;
-  d.lang = 'en-US';
+  d.lang = { en: 'en-US', es: 'es', fr: 'fr-FR', de: 'de-DE', ru: 'ru-RU', zh: 'zh-CN' }[hears(lang)];
   d.onresult = (e) => {
     if (state !== 'listening') return;
     for (let i = e.resultIndex; i < e.results.length; i++) {
@@ -266,7 +291,7 @@ function dictate() {
   agreed = true;
   try { d.start(); } catch { return show('cannot'); }
   listening();
-  more.textContent = 'Using the phone’s dictation.';
+  more.textContent = T('dictationNow');
 }
 
 go.onclick = () => {
@@ -287,26 +312,94 @@ $('typed').onsubmit = (e) => {
   if (state !== 'listening') return;
   heard.textContent = text;
   $('line').value = '';
-  if (sentence(text, 0).length === 0 && state === 'listening') $('lag').textContent = 'No sound for that sentence.';
+  if (sentence(text, 0).length === 0 && state === 'listening') $('lag').textContent = (lagLine = () => T('noSound'))();
 };
+
+// Saying it all again in the chosen language: the fixed words, then the current state.
+function apply() {
+  const root = document.documentElement, mine = LANGS.find((l) => l.code === lang);
+  root.lang = lang;
+  root.dir = dirOf(lang);
+  document.title = T('name');
+  document.querySelector('meta[name="description"]').content = T('description');
+  $('name').textContent = T('name');
+  $('recordings').textContent = T('recordings');
+  $('typelabel').textContent = T('typeLabel');
+  $('hearit').textContent = T('hearIt');
+  $('lag').textContent = lagLine();
+  $('langname').textContent = mine.name;
+  $('langname').lang = lang;
+  $('langbtn').setAttribute('aria-label', `${T('language')}: ${mine.name}`);
+  $('langtitle').textContent = T('chooseLanguage');
+  $('langclose').textContent = T('close');
+  for (const b of $('langlist').querySelectorAll('button')) b.setAttribute('aria-current', String(b.lang === lang));
+  if (shown) show(state, moreId);
+}
+
+// The language picker: a globe and the language's own name; it opens a list of every language in its own script.
+const PAGE_PARTS = ['header', 'main', 'footer'].map((x) => document.querySelector(x));
+const sheet = $('langsheet'), langbtn = $('langbtn');
+for (const l of LANGS) {
+  const li = document.createElement('li'), b = document.createElement('button');
+  b.type = 'button';
+  b.lang = l.code;
+  b.textContent = l.name;
+  b.onclick = () => choose(l.code);
+  li.append(b);
+  $('langlist').append(li);
+}
+function openSheet() {
+  sheet.hidden = false;
+  langbtn.setAttribute('aria-expanded', 'true');
+  for (const x of PAGE_PARTS) x.inert = true;          // the page behind it is not reachable by keyboard or screen reader
+  sheet.querySelector(`button[lang="${lang}"]`).focus();
+}
+function closeSheet() {
+  sheet.hidden = true;
+  langbtn.setAttribute('aria-expanded', 'false');
+  for (const x of PAGE_PARTS) x.inert = false;
+  if (!langbtn.hidden) langbtn.focus();
+}
+function choose(code) {
+  if (code !== lang) {
+    const fresh = hears(code) !== hears(lang);          // other words to listen for, and another model: start the page again
+    lang = code;
+    save(code);
+    const url = new URL(location.href);                // a ?lang= in the address would win over this choice next time
+    if (url.searchParams.has('lang')) {
+      url.searchParams.delete('lang');
+      history.replaceState(null, '', url);
+    }
+    if (fresh) return location.reload();
+    apply();
+  }
+  closeSheet();
+}
+langbtn.onclick = () => (OPEN.includes(state) ? null : openSheet());
+$('langclose').onclick = closeSheet;
+sheet.onkeydown = (e) => e.key === 'Escape' && closeSheet();
+apply();
 
 async function begin() {
   try {
-    const [r, s] = await Promise.all([fetch('rules.json'), fetch('sounds.json')].map((f) => f.then((x) => x.json())));
+    const code = hears(lang), own = code === 'en' ? [] : [`lang/${code}/rules.json`, `lang/${code}/model.json`];
+    const [r, s, words, files] = await Promise.all(['rules.json', 'sounds.json', ...own].map((f) => fetch(f).then((x) => x.json())));
     sounds = s;
     timing = r.timing;
-    rules = makeRules(r);                  // throws on a phone too old for the sound words (before iOS 16.4)
+    // Another language brings its own words; how long sounds last and how often they come back are the toys' own.
+    rules = makeRules(words ? { ...words, timing: r.timing, borrows: r.borrows } : r);     // throws on a phone too old for the sound words (before iOS 16.4)
+    if (files) model = { base: `lang/${code}/`, files: files.files, bytes: files.bytes };
   } catch (e) {
-    return show(e instanceof SyntaxError ? 'cannot' : 'offline', e instanceof SyntaxError ? 'This phone’s software is too old for me. I need iOS 16.4 or later, or a current Chrome on Android.' : 'I could not load. Check the connection and open the page again.');
+    return show(e instanceof SyntaxError ? 'cannot' : 'offline', e instanceof SyntaxError ? 'oldPhone' : 'loadFail');
   }
   if (navigator.serviceWorker) navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {});
   $('typed').hidden = !typing;
-  const kept = window.caches && await caches.open(MODEL_CACHE).then((c) => c.match(new URL(MODEL_FILE, location.href)), () => null);
+  const kept = window.caches && await caches.open(model ? LANG_CACHE : MODEL_CACHE).then((c) => c.match(new URL(modelFile(), location.href)), () => null);
   show(STATES[ask.get('show')] ? ask.get('show') : kept ? 'ready' : 'first');     // ?show=paused draws one state, for checking the look
   if (ask.get('heard')) heard.textContent = ask.get('heard');
   if (ask.get('level')) stage.style.setProperty('--level', ask.get('level'));
   if (ask.get('sound')) {
-    say.textContent = title(ask.get('sound'));
+    setSay(soundName(lang, ask.get('sound')));
     more.textContent = '';
     stage.classList.add('sounding');
   }

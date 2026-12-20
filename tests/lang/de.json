@@ -1,0 +1,1269 @@
+{
+ "cases": [
+  [
+   "Es donnerte und blitzte über dem Wald.",
+   [
+    "thunder"
+   ]
+  ],
+  [
+   "Der Sturm tobte die ganze Nacht.",
+   [
+    "storm"
+   ]
+  ],
+  [
+   "Der Bach rauschte leise durch das Tal.",
+   [
+    "stream"
+   ]
+  ],
+  [
+   "Die Kuh kaute genüsslich das Gras.",
+   [
+    "cow",
+    "munch"
+   ]
+  ],
+  [
+   "Die wackelige Brücke schwankte im Wind.",
+   [
+    "bridge_creak",
+    "wind"
+   ]
+  ],
+  [
+   "Draußen regnete es in Strömen.",
+   [
+    "rain"
+   ]
+  ],
+  [
+   "Der Wind heulte um das Haus.",
+   [
+    "wind"
+   ]
+  ],
+  [
+   "Es klopfte leise an der Tür.",
+   [
+    "knock"
+   ]
+  ],
+  [
+   "Da klingelte es an der Haustür.",
+   [
+    "doorbell"
+   ]
+  ],
+  [
+   "Das alte Gartentor knarrte, als er es aufstieß.",
+   [
+    "gate_creak"
+   ]
+  ],
+  [
+   "Die Tür knarrte langsam auf.",
+   [
+    "door_creak"
+   ]
+  ],
+  [
+   "Schwere Schritte kamen die Treppe herauf.",
+   [
+    "footsteps"
+   ]
+  ],
+  [
+   "Die Vögel zwitscherten im Baum.",
+   [
+    "birds"
+   ]
+  ],
+  [
+   "Ein kleiner Vogel zwitscherte am Fenster.",
+   [
+    "little_bird"
+   ]
+  ],
+  [
+   "Der Vogel flatterte mit den Flügeln.",
+   [
+    "birds",
+    "bird_wings"
+   ]
+  ],
+  [
+   "Sie schlichen auf Zehenspitzen durch den Flur.",
+   [
+    "tiptoe"
+   ]
+  ],
+  [
+   "Der Fuchs rannte davon.",
+   [
+    "running"
+   ]
+  ],
+  [
+   "Er ging durch das hohe Gras.",
+   [
+    "grass_swish"
+   ]
+  ],
+  [
+   "Sie schloss die Tür ab und drehte den Schlüssel.",
+   [
+    "key_lock"
+   ]
+  ],
+  [
+   "Er knallte die Tür hinter sich zu.",
+   [
+    "gate_slam"
+   ]
+  ],
+  [
+   "Opa brummelte vor sich hin.",
+   [
+    "grumble"
+   ]
+  ],
+  [
+   "Der Wolf verschlang die Großmutter.",
+   [
+    "wolf",
+    "gulp"
+   ]
+  ],
+  [
+   "Sie warfen ein Seil über die Mauer.",
+   [
+    "rope"
+   ]
+  ],
+  [
+   "Der kleine Hund winselte vor der Tür.",
+   [
+    "dog",
+    "wolf_whimper"
+   ]
+  ],
+  [
+   "Hurra, wir haben gewonnen!",
+   [
+    "hooray"
+   ]
+  ],
+  [
+   "Die Blaskapelle spielte auf dem Marktplatz.",
+   [
+    "marching_band"
+   ]
+  ],
+  [
+   "Die Soldaten marschierten durch das Tor.",
+   [
+    "marching"
+   ]
+  ],
+  [
+   "Der Uhu rief in der Nacht: Schuhu, schuhu!",
+   [
+    "owl"
+   ]
+  ],
+  [
+   "Der Hund bellte laut.",
+   [
+    "dog"
+   ]
+  ],
+  [
+   "Der Esel schrie: I-A, I-A!",
+   [
+    "donkey"
+   ]
+  ],
+  [
+   "Die Scheiben klirrten, als der Ball ins Fenster flog.",
+   [
+    "glass"
+   ]
+  ],
+  [
+   "Die Katze miaute vor der Tür.",
+   [
+    "cat"
+   ]
+  ],
+  [
+   "Die Kuh muhte laut.",
+   [
+    "cow"
+   ]
+  ],
+  [
+   "Das Schwein grunzte im Stall.",
+   [
+    "pig"
+   ]
+  ],
+  [
+   "Das Schaf blökte leise.",
+   [
+    "sheep"
+   ]
+  ],
+  [
+   "Die Ente quakte im Teich.",
+   [
+    "duck"
+   ]
+  ],
+  [
+   "Die Henne gackerte im Hof.",
+   [
+    "hen"
+   ]
+  ],
+  [
+   "Die Gans schnatterte laut.",
+   [
+    "goose"
+   ]
+  ],
+  [
+   "Der Truthahn kollerte wütend.",
+   [
+    "turkey"
+   ]
+  ],
+  [
+   "Die Ziege meckerte am Zaun.",
+   [
+    "goat"
+   ]
+  ],
+  [
+   "Trapp, trapp, trapp, ging es über die Brücke.",
+   [
+    "hooves"
+   ]
+  ],
+  [
+   "Ich puste und ich blase dein Haus um!",
+   [
+    "puff"
+   ]
+  ],
+  [
+   "Er schlürfte seine Suppe.",
+   [
+    "slurp"
+   ]
+  ],
+  [
+   "Der Ritter zog sein Schwert.",
+   [
+    "sword"
+   ]
+  ],
+  [
+   "Es gab einen Trommelwirbel.",
+   [
+    "drum_roll"
+   ]
+  ],
+  [
+   "Die Pauken erklangen.",
+   [
+    "timpani"
+   ]
+  ],
+  [
+   "Er spielte auf seiner Trommel.",
+   [
+    "drum"
+   ]
+  ],
+  [
+   "Der Jäger blies in sein Horn.",
+   [
+    "hunting_horn"
+   ]
+  ],
+  [
+   "Sie spielte das Waldhorn.",
+   [
+    "french_horn"
+   ]
+  ],
+  [
+   "Der Hirte spielte auf der Flöte.",
+   [
+    "flute"
+   ]
+  ],
+  [
+   "Die Oboe klang hell.",
+   [
+    "oboe"
+   ]
+  ],
+  [
+   "Er spielte Klarinette.",
+   [
+    "clarinet"
+   ]
+  ],
+  [
+   "Das Fagott spielte eine tiefe Melodie.",
+   [
+    "bassoon"
+   ]
+  ],
+  [
+   "Die Geigen und die Streicher spielten leise.",
+   [
+    "strings"
+   ]
+  ],
+  [
+   "Kling, kling, machte die Fahrradklingel.",
+   [
+    "bicycle_bell"
+   ]
+  ],
+  [
+   "Sie spielte eine Geige.",
+   [
+    "fiddle"
+   ]
+  ],
+  [
+   "Sie spielte auf dem Klavier.",
+   [
+    "piano"
+   ]
+  ],
+  [
+   "Die Angeln waren rostig.",
+   [
+    "rusty_squeak"
+   ]
+  ],
+  [
+   "Opa saß im Schaukelstuhl.",
+   [
+    "rocking_chair"
+   ]
+  ],
+  [
+   "Die Rakete startete mit lautem Getöse.",
+   [
+    "rocket"
+   ]
+  ],
+  [
+   "Das Mädchen weinte bitterlich.",
+   [
+    "cry"
+   ]
+  ],
+  [
+   "Im Kamin knisterte das Feuer.",
+   [
+    "fire_crackle"
+   ]
+  ],
+  [
+   "Das Ei knackte und die Schale brach auf.",
+   [
+    "egg_crack"
+   ]
+  ],
+  [
+   "Der Stuhl brach entzwei.",
+   [
+    "crack"
+   ]
+  ],
+  [
+   "Das Kind schlief tief und fest.",
+   [
+    "snore_big"
+   ]
+  ],
+  [
+   "Die Trompeten erklangen.",
+   [
+    "trumpet"
+   ]
+  ],
+  [
+   "Alle Leute auf der Straße tuschelten.",
+   [
+    "crowd"
+   ]
+  ],
+  [
+   "Der Hahn krähte früh am Morgen.",
+   [
+    "rooster"
+   ]
+  ],
+  [
+   "Der Frosch quakte am Teich.",
+   [
+    "frog"
+   ]
+  ],
+  [
+   "Ein Wolf heulte den Mond an.",
+   [
+    "wolf"
+   ]
+  ],
+  [
+   "Der Wolf knurrte böse.",
+   [
+    "wolf_growl"
+   ]
+  ],
+  [
+   "Die Bienen summten im Garten.",
+   [
+    "bee"
+   ]
+  ],
+  [
+   "Er warf den Stein in den Fluss.",
+   [
+    "big_splash",
+    "stream"
+   ]
+  ],
+  [
+   "Die Ente schwamm auf dem See.",
+   [
+    "duck",
+    "splash"
+   ]
+  ],
+  [
+   "Im Topf blubberte die Suppe.",
+   [
+    "bubbles"
+   ]
+  ],
+  [
+   "Die Kirchturmuhr schlug zwölf.",
+   [
+    "clock_chime"
+   ]
+  ],
+  [
+   "Die Uhr tickte laut.",
+   [
+    "clock"
+   ]
+  ],
+  [
+   "Die Schulglocke läutete.",
+   [
+    "school_bell"
+   ]
+  ],
+  [
+   "Alle klatschten begeistert.",
+   [
+    "applause"
+   ]
+  ],
+  [
+   "Der Bär gähnte laut.",
+   [
+    "dino_growl",
+    "yawn"
+   ]
+  ],
+  [
+   "Die Kinder kicherten.",
+   [
+    "giggle"
+   ]
+  ],
+  [
+   "Sie seufzte tief.",
+   [
+    "sigh"
+   ]
+  ],
+  [
+   "Die Hexe lachte schrill.",
+   [
+    "witch_cackle"
+   ]
+  ],
+  [
+   "Buh!, rief das Gespenst.",
+   [
+    "ghost_boo"
+   ]
+  ],
+  [
+   "Das Gespenst stöhnte im Keller.",
+   [
+    "ghost_boo",
+    "ghost_moan"
+   ]
+  ],
+  [
+   "Die Hexe rührte im Kessel.",
+   [
+    "witch_cackle",
+    "cauldron"
+   ]
+  ],
+  [
+   "Die Krähe krächzte auf dem Dach.",
+   [
+    "crow"
+   ]
+  ],
+  [
+   "Die Knochen klapperten.",
+   [
+    "bones"
+   ]
+  ],
+  [
+   "In der Nacht jaulten die Katzen auf dem Dach.",
+   [
+    "cat_yowl",
+    "cat"
+   ]
+  ],
+  [
+   "Die Katze fauchte den Hund an.",
+   [
+    "cat",
+    "cat_hiss",
+    "dog"
+   ]
+  ],
+  [
+   "Die Orgel spielte unheimlich.",
+   [
+    "spooky_organ"
+   ]
+  ],
+  [
+   "Das Ungeheuer lachte böse.",
+   [
+    "monster_laugh"
+   ]
+  ],
+  [
+   "Die Fledermäuse flogen durch die Nacht.",
+   [
+    "bats"
+   ]
+  ],
+  [
+   "Der Drache brüllte.",
+   [
+    "dino_roar"
+   ]
+  ],
+  [
+   "Der Troll brüllte unter der Brücke.",
+   [
+    "troll"
+   ]
+  ],
+  [
+   "Die Pinguine watschelten über das Eis.",
+   [
+    "penguin_honk"
+   ]
+  ],
+  [
+   "Die Fee schwang ihren Zauberstab.",
+   [
+    "sparkle"
+   ]
+  ],
+  [
+   "Bums! Der Kürbis fiel auf den Boden.",
+   [
+    "pumpkin_thump"
+   ]
+  ],
+  [
+   "Eine Kerze flackerte im Dunkeln.",
+   [
+    "candle_flicker"
+   ]
+  ],
+  [
+   "Der Esel schrie, der Hund bellte, die Katze miaute und der Hahn krähte.",
+   [
+    "donkey",
+    "dog",
+    "cat",
+    "rooster"
+   ]
+  ],
+  [
+   "Es regnete, und der Wind heulte, und der Donner grollte.",
+   [
+    "rain",
+    "wind",
+    "thunder"
+   ]
+  ],
+  [
+   "Der Wolf klopfte an die Tür und die drei Schweinchen riefen.",
+   [
+    "wolf",
+    "knock",
+    "pig"
+   ]
+  ],
+  [
+   "Die Kuh muhte, das Schaf blökte und die Ziege meckerte.",
+   [
+    "cow",
+    "sheep",
+    "goat"
+   ]
+  ],
+  [
+   "Der Bär brummte.",
+   [
+    "dino_growl"
+   ]
+  ],
+  [
+   "Die drei Bären wohnten im Wald.",
+   [
+    "dino_growl"
+   ]
+  ],
+  [
+   "Der Wolf hat die Katze nicht gesehen.",
+   [
+    "wolf"
+   ]
+  ],
+  [
+   "Er lief so schnell wie der Wind.",
+   [
+    "running"
+   ]
+  ],
+  [
+   "Sie sah, wie der Hahn krähte.",
+   [
+    "rooster"
+   ]
+  ],
+  [
+   "Sie schloss die Augen und schlief ein.",
+   [
+    "snore_big"
+   ]
+  ],
+  [
+   "Der Hund bellte nicht.",
+   []
+  ],
+  [
+   "Der Hahn hat nicht gekräht.",
+   []
+  ],
+  [
+   "Kein Hund bellte in der Nacht.",
+   []
+  ],
+  [
+   "Seine Stimme war wie Donner.",
+   []
+  ],
+  [
+   "Es klang, als ob es donnerte.",
+   []
+  ],
+  [
+   "Er ging ohne zu klopfen hinein.",
+   []
+  ],
+  [
+   "Die Katze miaute nicht.",
+   []
+  ],
+  [
+   "Niemand klopfte an die Tür.",
+   []
+  ],
+  [
+   "Sie gingen am Ende des Weges nach Hause.",
+   []
+  ],
+  [
+   "Er hörte auf zu bellen.",
+   []
+  ],
+  [
+   "Das Wetter war schön und die Sonne schien.",
+   []
+  ],
+  [
+   "Sie fuhr mit dem Bus zur Haltestelle.",
+   []
+  ],
+  [
+   "Er trank ein Glas Wasser.",
+   []
+  ],
+  [
+   "Sie lasen ein Buch.",
+   []
+  ],
+  [
+   "Zweihundert Jahre später ging das Mädchen zur Schule.",
+   []
+  ],
+  [
+   "Er gewann das Rennen.",
+   []
+  ],
+  [
+   "Ich habe den Regenbogen gesehen.",
+   []
+  ],
+  [
+   "Das Herz klopfte ihr vor Aufregung.",
+   []
+  ],
+  [
+   "Der Schnee fiel leise auf das Dach.",
+   []
+  ],
+  [
+   "Er schlief nicht ein.",
+   []
+  ],
+  [
+   "Er ging in die Bar.",
+   []
+  ],
+  [
+   "Sie machte ein Gesicht wie drei Tage Regenwetter.",
+   []
+  ],
+  [
+   "Der Magen knurrte vor Hunger.",
+   []
+  ],
+  [
+   "Die Mutter summte ein Lied.",
+   []
+  ],
+  [
+   "Schritt für Schritt ging er weiter.",
+   []
+  ]
+ ],
+ "ends": [
+  "Und das war das Ende.",
+  "Ende.",
+  "Das Ende.",
+  "Und wenn sie nicht gestorben sind, dann leben sie noch heute.",
+  "Und sie lebten glücklich bis an ihr Lebensende.",
+  "Schnipp, schnapp, schnurre, nun ist das Märchen aus.",
+  "Ende gut, alles gut.",
+  "Das ist das Ende der Geschichte.",
+  "Ich bin fertig mit dem Vorlesen.",
+  "Mein Märchen ist aus.",
+  "Und wenn sie nicht gestorben sind, so leben sie noch heute.",
+  "ende"
+ ],
+ "notEnds": [
+  "Am Ende des Weges stand ein Haus.",
+  "Sie gingen bis ans Ende der Welt.",
+  "Er wohnte am Ende der Straße.",
+  "Das Ende der Brücke war nah.",
+  "Sie lebten viele Jahre dort.",
+  "Er wartete bis zum Ende des Films.",
+  "Am Ende.",
+  "Und dann kam der Wolf zurück.",
+  "Es war ein langer Tag."
+ ],
+ "stops": [
+  "Stopp!",
+  "Ruhe bitte.",
+  "Sei still!",
+  "Hört auf!",
+  "Psst!",
+  "Halt!",
+  "Das reicht.",
+  "Bitte stopp.",
+  "Seid ruhig!",
+  "Okay, stopp."
+ ],
+ "notStops": [
+  "Der Bus hielt an der Haltestelle.",
+  "Stopp, rief der Wolf.",
+  "Halt, schrie der Räuber.",
+  "Der Regen hört auf.",
+  "Still lag der See im Mondschein.",
+  "Das Stoppschild war rot.",
+  "Sie machte Halt am Fluss.",
+  "Das reicht für alle, sagte die Mutter."
+ ],
+ "stories": {
+  "bremen": [
+   [
+    "Ein Mann hatte einen Esel, der schon viele Jahre die Säcke zur Mühle getragen hatte.",
+    5,
+    [
+     "donkey"
+    ]
+   ],
+   [
+    "Unterwegs fand er einen Jagdhund, der müde am Weg lag.",
+    5,
+    [
+     "dog"
+    ]
+   ],
+   [
+    "Dann trafen sie eine Katze, die saß am Weg und machte ein Gesicht wie drei Tage Regenwetter.",
+    5,
+    [
+     "cat"
+    ]
+   ],
+   [
+    "Danach sahen sie einen Hahn, der saß auf dem Tor und krähte aus voller Kehle.",
+    6,
+    [
+     "rooster"
+    ]
+   ],
+   [
+    "Sie sahen ein Licht in der Ferne und gingen darauf zu.",
+    4,
+    []
+   ],
+   [
+    "Drinnen saßen Räuber an einem Tisch voll guter Sachen.",
+    4,
+    []
+   ],
+   [
+    "Der Esel schrie, der Hund bellte, die Katze miaute und der Hahn krähte.",
+    10,
+    [
+     "donkey",
+     "dog",
+     "cat",
+     "rooster"
+    ]
+   ],
+   [
+    "Dann stürzten sie durch das Fenster, dass die Scheiben klirrten.",
+    5,
+    [
+     "glass"
+    ]
+   ],
+   [
+    "Und die vier Musikanten blieben für immer im Haus und lebten glücklich dort.",
+    4,
+    []
+   ],
+   [
+    "Und wenn sie nicht gestorben sind, dann leben sie noch heute.",
+    4,
+    []
+   ]
+  ],
+  "billy_goats": [
+   [
+    "Es waren einmal drei Ziegenböcke, die hießen alle drei Bruse.",
+    5,
+    [
+     "goat"
+    ]
+   ],
+   [
+    "Auf dem Weg nach oben mussten sie über eine Brücke, die über einen Bach führte.",
+    4,
+    [
+     "stream"
+    ]
+   ],
+   [
+    "Unter der Brücke wohnte ein großer, hässlicher Troll mit Augen so groß wie Teller.",
+    5,
+    [
+     "troll"
+    ]
+   ],
+   [
+    "Zuerst kam der jüngste Ziegenbock Bruse über die Brücke.",
+    5,
+    [
+     "goat"
+    ]
+   ],
+   [
+    "Trip, trap, trip, trap, machte die Brücke.",
+    5,
+    [
+     "hooves"
+    ]
+   ],
+   [
+    "Wer trippelt da über meine Brücke?, brüllte der Troll.",
+    5,
+    [
+     "troll"
+    ]
+   ],
+   [
+    "Oh, ich bin es nur, der kleinste Ziegenbock Bruse, sagte der Bock mit ganz dünner Stimme.",
+    5,
+    [
+     "goat"
+    ]
+   ],
+   [
+    "Dann kam der mittlere Bock Bruse, trip, trap, trip, trap, und die Brücke knarrte laut unter ihm.",
+    8,
+    [
+     "goat",
+     "hooves",
+     "door_creak"
+    ]
+   ],
+   [
+    "Er stürzte sich auf den Troll und stieß ihn hinaus in den Fluss.",
+    6,
+    [
+     "troll",
+     "big_splash",
+     "stream"
+    ]
+   ],
+   [
+    "Schnipp, schnapp, schnurre, nun ist das Märchen aus.",
+    4,
+    []
+   ],
+   [
+    "Das Ende.",
+    4,
+    []
+   ]
+  ],
+  "three_pigs": [
+   [
+    "Es war einmal eine alte Sau, die hatte drei kleine Schweinchen.",
+    5,
+    [
+     "pig"
+    ]
+   ],
+   [
+    "Das erste Schweinchen baute sich ein Haus aus Stroh.",
+    5,
+    [
+     "pig"
+    ]
+   ],
+   [
+    "Da kam ein Wolf vorbei und klopfte an die Tür.",
+    6,
+    [
+     "wolf",
+     "knock"
+    ]
+   ],
+   [
+    "Schweinchen, Schweinchen, lass mich herein!",
+    5,
+    [
+     "pig"
+    ]
+   ],
+   [
+    "Nein, nein, bei den Haaren auf meinem Kinn!",
+    4,
+    []
+   ],
+   [
+    "Dann puste ich, und ich blase, und ich blase dein Haus um!",
+    5,
+    [
+     "puff"
+    ]
+   ],
+   [
+    "Da pustete er, und er blies, und er blies das Haus um.",
+    5,
+    [
+     "puff"
+    ]
+   ],
+   [
+    "Das dritte Schweinchen baute sein Haus aus Ziegelsteinen.",
+    5,
+    [
+     "pig"
+    ]
+   ],
+   [
+    "Der Wolf pustete und blies, aber er konnte das Haus nicht umblasen.",
+    6,
+    [
+     "wolf",
+     "puff"
+    ]
+   ],
+   [
+    "Das Schweinchen hängte einen Topf voll Wasser über das Feuer.",
+    5,
+    [
+     "pig"
+    ]
+   ],
+   [
+    "Der Wolf kletterte in den Schornstein und fiel mit einem lauten Platsch in den Topf.",
+    6,
+    [
+     "wolf",
+     "splash"
+    ]
+   ],
+   [
+    "Und das kleine Schweinchen lebte glücklich bis ans Ende seiner Tage.",
+    5,
+    [
+     "pig"
+    ]
+   ],
+   [
+    "Ende.",
+    4,
+    []
+   ]
+  ],
+  "three_bears": [
+   [
+    "Es waren einmal drei Bären, die wohnten zusammen in einem Haus im Wald.",
+    5,
+    [
+     "dino_growl"
+    ]
+   ],
+   [
+    "Zum Frühstück kochten sie Haferbrei und füllten ihn in ihre Schüsseln.",
+    5,
+    [
+     "slurp"
+    ]
+   ],
+   [
+    "Ein kleines Mädchen namens Goldlöckchen kam zum Haus und klopfte an die Tür.",
+    5,
+    [
+     "knock"
+    ]
+   ],
+   [
+    "Sie probierte den Haferbrei vom kleinen Bärchen und schlabberte ihn ganz auf.",
+    6,
+    [
+     "slurp",
+     "dino_growl"
+    ]
+   ],
+   [
+    "Dann setzte sie sich auf das kleine Stühlchen, und es brach in tausend Stücke.",
+    5,
+    [
+     "crack"
+    ]
+   ],
+   [
+    "Dann ging Goldlöckchen die Treppe hinauf und schlief tief und fest im kleinen Bett ein.",
+    6,
+    [
+     "footsteps",
+     "snore_big"
+    ]
+   ],
+   [
+    "Jemand hat von meinem Haferbrei gegessen, sagte der große Bär mit seiner tiefen, rauen Stimme.",
+    6,
+    [
+     "slurp",
+     "dino_growl"
+    ]
+   ],
+   [
+    "Jemand hat auf meinem Stuhl gesessen, und jetzt ist er in tausend Stücke zerbrochen, rief das kleine Bärchen.",
+    6,
+    [
+     "crack",
+     "dino_growl"
+    ]
+   ],
+   [
+    "Goldlöckchen wachte auf, sprang aus dem Fenster und rannte davon.",
+    4,
+    [
+     "running"
+    ]
+   ],
+   [
+    "Das war das Ende.",
+    4,
+    []
+   ]
+  ],
+  "henny_penny": [
+   [
+    "Eines Tages pickte Henny Penny Körner im Hof, da, bums, fiel ihr eine Eichel auf den Kopf.",
+    6,
+    [
+     "hen",
+     "pumpkin_thump"
+    ]
+   ],
+   [
+    "Du liebe Güte, sagte Henny Penny, der Himmel fällt ein, ich muss es dem König sagen!",
+    5,
+    [
+     "hen"
+    ]
+   ],
+   [
+    "Sie ging und ging, da traf sie Gockel Hockel.",
+    5,
+    [
+     "rooster"
+    ]
+   ],
+   [
+    "Dann trafen sie Entchen Bentchen.",
+    5,
+    [
+     "duck"
+    ]
+   ],
+   [
+    "Dann trafen sie Gänschen Hänschen.",
+    5,
+    [
+     "goose"
+    ]
+   ],
+   [
+    "Dann trafen sie Truthahn Wuthahn.",
+    5,
+    [
+     "turkey"
+    ]
+   ],
+   [
+    "Und so gingen sie alle weiter, bis sie Fuchs Wuchs trafen.",
+    4,
+    []
+   ],
+   [
+    "Fuchs Wuchs sagte: Ich kenne den richtigen Weg, soll ich ihn euch zeigen?",
+    4,
+    []
+   ],
+   [
+    "Sie gingen in eine dunkle, enge Höhle, die Tür zu Fuchs Wuchs' Bau.",
+    4,
+    []
+   ],
+   [
+    "Henny Penny drehte um und rannte nach Hause, und so erzählte sie dem König nie, dass der Himmel einfällt.",
+    5,
+    [
+     "hen",
+     "running"
+    ]
+   ],
+   [
+    "Ende.",
+    4,
+    []
+   ]
+  ],
+  "emperor": [
+   [
+    "Vor vielen Jahren lebte ein Kaiser, der so sehr schöne neue Kleider liebte, dass er all sein Geld dafür ausgab.",
+    4,
+    []
+   ],
+   [
+    "Eines Tages kamen zwei Betrüger und sagten, sie könnten den feinsten Stoff weben, den man sich denken kann.",
+    4,
+    []
+   ],
+   [
+    "Da ging der Kaiser im Festzug unter dem prächtigen Himmel aus Samt.",
+    6,
+    [
+     "trumpet"
+    ]
+   ],
+   [
+    "Alle Leute auf der Straße sagten: Wie schön sind des Kaisers neue Kleider!",
+    6,
+    [
+     "crowd"
+    ]
+   ],
+   [
+    "Aber er hat ja gar nichts an, sagte ein kleines Kind.",
+    4,
+    []
+   ],
+   [
+    "Und einer flüsterte dem anderen zu, was das Kind gesagt hatte.",
+    6,
+    [
+     "crowd"
+    ]
+   ],
+   [
+    "Schließlich rief das ganze Volk: Er hat nichts an!",
+    6,
+    [
+     "crowd"
+    ]
+   ],
+   [
+    "Und die Kammerherren gingen weiter und trugen die Schleppe, die gar nicht da war.",
+    4,
+    []
+   ],
+   [
+    "Und das ist das Ende der Geschichte.",
+    4,
+    []
+   ]
+  ]
+ }
+}

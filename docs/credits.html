@@ -8,9 +8,9 @@
 </head>
 <body class="credits">
   <main>
-    <p><a href="./">Back to the story</a></p>
-    <h1>The recordings</h1>
-    <p>219 recordings, each one picked by ear for three talking toys. All of them are free for anyone to use (CC0), from Freesound. Thank you to the people who made them.</p>
+    <p><a id="back" href="./">Back to the story</a></p>
+    <h1 id="title">The recordings</h1>
+    <p id="intro">219 recordings, each one picked by ear for three talking toys. All of them are free for anyone to use (CC0), from Freesound. Thank you to the people who made them.</p>
     <ul>
       <li><a href="https://freesound.org/people/ElevatorFan2020/sounds/852097/">Heavy Cheering from Students in a School Auditorium</a> by ElevatorFan2020 <span>for applause, CC0 1.0</span></li>
       <li><a href="https://freesound.org/people/Robo9418/sounds/736924/">100 STUDENTS CHEERING</a> by Robo9418 <span>for applause, CC0 1.0</span></li>
@@ -232,6 +232,26 @@
       <li><a href="https://freesound.org/people/OwlStorm/sounds/151239/">Yawn 2</a> by OwlStorm <span>for yawn, CC0 1.0</span></li>
       <li><a href="https://freesound.org/people/OwlStorm/sounds/151240/">Yawn 1</a> by OwlStorm <span>for yawn, CC0 1.0</span></li>
     </ul>
+    <h2 id="ears">The listening</h2>
+    <p>The page hears the story on this phone with <a href="https://github.com/k2-fsa/sherpa-onnx">sherpa-onnx</a> (Apache 2.0) and one speech model for each language:</p>
+    <ul>
+      <li>English: streaming zipformer 20M, k2-fsa (Apache 2.0)</li>
+      <li>Español, Français, Deutsch: <a href="https://huggingface.co/Banafo/Kroko-ASR">Kroko ASR community models</a>, Banafo (CC BY-SA), unchanged</li>
+      <li>中文: zipformer multi-zh-hans, k2-fsa (Apache 2.0)</li>
+      <li>Русский: <a href="https://huggingface.co/alphacep/vosk-model-small-streaming-ru">Vosk small streaming model</a>, Alpha Cephei (Apache 2.0)</li>
+    </ul>
   </main>
+  <script type="module">
+    // The headings and the explanation follow the page's language; the names, authors and licences stay as their makers wrote them.
+    import { pick, saved, dirOf, t } from './i18n.js';
+    const lang = pick(location.search, saved(), navigator.languages || [navigator.language]), $ = (id) => document.getElementById(id);
+    document.documentElement.lang = lang;
+    document.documentElement.dir = dirOf(lang);
+    const n = parseInt($('intro').textContent, 10);
+    $('back').textContent = t(lang, 'back');
+    $('title').textContent = t(lang, 'recordings');
+    $('intro').textContent = t(lang, 'creditsIntro', { n });
+    document.title = `${t(lang, 'recordings')}: ${t(lang, 'name')}`;
+  </script>
 </body>
 </html>

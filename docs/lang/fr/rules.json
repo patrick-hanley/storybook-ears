@@ -1,0 +1,538 @@
+{
+ "script": "plain",
+ "cues": [
+  [
+   "thunder",
+   "tonnerre\\w*|tonna\\w*|(?:tonnerre|ciel|orage) (?:\\w+ )?grond\\w*|eclairs?|foudre|foudroy\\w*",
+   ""
+  ],
+  [
+   "storm",
+   "orage (?:eclata|eclatait|grondait|approchait|menacait|faisait rage|s abattit|s abattait)|tempete (?:eclata|eclatait|fit rage|faisait rage|soufflait|se leva|se levait)|orageux|orageuse|faisait rage",
+   "orages?|tempetes?"
+  ],
+  [
+   "stream",
+   "(?:ruisseau|riviere|torrent|fleuve|cascade|eau|rapides) (?:\\w+ )?(?:coulait|coulaient|coule|ruisselait|jaillissait|grondait|chantait|murmurait|bouillonnait|devalait)|ruissel\\w*|gargouill\\w*",
+   "ruisseaux?|rivieres?|torrents?|cascades?|fleuves?|rapides|chutes? d eau"
+  ],
+  [
+   "munch",
+   "croqu(?:a|ait|aient|er|erent|e|ent|ant)|mastiqu\\w*|machonn\\w*|mach(?:er|ait|aient|ant)|brout\\w*|paiss\\w*|paitre|grignot\\w*|croustill\\w*|(?:mang\\w+|brout\\w+|paiss\\w+|grignot\\w+) (?:\\w+ ){0,4}(?:herbe|foin|trefle|carottes?|pommes?|feuilles|salade|choux|chou)",
+   ""
+  ],
+  [
+   "bridge_creak",
+   "branlant\\w*|ponts? (?:\\w+ ){0,2}(?:tremblait|tremblaient|tremblota\\w*|oscillait|branlait|se balancait|balancait|tangua\\w*)|pont qui (?:tremble|branle|oscille)",
+   ""
+  ],
+  [
+   "rain",
+   "pleu(?:t|vait|vra|voir|vaient|vant)|pluie|pluies|averses?|bruin\\w*|ondee|drache",
+   "flaques?|parapluies?"
+  ],
+  [
+   "wind",
+   "vent (?:\\w+ )?(?:souffla|soufflait|soufflaient|hurla|hurlait|siffla|sifflait|gemissait|se leva|se levait|soufflent|souffle|mugissait|mugit|balayait|balaya)|ventee?|rafales?|bourrasques?|(?:une|la|cette|petite|douce|legere) brise",
+   "vent"
+  ],
+  [
+   "knock",
+   "frapp\\w* (?:\\w+ ){0,3}(?:porte|fenetre|volet|vitre|huis)|frapp\\w* (?:a|aux?) (?:la )?(?:porte|fenetre)|toc ?toc\\w*|top top|toqu(?:a|ait|aient|erent|er)|cogn\\w* (?:\\w+ ){0,3}(?:porte|fenetre|volet)|tap(?:a|ait|erent|er|ant) (?:\\w+ ){0,2}(?:porte|fenetre|volet)|coups? (?:a|contre|sur|dans) (?:la|le|les) (?:porte|fenetre|volet)",
+   ""
+  ],
+  [
+   "doorbell",
+   "sonnette(?! (?:de|du|d un|de la) (?:velo|bicyclette))|ding ?dong|din don|sonn(?:a|er|ait|erent|e) (?:\\w+ )?a la porte|sonn(?:a|er|ait|erent|e) chez",
+   ""
+  ],
+  [
+   "gate_creak",
+   "(?:ouvr(?:it|ait|irent|ir|e|ent|a)|pouss(?:a|ait|erent|er|e)|deverrouill(?:a|er|ait)|souleva) (?:\\w+ ){0,3}(?:grille|portail|barriere|portillon)|(?:grille|portail|barriere|portillon) (?:\\w+ )?(?:grinc(?:a|ait|aient|erent|er|ement|ements)|s ouvrit|s ouvrait|s ouvrirent|pivota|craqua)",
+   ""
+  ],
+  [
+   "door_creak",
+   "(?<!grille )(?<!portail )(?<!barriere )(?<!portillon )(?<!charnieres )(?<!rouillees )grinc(?:a|ait|aient|erent|er|e|ent|ant|ement|ements)|grincant\\w*|porte (?:\\w+ ){0,3}s ouvr(?:it|ait|irent|aient)|porte (?:\\w+ )?pivota|(?:ouvr(?:it|ait|irent|aient|ir|ant)|pouss(?:a|ait|er|erent)|entrouvr(?:it|ait|irent)) (?:\\w+ ){0,2}porte|(?:plancher|parquet|escalier|marches?|planches?) (?:\\w+ )?craqu(?:a|ait|aient|erent)",
+   ""
+  ],
+  [
+   "footsteps",
+   "bruits? de pas|(?:des|ses|leurs|ces|mes|tes|les) pas\\b|pas (?:lourds?|pesants?|feutres?)|pietin\\w*|trepign\\w*|(?:mont|descend|grimp|gravi|devala|dévala)\\w* (?:\\w+ ){0,2}(?:l )?(?:escaliers?|marches)|(?:monta|monter|montait|montent|montaient|grimpa) a l etage|a l etage|(?:march|avanc)\\w* (?:\\w+ )?lourdement",
+   ""
+  ],
+  [
+   "birds",
+   "gazouill\\w*|pepi(?:a|ait|aient|er|ement|ements|ant)|piaill\\w*|cui ?cui|cuicui|tui ?tui|ramage|(?<!petit )(?<!petits )(?<!petite )(?<!minuscule )(?<!joli )oiseaux? (?:\\w+ )?(?:chant\\w*|siffl\\w*|gazouill\\w*)|chant(?:a|ait|aient|erent) (?:\\w+ ){0,2}oiseaux?",
+   "(?<!petit )(?<!petits )(?<!petite )(?<!minuscule )(?<!joli )oiseaux?|rossignols?|moineaux?|merles?|pinsons?|mesanges?|fauvettes?|alouettes?|rouge ?gorges?|hirondelles?|colibris?"
+  ],
+  [
+   "little_bird",
+   "gazouill\\w*|pepi(?:a|ait|aient|er|ement|ements|ant)|piaill\\w*|cui ?cui|cuicui|tui ?tui|oiseaux? (?:\\w+ )?(?:chant\\w*|siffl\\w*|gazouill\\w*)|chant(?:a|ait|aient|erent) (?:\\w+ ){0,2}oiseaux?",
+   "(?:petits?|petites|minuscules?|jolis?) oiseaux?|oisillons?|oiselets?|oiselles?"
+  ],
+  [
+   "bird_wings",
+   "battements? d ailes?|batt(?:it|ait|aient|irent|re|ant|ent|u|ue) (?:\\w+ ){0,2}ailes?|ailes? (?:\\w+ )?(?:battai\\w*|battirent|frem\\w*|frissonn\\w*)|voleta\\w*|(?:oiseaux?|canards?|hiboux?|chouettes?|rouge ?gorges?|pigeons?|colombes?|moineaux?|corbeaux?|corneilles?|cigognes?|oies?|oisillons?|oiseau) (?:\\w+ ){0,2}(?:s envol\\w+|prit son envol|prit son vol|prirent leur envol|vol(?:a|ait|aient|erent|e|ent|ant) (?:au loin|vers|haut|loin|dans le ciel|au dessus|de branche en branche))",
+   ""
+  ],
+  [
+   "tiptoe",
+   "(?:sur la )?pointe des pieds|a pas de loup|a pas feutres|se faufil\\w*|rampa\\w*|rampait|ramper|furtivement|furtif\\w*|sans (?:faire de )?bruit|sans un bruit|silencieusement|discretement",
+   ""
+  ],
+  [
+   "running",
+   "cour(?:ir|ut|urent|ait|aient|ons|ez|ent)\\b|(?:il|elle|on|ils|qui) court|en courant|s enfui\\w*|s enfuy\\w*|se sauv(?:a|er|erent|ait|aient)|detala\\w*|prit la fuite|a toutes jambes|pourchass\\w*|poursui\\w*|se precipit\\w*|fila (?:\\w+ )?a toute allure",
+   ""
+  ],
+  [
+   "grass_swish",
+   "(?:a travers) (?:\\w+ ){0,3}(?:herbes?|prairies?|pre|champs?|hautes? herbes)|dans (?:les )?hautes herbes|dans l herbe haute|bruiss\\w*|frou ?frou",
+   "prairies?|hautes herbes|herbes hautes"
+  ],
+  [
+   "key_lock",
+   "tourn\\w+ (?:\\w+ ){0,2}(?:cle|clef)|ferm\\w+ (?:\\w+ ){0,3}a (?:cle|clef)|(?:de)?verrouill\\w*|cadenass\\w*|serrure|cliquetis de la (?:cle|clef)",
+   ""
+  ],
+  [
+   "gate_slam",
+   "claqu(?:a|ait|aient|erent|er|e|ent|ant)\\w* (?:\\w+ ){0,2}(?:porte|grille|portail|barriere|portillon|volet)|(?:porte|grille|portail|barriere|portillon|volet) (?:\\w+ )?(?:claqua|claquait|claquerent|claque)|se refer?ma (?:\\w+ )?(?:brusquement|violemment)|ferma (?:\\w+ ){0,2}(?:brusquement|violemment|a toute volee)",
+   ""
+  ],
+  [
+   "grumble",
+   "grommel\\w*|maugre\\w*|rouspet\\w*|ronchon\\w*|marmonn\\w*|bougon\\w*|grincheu\\w*|reprimand\\w*|sermonn\\w*|de mauvaise humeur|grogn\\w*|grond(?:a|ait|aient|er|erent) (?:son|sa|ses) (?:\\w+ )?(?:fils|fille|enfants?|petit|petite|chaton|chiot)",
+   ""
+  ],
+  [
+   "gulp",
+   "aval(?:a|ait|aient|er|erent|e|ent|ant|ee)\\b|englout\\w*|devor\\w*|mangea (?:\\w+ )?(?:tout|d une bouchee)|d une (?:seule )?bouchee|goulument|gloutonn\\w*|gloups",
+   ""
+  ],
+  [
+   "rope",
+   "lasso\\w*|(?:attach|noua|nouer|tir|lanc|hiss|tendit|serr|descendit|laissa glisser)\\w* (?:\\w+ ){0,3}corde|corde (?:\\w+ )?(?:se tendit|se tendait|grinca|craqua)",
+   "cordes?|cordages?"
+  ],
+  [
+   "wolf_whimper",
+   "pleurnich\\w*|geign\\w*|couin\\w*|gemit (?:de douleur|piteusement|pitoyablement)|piteusement|pitoyablement",
+   ""
+  ],
+  [
+   "hooray",
+   "hourra\\w*|houra\\w*|hurra\\w*|youpi\\w*|yahou\\w*|ouais|hip hip hip|vivat",
+   ""
+  ],
+  [
+   "marching_band",
+   "defil\\w* (?:\\w+ ){0,3}(?:fanfare|musique|musiciens|orchestre)|fanfare (?:\\w+ )?(?:defil\\w*|march\\w*|passa)|(?:harmonie|fanfare) municipale|batterie fanfare",
+   "parades?|defiles?"
+  ],
+  [
+   "marching",
+   "(?:march|avanc|defil)\\w* (?:\\w+ ){0,2}(?:au pas|en rang|en cadence|pas cadence)|au pas cadence|pas cadence|marche militaire|soldats? (?:\\w+ )?march\\w*|marchaient (?:\\w+ )?en rang",
+   ""
+  ],
+  [
+   "owl",
+   "hulul\\w*|ululement\\w*|ulul\\w*|hou ?hou\\w*|chouette (?:\\w+ )?(?:hulula|cria|chanta)",
+   "hiboux?|(?:la|une|cette|des|les|sa|petite|grande|vieille|sage|blanche|belle) chouettes?|chats? huants?|effraies?"
+  ],
+  [
+   "dog",
+   "aboi\\w*|aboy\\w*|wouf\\w*|ouaf\\w*|ouah|waf waf|japp\\w*|jappa|waouf",
+   "chiens?|chiennes?|chiots?|toutous?|molosses?|limiers?|roquets?|cabots?|clebs?|chienchiens?"
+  ],
+  [
+   "donkey",
+   "bra(?:it|ient|ire|ya|yait|yaient|yerent|yant|iement|iements)|hi ?han\\w*|i ?han\\w*|hihan",
+   "anes?|anesses?|anons?|baudets?|bourricots?|bourriques?|grison"
+  ],
+  [
+   "glass",
+   "(?:vitres?|verres?|carreaux?|fenetres?|miroirs?) (?:\\w+ )?(?:brisa\\w*|cassa\\w*|vol\\w*|eclat\\w*|tinta\\w*|vola en eclats|se brisa|se cassa)|vola en eclats|eclats? de verre|bris de verre|bris(?:a|er|e|ant|erent|aient|ait) (?:\\w+ ){0,2}(?:vitres?|fenetres?|verres?|carreaux?|miroirs?)|cass(?:a|er|e|ant|erent|aient|ait) (?:\\w+ ){0,2}(?:vitres?|fenetres?|verres?|carreaux?)|fracass\\w*|fracas",
+   ""
+  ],
+  [
+   "cat",
+   "miaul\\w*|miaou\\w*|miaow|ronron\\w*",
+   "chats?|chattes?|chatons?|minous?|matous?|minettes?|chaton"
+  ],
+  [
+   "cow",
+   "meugl\\w*|meuh|beugl\\w*|mugi\\w*",
+   "vaches?|genisses?|veaux?"
+  ],
+  [
+   "pig",
+   "grouin\\w*|groin\\w*|grouik\\w*|oink\\w*|grogn\\w*",
+   "cochons?|cochonnets?|porcs?|porcelets?|truies?|pourceaux|gorets?|petits cochons"
+  ],
+  [
+   "sheep",
+   "bel(?:e|ent|er|ait|aient|a|erent|ement|ements)\\b|bee+h?|be be",
+   "moutons?|brebis|agneaux?|agnelets?|agnelles?|agneau"
+  ],
+  [
+   "duck",
+   "coin ?coin\\w*|cancan\\w*|coui\\w*|coin",
+   "canards?|canes?|canetons?|canettes?|canardeaux?|canetes?"
+  ],
+  [
+   "hen",
+   "cot ?cot\\w*|cotcod\\w*|cot cod\\w*|caquet\\w*",
+   "poules?|poulets?|poulettes?|poussins?|poulaillers?|gelines?"
+  ],
+  [
+   "goose",
+   "cacard\\w*|cacar\\w*|jargonn\\w*",
+   "oies?|oyes?|jars|oisons?|oison"
+  ],
+  [
+   "turkey",
+   "glouglout\\w*|glou ?glou\\w*",
+   "dindons?|dindes?|dindonneaux?|dindonneau|coqs? d inde"
+  ],
+  [
+   "goat",
+   "bel(?:e|ent|er|ait|aient|a|erent|ement|ements)\\b|mee+h?|maa+",
+   "chevres?|boucs?|chevreaux?|chevrettes?|chevreau|biquettes?|bouc"
+  ],
+  [
+   "hooves",
+   "clip ?clop\\w*|clop ?clop\\w*|cloc ?cloc\\w*|trip ?trap\\w*|trip trap|tric ?trac|trap trap|tap ?tap|galop(?:a|ait|aient|er|erent|e|ent|ant|s)?|trott(?:a|ait|aient|er|erent|ent|ant)|trottin(?:a|ait|aient|er|erent|e|ent|ant)|sabots? (?:\\w+ ){0,2}(?:claqu\\w*|resonn\\w*|martel\\w*|frapp\\w*|retenti\\w*|battai\\w*)|bruits? (?:des|de) sabots",
+   ""
+  ],
+  [
+   "puff",
+   "souffl\\w* (?:\\w+ ){0,5}(?:maison|cabane|chaumiere|toit|paille|batons?|briques?)|je souffle\\w*|souffl\\w* et (?:il )?(?:re)?souffl\\w*|halet\\w*|essouffl\\w*|souffla fort|soufflait fort|souffla de toutes",
+   ""
+  ],
+  [
+   "slurp",
+   "slurp\\w*|lap(?:a|ait|aient|erent|er|e|ent|ant)\\b|sirot\\w*|siphon\\w*|buvait bruyamment|but d un trait",
+   "bouill(?:ie|e)s?|porridge|gruau"
+  ],
+  [
+   "sword",
+   "(?<!squelette )(?<!squelettes )(?<!os )(?<!ossements )cliquet\\w*|entrechoq\\w*|s entrechoqu\\w*|degain\\w*|(?:tira|sortit|brandit|leva) (?:\\w+ )?(?:epee|sabre)|sabre au clair|crois(?:a|er|erent|ait|aient|ent) (?:\\w+ )?le fer|clang|cling",
+   "epees?|sabres?|rapieres?|glaives?|fleurets?|cimeterres?"
+  ],
+  [
+   "drum_roll",
+   "roulements? (?:de|du|des) tambours?|roulements? de tambour",
+   ""
+  ],
+  [
+   "timpani",
+   "timbales?|tir(?:a|ait|aient|erent|er) (?:\\w+ ){0,3}(?:fusil|carabine|arme)|coups? de (?:fusil|feu|canon)|detonation\\w*|(?:fit|firent) feu|chasseurs? (?:\\w+ ){0,3}(?:tir\\w*|firent feu)",
+   ""
+  ],
+  [
+   "drum",
+   "tambouril\\w*|bat(?:tait|tit|tirent|taient|tre|tant) (?:\\w+ ){0,2}tambours?|tam ?tam|rataplan|ra ?ta ?plan|tambour battant|tapa\\w* sur (?:\\w+ )?tambours?",
+   "(?<!roulement de )(?<!roulements de )(?<!roulement du )(?<!roulement des )tambours?"
+  ],
+  [
+   "hunting_horn",
+   "sonn(?:a|er|ait|erent|e|ent) (?:\\w+ ){0,3}cor|cors? de chasse|sonner du cor|souffl\\w* dans (?:\\w+ ){0,2}cor\\b|cornes? de chasse|trompes? de chasse|hallali|taiaut|tayaut",
+   "chasseurs?|veneurs?|piqueurs?"
+  ],
+  [
+   "french_horn",
+   "jou(?:a|ait|aient|er|erent|e|ent|ant) (?:\\w+ ){0,2}cor\\b|cor (?:\\w+ )?(?:jou\\w*|reson\\w*|retenti\\w*)",
+   "cors? d harmonie|cors? francais"
+  ],
+  [
+   "flute",
+   "jou(?:a|ait|aient|er|erent|e|ent|ant) (?:\\w+ ){0,2}(?:flutes?|flutiaux?|pipeaux?)|flutes? (?:\\w+ )?(?:jou\\w*|chant\\w*|retenti\\w*)|flutiau|pipeau",
+   "flutes?|flutistes?|flutiaux?|pipeaux?"
+  ],
+  [
+   "oboe",
+   "jou(?:a|ait|aient|er|erent|e|ent|ant) (?:\\w+ ){0,2}hautbois|hautbois (?:\\w+ )?jou\\w*",
+   "hautbois"
+  ],
+  [
+   "clarinet",
+   "jou(?:a|ait|aient|er|erent|e|ent|ant) (?:\\w+ ){0,2}clarinettes?|clarinettes? (?:\\w+ )?jou\\w*",
+   "clarinettes?"
+  ],
+  [
+   "bassoon",
+   "jou(?:a|ait|aient|er|erent|e|ent|ant) (?:\\w+ ){0,2}bassons?|bassons? (?:\\w+ )?jou\\w*",
+   "bassons?"
+  ],
+  [
+   "strings",
+   "(?:violons|cordes|orchestre) (?:\\w+ )?jou\\w*|jou(?:a|ait|aient|er|erent|e|ent|ant) (?:\\w+ ){0,2}violons\\b|violons (?:\\w+ )?chant\\w*",
+   "violons|orchestres?|archets"
+  ],
+  [
+   "bicycle_bell",
+   "sonnette (?:de|du|d un|de la) (?:velo|bicyclette)|drelin\\w*|dring dring|ding ding|tring ?tring|tring",
+   "velos?|bicyclettes?|tricycles?"
+  ],
+  [
+   "fiddle",
+   "jou(?:a|ait|aient|er|erent|e|ent|ant) (?:\\w+ ){0,2}(?:violon|vielle|violoneux|crincrin)|violon (?:jouait|chantait|pleurait|gemissait)|racl(?:a|ait|er)\\w* (?:\\w+ )?violon",
+   "violon|violoneux|violonistes?|crincrin"
+  ],
+  [
+   "piano",
+   "jou(?:a|ait|aient|er|erent|e|ent|ant) (?:\\w+ ){0,2}piano|piano (?:\\w+ )?jou\\w*",
+   "pianos?"
+  ],
+  [
+   "rusty_squeak",
+   "rouille\\w*|charnieres? (?:\\w+ )?(?:grinc\\w*|gem\\w*|crissa\\w*)|crissa\\w*|couin\\w* (?:\\w+ )?(?:charniere|porte|grille)",
+   ""
+  ],
+  [
+   "rocking_chair",
+   "(?:fauteuil|chaise) a bascule|(?:se )?balan\\w+ (?:\\w+ ){0,3}(?:chaise|fauteuil)|(?:chaise|fauteuil) (?:\\w+ )?(?:balan\\w*|grinc\\w*)|berc\\w* (?:\\w+ ){0,2}(?:chaise|fauteuil)|d avant en arriere|rocking chair",
+   ""
+  ],
+  [
+   "rocket",
+   "d?ecollage|decoll(?:a|ait|er|e|ent|erent)\\b|fusee (?:\\w+ )?(?:partit|s envola|filait|fila|s elanca|decolla)|compte a rebours|mise a feu|propuls\\w*",
+   "fusees?|vaisseaux? spatial\\w*|vaisseaux? spatiaux|navettes? spatiales?|soucoupes? volantes?|engins? spatial\\w*"
+  ],
+  [
+   "cry",
+   "pleur(?:a|ait|aient|er|erent|e|es|ent|ant)\\b|pleurs|sanglot\\w*|fondit en larmes|fondre en larmes|eclata en sanglots|larmes|se mit a pleurer",
+   ""
+  ],
+  [
+   "fire_crackle",
+   "crepit\\w*|petill\\w*|feu (?:\\w+ )?(?:craqu\\w*|crepit\\w*)",
+   "feux? de camp|feux? de bois|flambees?|foyer|brasero|brasier|bucher|feu de joie"
+  ],
+  [
+   "egg_crack",
+   "eclo(?:re|t|s|se|sent|rent|sait|saient|sion|sions)\\b|ecale\\w*|(?:cass|brisa|fend)\\w* (?:\\w+ ){0,2}oeufs?|oeufs? (?:\\w+ ){0,2}(?:craqu\\w*|cass\\w*|fendit|fissur\\w*|brisa)|coquille (?:\\w+ )?(?:craqu\\w*|se brisa|se fendit|se fissura)|(?<=oeuf )(?:craqua|cassa)",
+   ""
+  ],
+  [
+   "crack",
+   "(?<!(?:pont|plancher|parquet|escalier|marches?|planches?|porte|charpente|bois|grille|portail|barriere)(?: \\w+)? )craqu\\w*|(?:se )?(?:brisa|brisait|cassa|cassait|rompit|fendit)(?: \\w+){0,2} (?:en|a) (?:deux|morceaux|mille morceaux|miettes|pieces|petits morceaux|eclats)|en mille morceaux|en miettes|(?<!vitre )(?<!vitres )(?<!verre )(?<!verres )(?<!carreau )(?<!fenetre )(?<!oeuf )(?<!coquille )se (?:brisa|cassa|rompit|fendit)",
+   ""
+  ],
+  [
+   "snore_big",
+   "ronfl\\w*|ronf+\\w*|(?:profondement|bien) endormi\\w*|s endormit profondement|dormait (?:a poings fermes|profondement|comme une souche)|dormait d un profond sommeil|sommeil profond|zzz+|roupill\\w*|a poings fermes",
+   ""
+  ],
+  [
+   "trumpet",
+   "trompett\\w*|fanfare\\w*|clairons?|tarata\\w*|toutouti|coup de trompette",
+   "cortege|corteges|processions?"
+  ],
+  [
+   "crowd",
+   "murmure (?:de la foule|parcourut|courut|monta|s eleva|general)|murmures? (?:parmi|dans) (?:la foule|les gens)|foule murmur\\w*|chuchot\\w* a l autre|l un a l autre|les uns aux autres|chuchot\\w* (?:\\w+ ){0,2}(?:a l oreille|entre eux)|tous les gens|toute la ville|tout le peuple|tous les habitants|toute la foule|tout le village|tout le monde (?:cria\\w*|dit|disait|s exclam\\w*|chuchot\\w*|murmur\\w*|se mit|riait)|brouhaha|clameur\\w*|rumeur\\w*",
+   "foules?|badauds?|spectateurs?|peuple"
+  ],
+  [
+   "rooster",
+   "cocorico\\w*|coco ?rico\\w*|coquerico\\w*|chant(?:a|ait|erent|aient) (?:le |un )?coq|(?<=coqs? (?:\\w+ ){0,3})chant\\w*",
+   "coqs?|coquelets?|chanteclers?|chanteclerc"
+  ],
+  [
+   "frog",
+   "coass\\w*|coa ?coa\\w*|ribbit\\w*",
+   "grenouilles?|crapauds?|rainettes?|ouaouarons?|tetards?"
+  ],
+  [
+   "wolf",
+   "hurl\\w*|hurlement\\w*|ouh ?ouh\\w*|aou ?aou\\w*|awouh|aoooo+",
+   "(?<!pas de )(?<!faim de )(?<!froid de )(?<!temps de )(?<!(?:grogn|grond)\\w* (?:le |la |l |un |une )?)(?:loups?|louves?|louveteaux?|louvetaux|louveteau|loup garou)(?! (?:\\w+ ){0,2}(?:grogn|grond|montr)\\w*)"
+  ],
+  [
+   "wolf_growl",
+   "(?<!tonnerre )(?<!orage )(?<!ciel )(?<!canon )(?<!volcan )(?<!terre )grond(?:a|ait|aient|erent|er|e|ent|ant|ement|ements)\\b(?! (?:son|sa|ses) )|grogn\\w*|montr\\w+ les crocs|grr+",
+   "(?<!pas de )(?:(?:loups?|louves?)(?= (?:\\w+ ){0,2}(?:grogn|grond|montr)\\w*)|(?<=(?:grogn|grond)\\w* (?:le |la |l |un |une )?)(?:loups?|louves?))"
+  ],
+  [
+   "bee",
+   "bourdonn\\w*|bzz+|vrombi\\w*|vrombiss\\w*",
+   "abeilles?|bourdons?|guepes?|frelons?|essaims?|ruches?"
+  ],
+  [
+   "big_splash",
+   "splash\\w*|badaboum|(?:jet|lanc|projet|precipit|tomb|chut|plong|bascul|envoy|expedi|balanc)\\w*(?: \\w+){0,3} (?:dans|dans l|dans la|dans le|dans les|au milieu de) ?(?:l |la |le |les |un |une |son |sa )?(?:\\w+ )?(?:eau|riviere|ruisseau|torrent|fleuve|lac|etang|mer|ocean|cascade)|(?:disparut|coula|sombra|s enfonca)(?: \\w+){0,2} (?:sous|dans) (?:l eau|les eaux|la riviere|le torrent)",
+   ""
+  ],
+  [
+   "splash",
+   "splash\\w*|plouf|barbot\\w*|nag(?:ea|eait|eaient|erent|er|e|ent|eant)\\b|se baign\\w*|patauge\\w*|eclabouss\\w*|clapot\\w*|(?:saut|tomb|plong|jet|lanc|se jet|se lanc|bascul|culbut|se laiss)\\w*(?: \\w+){0,2} (?:dans|dans l|dans la|dans le|dans les) ?(?:l |la |le |les |un |une |son |sa )?(?:\\w+ )?(?:eau|mare|etang|lac|riviere|ruisseau|fleuve|mer|ocean|piscine|bassin|flaque|marmite|puits|chaudron|seau|bain|baignoire)",
+   ""
+  ],
+  [
+   "bubbles",
+   "bulles?|bullait|bullaient|bouillonn\\w*|bouill(?:ait|aient|ant|ir)\\b|faisait des bulles",
+   ""
+  ],
+  [
+   "clock_chime",
+   "(?:horloge|pendule|carillon) (?:\\w+ )?(?:sonn\\w*|tint\\w*|carillonn\\w*|frapp\\w*)|(?:sonn\\w*|tint\\w*|frapp\\w*) (?:\\w+ ){0,2}(?:minuit|midi|(?:une|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze) heures?|douze coups)|minuit (?:sonn\\w*|tint\\w*)|coups? de minuit|douze coups|dong dong",
+   ""
+  ],
+  [
+   "clock",
+   "tic ?tac\\w*|tictac",
+   "(?<!coucou )(?:horloges?|pendules?)(?! (?:\\w+ )?(?:sonn|tint|carillonn|frapp)\\w*)"
+  ],
+  [
+   "school_bell",
+   "cloche de l ecole|sonnerie|(?:la )?cloche (?:sonna|sonne|sonnait|retentit|tinta|tintait)",
+   ""
+  ],
+  [
+   "applause",
+   "applaud\\w*|acclam\\w*|ovation\\w*|bravos?|bat(?:tre|tit|tirent|tait|taient) des mains|tap(?:a|erent|aient|er) dans (?:leurs|ses|les) mains|claqu(?:a|erent|aient) (?:des|dans) (?:leurs |ses )?mains",
+   ""
+  ],
+  [
+   "yawn",
+   "baill\\w*",
+   ""
+  ],
+  [
+   "giggle",
+   "rigol\\w*|pouff\\w*|glouss\\w*|eclat(?:s|a|erent)? de rire|eclata de rire|eclaterent de rire|fou rire|riait|riaient|ri(?:t|rent|re|ant)\\b|se mit a rire|hi ?hi\\w*|ha ?ha\\w*|he he",
+   ""
+  ],
+  [
+   "sigh",
+   "soupir(?:a|ait|aient|er|erent|e|s|ent|ant)?\\b",
+   ""
+  ],
+  [
+   "witch_cackle",
+   "ricanement\\w*|ricana\\w*|rire de sorciere|rire strident|cacoph\\w*",
+   "sorcieres?|sorciers?|megere|baba yaga|ogresses?"
+  ],
+  [
+   "ghost_boo",
+   "bou+h+",
+   "fantomes?|spectres?"
+  ],
+  [
+   "ghost_moan",
+   "gemi\\w*|gemiss\\w*|se lamentait|lamentations?|ululement\\w*",
+   ""
+  ],
+  [
+   "cauldron",
+   "chaudrons?|potions?|philtres?|breuvages?|elixirs?",
+   ""
+  ],
+  [
+   "crow",
+   "croass\\w*|cra ?cra\\w*|croa\\b",
+   "corbeaux?|corneilles?|freux|choucas"
+  ],
+  [
+   "bones",
+   "(?:squelettes?|os|ossements?) (?:\\w+ )?(?:cliquet\\w*|s entrechoq\\w*)|cliquet\\w* (?:\\w+ ){0,2}(?:squelettes?|os|ossements?)|cliquetis d os",
+   "squelettes?|ossements?|os"
+  ],
+  [
+   "cat_yowl",
+   "feul\\w*|miaulement\\w* (?:strident|plaintif|sinistre|lugubre)|chats? (?:\\w+ )?(?:hurl\\w*|cri\\w*|brail\\w*)|miaul\\w* (?:a la mort|lugubrement|sinistrement|plaintivement)",
+   ""
+  ],
+  [
+   "cat_hiss",
+   "(?:serpent|serpents|chat|chats|vipere|couleuvre|dragon|cygne|oie)(?: \\w+){0,2} (?:siffl\\w*|cracha\\w*|chuint\\w*)|sifflements? (?:de|du|d un|d une) (?:serpent|chat|vipere)|fss+h*|chhh+|tsss+|sss+h?",
+   ""
+  ],
+  [
+   "spooky_organ",
+   "orgue",
+   "hant(?:e|ee|es|ees|ait|aient)"
+  ],
+  [
+   "monster_laugh",
+   "rire (?:de monstre|monstrueux|diabolique|sinistre|machiavelique)|(?:monstre|ogre|demon|diable|geant) (?:\\w+ )?(?:ricana\\w*|rit|ria|eclata de rire)|mwa+ha+|muhaha\\w*",
+   "monstres?|demons?"
+  ],
+  [
+   "bats",
+   "chauves? ?souris (?:\\w+ )?(?:vol\\w*|battai\\w*|surgi\\w*|sortirent|s envol\\w*)",
+   "chauves? ?souris"
+  ],
+  [
+   "dino_roar",
+   "rugi\\w*|rugiss\\w*|rugissement\\w*",
+   "dinosaures?|tyrannosaures?|t ?rex|dragons?"
+  ],
+  [
+   "troll",
+   "rugi\\w*|rugiss\\w*|rugissement\\w*|beugl\\w*|mugi\\w*|tonitru\\w*|(?<!tonnerre )(?<!orage )(?<!ciel )(?<!canon )(?<!volcan )(?<!terre )grond\\w*|grogn\\w*",
+   "trolls?|trols?|ogres?|geants?|ogresses?"
+  ],
+  [
+   "dino_growl",
+   "(?<!tonnerre )(?<!orage )(?<!ciel )grond(?:a|ait|aient|erent|er|e|ent|ant|ement|ements)\\b(?! (?:son|sa|ses) )|grogn\\w*|grr+",
+   "ours|ourses?|oursons?"
+  ],
+  [
+   "penguin_honk",
+   "",
+   "pingouins?|manchots?"
+  ],
+  [
+   "sparkle",
+   "scintill\\w*|etincel\\w*|miroit\\w*|chatoy\\w*|paillet\\w*|baguette magique|poussiere d etoiles|poudre de fee|pluie d etoiles",
+   "magi(?:e|es|que|ques|cien|ciens|cienne|ciennes)\\b|fees?|feerie\\w*|feerique\\w*"
+  ],
+  [
+   "pumpkin_thump",
+   "boum+|paf|vlan|poum|bam|bing|patatras|bruit sourd|sourdement|thump\\w*|cogn\\w* (?:\\w+ ){0,2}(?:tete|front)|assomm\\w*",
+   ""
+  ],
+  [
+   "candle_flicker",
+   "vacill\\w*|tremblot\\w*|flamme (?:\\w+ )?(?:dansait|dansa|vacill\\w*|tremblot\\w*)|flamme qui danse",
+   "bougies?|chandelles?|chandeliers?|bougeoirs?|lumignons?|cierges?"
+  ]
+ ],
+ "not": "\\b(?:jamais|sans|ni)(?: \\w+)?$",
+ "notClause": "\\b(?:ne|n|jamais|sans|aucun\\w*|aucune|nul|nulle|personne|rien)\\b",
+ "like": "\\b(?:comme (?:un|une|des|du|le|la|les|l)|tel(?:le)?s? (?:un|une|le|la|l)|pareil(?:le)?s? (?:a|au|aux)|semblabl\\w* (?:a|au|aux)|ressembl\\w+ (?:a|au|aux)|on aurait dit|aussi \\w+ qu?e?\\b|autant que)(?: \\w+){0,2}$",
+ "clauseWord": "\\b(?:et|mais|puis|alors|donc|ou|ensuite|quand)\\b",
+ "clauseMark": "[,;:.!?]",
+ "troll": "\\b(?:trolls?|ogres?|ogresses?|geants?)\\b",
+ "dino": "\\b(?:dinosaures?|tyrannosaures?|t ?rex|dragons?)\\b",
+ "end": "(?:^|[.!?,;:]\\s*)(?:et\\s+)?(?:voil[aà]\\s*,?\\s*)?(?:c'?est\\s+)?(?:la\\s+)?fin(?:\\s+de\\s+l'histoire)?[.!\\s]*$|(?:cric\\W+crac|sic\\W+sac)\\W+mon conte est (?:fini|termin[eé])",
+ "endSaid": "\\b(?:mon |ce |le )?(?:conte|compte) est (?:fini|termine)\\b|\\b(?:l |cette )?histoire est (?:finie|terminee)\\b|\\bainsi se termine (?:l histoire|mon histoire|ce conte|le conte)\\b|\\bc est ainsi que (?:se )?(?:termine|finit) (?:l histoire|mon histoire|le conte|ce conte)\\b|\\bc est la fin de (?:l|cette) histoire\\b|\\b(?:eurent|eut) beaucoup d enfants$|\\bnous avons fini (?:l histoire|le livre|de lire)\\b|\\bj ai fini (?:de lire|l histoire|le livre)\\b|\\bfin de l histoire$",
+ "endAlone": "^(?:\\w+ )?(?:et )?(?:voila )?(?:c est )?(?:la )?(?:fin|sain)$",
+ "endAloneNot": [
+  "a",
+  "au",
+  "en",
+  "vers",
+  "jusqu",
+  "depuis",
+  "pour",
+  "avant",
+  "apres",
+  "par",
+  "de",
+  "dans",
+  "sur",
+  "est",
+  "etait",
+  "fut"
+ ],
+ "reported": "\\b(?:dit|dirent|disait|disaient|cria|crierent|criait|criaient|s ecria|s ecrierent|s exclama|demanda|murmura|chuchota|repondit|repliqua|ajouta|declara|lanca|hurla|rugit|gronda|grogna|chanta|appela|fit|firent|rit|souffla|annonca|reprit|ordonna|supplia|lui dit)\\b",
+ "stop": "^(?:ok\\s+|d accord\\s+|s il te plait\\s+|s il vous plait\\s+|allez\\s+|bon\\s+|hey\\s+|eh\\s+|les jouets\\s+|les amis\\s+|tout le monde\\s+|(?:dyno|sage|penny)\\s+)*(?:(?:stop|stoppe|stoppez|arrete|arretez|chut+|tais toi|taisez vous|ca suffit|c est assez|suffit|pause|motus|boucle la|plus un bruit|plus de bruit|pas un mot|on se tait)\\b|(?:silence|assez)(?: de bruit| de parler| s il (?:te|vous) plait)?$)|\\barrete de parler\\b|\\barretez de parler\\b|\\bs il (?:te|vous) plait (?:arrete\\w*|silence|chut+|stop)\\b|\\bstop (?:s il (?:te|vous) plait|ca suffit)\\b",
+ "stopNot": "\\barret (?:de|du)\\b|\\bpanneau\\b|\\bfeu stop\\b|\\bstop motion\\b|\\bsilence (?:de mort|total|complet|regna)\\b|\\bchutes?\\b",
+ "stopMaxWords": 8,
+ "commandMaxWords": 6
+}

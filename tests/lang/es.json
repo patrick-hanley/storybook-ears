@@ -1,0 +1,1337 @@
+{
+ "cases": [
+  [
+   "Retumbó el trueno y la niña se asustó.",
+   [
+    "thunder"
+   ]
+  ],
+  [
+   "Los relámpagos iluminaban todo el cielo.",
+   [
+    "thunder"
+   ]
+  ],
+  [
+   "Una tormenta enorme llegó a la montaña.",
+   [
+    "storm"
+   ]
+  ],
+  [
+   "El arroyo corría entre las piedras.",
+   [
+    "stream"
+   ]
+  ],
+  [
+   "Escuchaban el murmullo del agua en la fuente.",
+   [
+    "stream"
+   ]
+  ],
+  [
+   "La vaca masticaba hierba tranquilamente.",
+   [
+    "cow",
+    "munch"
+   ]
+  ],
+  [
+   "Las ovejas pastaban en la colina.",
+   [
+    "sheep",
+    "munch"
+   ]
+  ],
+  [
+   "El puente viejo se tambaleaba y crujía.",
+   [
+    "bridge_creak",
+    "door_creak"
+   ]
+  ],
+  [
+   "Afuera llovía sin parar.",
+   [
+    "rain"
+   ]
+  ],
+  [
+   "Llevaba un paraguas rojo.",
+   [
+    "rain"
+   ]
+  ],
+  [
+   "El viento soplaba entre los árboles.",
+   [
+    "wind"
+   ]
+  ],
+  [
+   "Una brisa suave movía las hojas.",
+   [
+    "wind"
+   ]
+  ],
+  [
+   "Alguien llamó a la puerta, toc toc.",
+   [
+    "knock"
+   ]
+  ],
+  [
+   "Golpeó la ventana con los nudillos.",
+   [
+    "knock"
+   ]
+  ],
+  [
+   "Tocó el timbre y esperó.",
+   [
+    "doorbell"
+   ]
+  ],
+  [
+   "Dindón, sonó la puerta de la entrada.",
+   [
+    "doorbell"
+   ]
+  ],
+  [
+   "El niño empujó la verja del jardín.",
+   [
+    "gate_creak"
+   ]
+  ],
+  [
+   "La cancela chirrió al abrirse.",
+   [
+    "gate_creak",
+    "rusty_squeak"
+   ]
+  ],
+  [
+   "La puerta de madera crujió despacito.",
+   [
+    "door_creak"
+   ]
+  ],
+  [
+   "Abrió la puerta y entró en la cocina.",
+   [
+    "door_creak"
+   ]
+  ],
+  [
+   "Se oían unos pasos en el pasillo.",
+   [
+    "footsteps"
+   ]
+  ],
+  [
+   "Subió las escaleras muy despacio.",
+   [
+    "footsteps"
+   ]
+  ],
+  [
+   "Los pajaritos cantaban en la rama.",
+   [
+    "little_bird"
+   ]
+  ],
+  [
+   "Los pájaros cantaban al amanecer.",
+   [
+    "birds"
+   ]
+  ],
+  [
+   "El gorrión trinaba en el tejado.",
+   [
+    "birds"
+   ]
+  ],
+  [
+   "Un pajarito se echó a volar.",
+   [
+    "little_bird",
+    "bird_wings"
+   ]
+  ],
+  [
+   "El pato salió volando del estanque.",
+   [
+    "bird_wings",
+    "duck"
+   ]
+  ],
+  [
+   "La gata caminó de puntillas hacia el ratón.",
+   [
+    "cat",
+    "tiptoe"
+   ]
+  ],
+  [
+   "Salió corriendo detrás del conejo.",
+   [
+    "running"
+   ]
+  ],
+  [
+   "Los niños corrieron hasta la escuela.",
+   [
+    "running"
+   ]
+  ],
+  [
+   "Caminaron por la hierba alta del prado.",
+   [
+    "grass_swish"
+   ]
+  ],
+  [
+   "Cerró la puerta con llave.",
+   [
+    "key_lock"
+   ]
+  ],
+  [
+   "Echó el cerrojo antes de dormir.",
+   [
+    "key_lock"
+   ]
+  ],
+  [
+   "Cerró la puerta de un portazo.",
+   [
+    "gate_slam"
+   ]
+  ],
+  [
+   "Cerró la verja y se fue a casa.",
+   [
+    "gate_slam"
+   ]
+  ],
+  [
+   "El abuelo refunfuñó toda la mañana.",
+   [
+    "grumble"
+   ]
+  ],
+  [
+   "El lobo se la tragó de un bocado.",
+   [
+    "wolf",
+    "gulp"
+   ]
+  ],
+  [
+   "Atamos la soga al árbol.",
+   [
+    "rope"
+   ]
+  ],
+  [
+   "Bajaron el cubo con una cuerda larga.",
+   [
+    "rope"
+   ]
+  ],
+  [
+   "El perrito gimió bajito.",
+   [
+    "dog",
+    "wolf_whimper"
+   ]
+  ],
+  [
+   "¡Hurra!, gritaron todos, ganamos.",
+   [
+    "hooray"
+   ]
+  ],
+  [
+   "Pasó la banda de música por la plaza.",
+   [
+    "marching_band"
+   ]
+  ],
+  [
+   "Los soldados marchaban en fila.",
+   [
+    "marching"
+   ]
+  ],
+  [
+   "Un búho ululó en la oscuridad.",
+   [
+    "owl"
+   ]
+  ],
+  [
+   "Se oyó un uuu muy largo entre los árboles.",
+   [
+    "owl"
+   ]
+  ],
+  [
+   "El perro ladró fuerte.",
+   [
+    "dog"
+   ]
+  ],
+  [
+   "Guau guau, dijo el cachorro.",
+   [
+    "dog"
+   ]
+  ],
+  [
+   "El burro rebuznó en el establo.",
+   [
+    "donkey"
+   ]
+  ],
+  [
+   "Los cristales se hicieron añicos.",
+   [
+    "glass"
+   ]
+  ],
+  [
+   "El gato maulló en la ventana.",
+   [
+    "cat"
+   ]
+  ],
+  [
+   "Miau, dijo el gatito.",
+   [
+    "cat"
+   ]
+  ],
+  [
+   "La vaca hizo muuu en el corral.",
+   [
+    "cow"
+   ]
+  ],
+  [
+   "El cerdito hizo oinc oinc.",
+   [
+    "pig"
+   ]
+  ],
+  [
+   "La oveja baló en el prado.",
+   [
+    "sheep",
+    "grass_swish"
+   ]
+  ],
+  [
+   "Cuac, cuac, dijo el patito.",
+   [
+    "duck"
+   ]
+  ],
+  [
+   "La gallina cacareó en el corral.",
+   [
+    "hen"
+   ]
+  ],
+  [
+   "El ganso graznó en la laguna.",
+   [
+    "goose"
+   ]
+  ],
+  [
+   "El pavo hizo glu glu glu.",
+   [
+    "turkey"
+   ]
+  ],
+  [
+   "La cabra hizo meee.",
+   [
+    "goat"
+   ]
+  ],
+  [
+   "Se oyó el trote de un caballo.",
+   [
+    "hooves"
+   ]
+  ],
+  [
+   "Trip, trap, trip, trap, cruzaron el puente.",
+   [
+    "hooves"
+   ]
+  ],
+  [
+   "El lobo resopló y sopló con todas sus fuerzas.",
+   [
+    "wolf",
+    "puff"
+   ]
+  ],
+  [
+   "Se tomó las gachas con mucho gusto.",
+   [
+    "slurp"
+   ]
+  ],
+  [
+   "Las espadas chocaron en el patio.",
+   [
+    "sword"
+   ]
+  ],
+  [
+   "Se oyó un redoble de tambor.",
+   [
+    "drum_roll"
+   ]
+  ],
+  [
+   "Los cazadores dispararon sus escopetas.",
+   [
+    "hunting_horn",
+    "timpani"
+   ]
+  ],
+  [
+   "El niño tocaba el tambor.",
+   [
+    "drum"
+   ]
+  ],
+  [
+   "Sonó el cuerno de caza en el bosque.",
+   [
+    "hunting_horn"
+   ]
+  ],
+  [
+   "Tocaba la trompa con mucha fuerza.",
+   [
+    "french_horn"
+   ]
+  ],
+  [
+   "El pastor tocaba la flauta en la montaña.",
+   [
+    "flute"
+   ]
+  ],
+  [
+   "El oboe sonó muy dulce.",
+   [
+    "oboe"
+   ]
+  ],
+  [
+   "Tocó el clarinete en la fiesta.",
+   [
+    "clarinet"
+   ]
+  ],
+  [
+   "El fagot sonó muy grave.",
+   [
+    "bassoon"
+   ]
+  ],
+  [
+   "La orquesta tocaba una música alegre.",
+   [
+    "strings"
+   ]
+  ],
+  [
+   "Tilín tilín, sonó el timbre de la bici.",
+   [
+    "bicycle_bell"
+   ]
+  ],
+  [
+   "El abuelo tocaba el violín.",
+   [
+    "fiddle"
+   ]
+  ],
+  [
+   "Ella tocaba el piano todas las tardes.",
+   [
+    "piano"
+   ]
+  ],
+  [
+   "La puerta oxidada chirrió.",
+   [
+    "rusty_squeak"
+   ]
+  ],
+  [
+   "La abuela se mecía en su mecedora.",
+   [
+    "rocking_chair"
+   ]
+  ],
+  [
+   "Tres, dos, uno, ¡despegue!",
+   [
+    "rocket"
+   ]
+  ],
+  [
+   "El cohete salió disparado hacia el cielo.",
+   [
+    "rocket"
+   ]
+  ],
+  [
+   "La niña rompió a llorar.",
+   [
+    "cry"
+   ]
+  ],
+  [
+   "Se sentó junto a la hoguera y el fuego crepitaba.",
+   [
+    "fire_crackle"
+   ]
+  ],
+  [
+   "El huevo se rompió y salió un pollito.",
+   [
+    "egg_crack",
+    "hen"
+   ]
+  ],
+  [
+   "La silla se rompió en pedazos.",
+   [
+    "crack"
+   ]
+  ],
+  [
+   "Se quedó profundamente dormida.",
+   [
+    "snore_big"
+   ]
+  ],
+  [
+   "Los trompetas anunciaron la llegada del rey.",
+   [
+    "trumpet"
+   ]
+  ],
+  [
+   "Toda la gente aplaudió al rey.",
+   [
+    "crowd",
+    "applause"
+   ]
+  ],
+  [
+   "El gallo cantó: quiquiriquí.",
+   [
+    "rooster"
+   ]
+  ],
+  [
+   "La rana croaba en el estanque.",
+   [
+    "frog"
+   ]
+  ],
+  [
+   "El lobo aulló a la luna.",
+   [
+    "wolf"
+   ]
+  ],
+  [
+   "El lobo gruñó con rabia.",
+   [
+    "wolf_growl"
+   ]
+  ],
+  [
+   "Las abejas zumbaban en las flores.",
+   [
+    "bee"
+   ]
+  ],
+  [
+   "Lo arrojó al río desde el puente.",
+   [
+    "big_splash",
+    "stream"
+   ]
+  ],
+  [
+   "El niño saltó al agua con un gran chapuzón.",
+   [
+    "splash"
+   ]
+  ],
+  [
+   "Salían burbujas del fondo.",
+   [
+    "bubbles"
+   ]
+  ],
+  [
+   "El reloj dio las doce.",
+   [
+    "clock_chime"
+   ]
+  ],
+  [
+   "El reloj hacía tic tac en la pared.",
+   [
+    "clock"
+   ]
+  ],
+  [
+   "Sonó la campana de la escuela.",
+   [
+    "school_bell"
+   ]
+  ],
+  [
+   "El público aplaudió muy fuerte.",
+   [
+    "crowd",
+    "applause"
+   ]
+  ],
+  [
+   "El niño bostezó muy grande.",
+   [
+    "yawn"
+   ]
+  ],
+  [
+   "Las niñas se rieron con muchas ganas.",
+   [
+    "giggle"
+   ]
+  ],
+  [
+   "La abuela suspiró.",
+   [
+    "sigh"
+   ]
+  ],
+  [
+   "La bruja soltó una risa de bruja.",
+   [
+    "witch_cackle"
+   ]
+  ],
+  [
+   "Uuuh, bu, dijo el fantasma.",
+   [
+    "ghost_boo"
+   ]
+  ],
+  [
+   "Se oían gemidos en el sótano.",
+   [
+    "ghost_moan"
+   ]
+  ],
+  [
+   "La bruja removía la poción en el caldero.",
+   [
+    "witch_cackle",
+    "cauldron"
+   ]
+  ],
+  [
+   "El cuervo graznó desde el árbol.",
+   [
+    "crow"
+   ]
+  ],
+  [
+   "Los esqueletos traqueteaban por el pasillo.",
+   [
+    "bones"
+   ]
+  ],
+  [
+   "El gato chilló como si le pisaran la cola.",
+   [
+    "cat",
+    "cat_yowl"
+   ]
+  ],
+  [
+   "El gato sisea cuando se asusta.",
+   [
+    "cat",
+    "cat_hiss"
+   ]
+  ],
+  [
+   "La casa embrujada daba mucho miedo.",
+   [
+    "spooky_organ"
+   ]
+  ],
+  [
+   "El monstruo soltó una risa malvada.",
+   [
+    "monster_laugh"
+   ]
+  ],
+  [
+   "Los murciélagos revoloteaban en la cueva.",
+   [
+    "bats",
+    "bird_wings"
+   ]
+  ],
+  [
+   "El dinosaurio rugió en la selva.",
+   [
+    "dino_roar"
+   ]
+  ],
+  [
+   "El troll rugió desde debajo del puente.",
+   [
+    "troll"
+   ]
+  ],
+  [
+   "El osito gruñó desde su cama.",
+   [
+    "dino_growl"
+   ]
+  ],
+  [
+   "El pingüino graznó sobre el hielo.",
+   [
+    "penguin_honk"
+   ]
+  ],
+  [
+   "El hada agitó su varita mágica.",
+   [
+    "sparkle"
+   ]
+  ],
+  [
+   "Zas, le cayó una bellota en la cabeza.",
+   [
+    "pumpkin_thump"
+   ]
+  ],
+  [
+   "La vela parpadeaba sobre la mesa.",
+   [
+    "candle_flicker"
+   ]
+  ],
+  [
+   "El perro no ladró.",
+   []
+  ],
+  [
+   "No había ningún perro, solo un gatito dormido.",
+   [
+    "cat"
+   ]
+  ],
+  [
+   "Nunca se oyó el trueno.",
+   []
+  ],
+  [
+   "Su voz era como un trueno.",
+   []
+  ],
+  [
+   "Su voz era como un rugido de león.",
+   []
+  ],
+  [
+   "El gato maulló pero el perro no ladró.",
+   [
+    "cat"
+   ]
+  ],
+  [
+   "No se oyó ni un ladrido ni un maullido.",
+   []
+  ],
+  [
+   "El perro dejó de ladrar.",
+   []
+  ],
+  [
+   "El perro no dejaba de ladrar.",
+   [
+    "dog"
+   ]
+  ],
+  [
+   "Los ladrones entraron en la casa.",
+   []
+  ],
+  [
+   "Hicieron una casa de ladrillos.",
+   []
+  ],
+  [
+   "Nadie vio la lluvia.",
+   []
+  ],
+  [
+   "Era una cara larga como un día de lluvia.",
+   []
+  ],
+  [
+   "Sin hacer ruido el gato se acercó.",
+   []
+  ],
+  [
+   "Por fin llegó el invierno y hacía mucho frío.",
+   []
+  ],
+  [
+   "Se puso la bufanda y salió a pasear.",
+   []
+  ],
+  [
+   "La mascota de la clase era un conejo.",
+   []
+  ],
+  [
+   "Pasó por el camino y siguió su viaje.",
+   []
+  ],
+  [
+   "No vimos a la gallina por ninguna parte.",
+   []
+  ],
+  [
+   "El sol brillaba sobre el mar.",
+   []
+  ],
+  [
+   "Se compró un helado de chocolate en la plaza.",
+   []
+  ],
+  [
+   "Para mí, dijo el rey.",
+   []
+  ],
+  [
+   "La casa de la abuela tenía un jardín muy grande.",
+   []
+  ]
+ ],
+ "ends": [
+  "Fin.",
+  "El fin.",
+  "Y colorín colorado, este cuento se ha acabado.",
+  "Colorín colorado.",
+  "Y vivieron felices y comieron perdices.",
+  "Y fueron felices para siempre. Fin.",
+  "Y así termina el cuento.",
+  "Este cuento se ha acabado.",
+  "Este es el fin.",
+  "Fin del cuento.",
+  "Ya terminamos de leer el cuento.",
+  "Y colorín colorado, este cuento se ha acabado"
+ ],
+ "notEnds": [
+  "Por fin llegaron al castillo.",
+  "Al fin llegó la primavera.",
+  "Sin fin.",
+  "Por fin.",
+  "Al final del camino había una casa.",
+  "Vivieron felices en su casita.",
+  "El camino no tenía fin.",
+  "Llegaron al fin del mundo.",
+  "El lobo se fue por el camino.",
+  "El fin de semana fueron al parque."
+ ],
+ "stops": [
+  "Para.",
+  "Basta.",
+  "Silencio.",
+  "Cállate.",
+  "Alto, por favor.",
+  "Ya basta.",
+  "Callaos todos.",
+  "Chitón.",
+  "Para ya, por favor.",
+  "Deja de hablar."
+ ],
+ "notStops": [
+  "Para mí, dijo el rey.",
+  "Alto, gritó el guardia.",
+  "Un alto muro rodeaba el castillo.",
+  "Se hizo un silencio total en el bosque.",
+  "Para ti, mi pequeño ratón, tengo un regalo.",
+  "El autobús paró en la parada.",
+  "Hay una señal de alto en la esquina.",
+  "Silencio, dijo el rey."
+ ],
+ "stories": {
+  "bremen": [
+   [
+    "Un hombre tenía un burro que había cargado sacos al molino durante muchos años.",
+    5,
+    [
+     "donkey"
+    ]
+   ],
+   [
+    "En el camino encontró a un perro, tumbado y jadeando.",
+    5,
+    [
+     "dog"
+    ]
+   ],
+   [
+    "Luego llegaron a un gato, sentado en el sendero, con una cara muy larga y triste.",
+    5,
+    [
+     "cat"
+    ]
+   ],
+   [
+    "Un gallo estaba subido a la cerca, cantando con todas sus fuerzas.",
+    6,
+    [
+     "rooster"
+    ]
+   ],
+   [
+    "Vieron una luz a lo lejos y caminaron hacia ella.",
+    4,
+    []
+   ],
+   [
+    "Dentro de la casa, unos ladrones estaban sentados a una mesa llena de buena comida.",
+    4,
+    []
+   ],
+   [
+    "El burro rebuznó, el perro ladró, el gato maulló y el gallo cantó.",
+    10,
+    [
+     "donkey",
+     "dog",
+     "cat",
+     "rooster"
+    ]
+   ],
+   [
+    "Entonces irrumpieron por la ventana, y los cristales se hicieron añicos.",
+    5,
+    [
+     "glass"
+    ]
+   ],
+   [
+    "Y los cuatro músicos vivieron felices en la casa.",
+    4,
+    []
+   ],
+   [
+    "Colorín colorado, este cuento se ha acabado.",
+    4,
+    []
+   ]
+  ],
+  "billy_goats": [
+   [
+    "Había una vez tres chivitos, y los tres se llamaban Gruff.",
+    5,
+    [
+     "goat"
+    ]
+   ],
+   [
+    "En el camino había un puente sobre un arroyo que tenían que cruzar.",
+    4,
+    [
+     "stream"
+    ]
+   ],
+   [
+    "Debajo del puente vivía un enorme y feo troll, con ojos tan grandes como platos.",
+    5,
+    [
+     "troll"
+    ]
+   ],
+   [
+    "Primero cruzó el puente el más pequeño de los chivitos Gruff.",
+    5,
+    [
+     "goat"
+    ]
+   ],
+   [
+    "Trip, trap, trip, trap, sonaba el puente.",
+    5,
+    [
+     "hooves"
+    ]
+   ],
+   [
+    "¿Quién cruza mi puente?, rugió el troll.",
+    5,
+    [
+     "troll"
+    ]
+   ],
+   [
+    "Oh, solo soy yo, el chivito más pequeño de los Gruff, dijo el chivito con una vocecita.",
+    5,
+    [
+     "goat"
+    ]
+   ],
+   [
+    "Luego llegó el chivo grande, trip, trap, trip, trap, y el puente crujió bajo su peso.",
+    8,
+    [
+     "goat",
+     "hooves",
+     "door_creak"
+    ]
+   ],
+   [
+    "Embistió al troll y lo tiró al río.",
+    6,
+    [
+     "troll",
+     "big_splash",
+     "stream"
+    ]
+   ],
+   [
+    "Y desde ese día el puente quedó en paz.",
+    4,
+    []
+   ],
+   [
+    "Colorín colorado, este cuento se ha acabado.",
+    4,
+    []
+   ]
+  ],
+  "three_pigs": [
+   [
+    "Había una vez una vieja cerda con tres cerditos.",
+    5,
+    [
+     "pig"
+    ]
+   ],
+   [
+    "El primer cerdito construyó su casa de paja.",
+    5,
+    [
+     "pig"
+    ]
+   ],
+   [
+    "Al poco rato llegó un lobo y llamó a la puerta.",
+    6,
+    [
+     "wolf",
+     "knock"
+    ]
+   ],
+   [
+    "Cerdito, cerdito, déjame entrar.",
+    5,
+    [
+     "pig"
+    ]
+   ],
+   [
+    "No, no, por los pelos de mi barbita.",
+    4,
+    []
+   ],
+   [
+    "Entonces soplaré y resoplaré, y tu casa derribaré.",
+    5,
+    [
+     "puff"
+    ]
+   ],
+   [
+    "Así que sopló y resopló, y la casa derribó.",
+    5,
+    [
+     "puff"
+    ]
+   ],
+   [
+    "El tercer cerdito construyó su casa de ladrillos.",
+    5,
+    [
+     "pig"
+    ]
+   ],
+   [
+    "El lobo sopló y resopló, pero no pudo derribar la casa.",
+    6,
+    [
+     "wolf",
+     "puff"
+    ]
+   ],
+   [
+    "El cerdito colgó una olla llena de agua sobre un fuego ardiente.",
+    5,
+    [
+     "pig"
+    ]
+   ],
+   [
+    "El lobo bajó por la chimenea y cayó en la olla con un gran chapuzón.",
+    6,
+    [
+     "wolf",
+     "splash"
+    ]
+   ],
+   [
+    "Y el cerdito vivió feliz para siempre.",
+    5,
+    [
+     "pig"
+    ]
+   ],
+   [
+    "Colorín colorado, este cuento se ha acabado.",
+    4,
+    []
+   ]
+  ],
+  "three_bears": [
+   [
+    "Había una vez tres osos que vivían juntos en una casa en el bosque.",
+    5,
+    [
+     "dino_growl"
+    ]
+   ],
+   [
+    "Prepararon gachas para el desayuno y las sirvieron en sus platos.",
+    5,
+    [
+     "slurp"
+    ]
+   ],
+   [
+    "Una niña llamada Ricitos de Oro llegó a la casa y llamó a la puerta.",
+    5,
+    [
+     "knock"
+    ]
+   ],
+   [
+    "Probó las gachas del osito pequeño y se las comió todas.",
+    6,
+    [
+     "slurp",
+     "dino_growl"
+    ]
+   ],
+   [
+    "Luego se sentó en la sillita, y la silla se rompió en pedazos.",
+    5,
+    [
+     "crack"
+    ]
+   ],
+   [
+    "Ricitos de Oro subió al piso de arriba y se quedó profundamente dormida en la camita.",
+    6,
+    [
+     "footsteps",
+     "snore_big"
+    ]
+   ],
+   [
+    "Alguien ha estado comiendo de mis gachas, dijo el oso grande con su voz grande, áspera y ronca.",
+    6,
+    [
+     "slurp",
+     "dino_growl"
+    ]
+   ],
+   [
+    "Alguien se ha sentado en mi silla y la ha roto en pedazos, gritó el osito pequeño.",
+    6,
+    [
+     "crack",
+     "dino_growl"
+    ]
+   ],
+   [
+    "Ricitos de Oro se despertó, saltó por la ventana y salió corriendo.",
+    4,
+    [
+     "running"
+    ]
+   ],
+   [
+    "Colorín colorado, este cuento se ha acabado.",
+    4,
+    []
+   ]
+  ],
+  "henny_penny": [
+   [
+    "Un día la gallinita Pita estaba picoteando maíz en el corral cuando, zas, una bellota le cayó en la cabeza.",
+    6,
+    [
+     "hen",
+     "pumpkin_thump"
+    ]
+   ],
+   [
+    "¡Ay, madre mía!, dijo la gallinita Pita, el cielo se está cayendo, tengo que ir a contárselo al rey.",
+    5,
+    [
+     "hen"
+    ]
+   ],
+   [
+    "Siguió su camino hasta que se encontró con el gallo Gallito.",
+    5,
+    [
+     "rooster"
+    ]
+   ],
+   [
+    "Luego se encontraron con el pato Patito.",
+    5,
+    [
+     "duck"
+    ]
+   ],
+   [
+    "Luego se encontraron con el ganso Gansito.",
+    5,
+    [
+     "goose"
+    ]
+   ],
+   [
+    "Luego se encontraron con el pavo Pavito.",
+    5,
+    [
+     "turkey"
+    ]
+   ],
+   [
+    "Así que todos siguieron juntos hasta que se encontraron con el zorro Zorrito.",
+    4,
+    []
+   ],
+   [
+    "El zorro Zorrito dijo: yo conozco el camino, ¿quieren que se lo enseñe?",
+    4,
+    []
+   ],
+   [
+    "Entraron por un agujero oscuro y estrecho, la puerta de la cueva del zorro.",
+    4,
+    []
+   ],
+   [
+    "La gallinita Pita dio media vuelta y volvió a su casa, y nunca le contó al rey que el cielo se caía.",
+    5,
+    [
+     "hen"
+    ]
+   ],
+   [
+    "Colorín colorado, este cuento se ha acabado.",
+    4,
+    []
+   ]
+  ],
+  "emperor": [
+   [
+    "Hace muchos años vivía un emperador tan aficionado a los trajes nuevos que gastaba todo su dinero en ellos.",
+    4,
+    []
+   ],
+   [
+    "Un día llegaron dos estafadores y dijeron que sabían tejer la tela más hermosa que nadie pudiera imaginar.",
+    4,
+    []
+   ],
+   [
+    "Así que el emperador caminó en la procesión bajo el hermoso palio.",
+    6,
+    [
+     "trumpet"
+    ]
+   ],
+   [
+    "Toda la gente de la calle decía: ¡qué hermosos son los trajes nuevos del emperador!",
+    6,
+    [
+     "crowd"
+    ]
+   ],
+   [
+    "Pero si no lleva nada puesto, dijo un niño pequeño.",
+    4,
+    []
+   ],
+   [
+    "Y uno le susurró al otro lo que había dicho el niño.",
+    6,
+    [
+     "crowd"
+    ]
+   ],
+   [
+    "Pero si no lleva nada puesto, gritó toda la gente al fin.",
+    6,
+    [
+     "crowd"
+    ]
+   ],
+   [
+    "Y los chambelanes siguieron caminando, sosteniendo la cola que no existía.",
+    4,
+    []
+   ],
+   [
+    "Colorín colorado, este cuento se ha acabado.",
+    4,
+    []
+   ]
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "files": {
+  "encoder.onnx": [
+   "encoder.onnx"
+  ],
+  "decoder.onnx": [
+   "decoder.onnx"
+  ],
+  "joiner.onnx": [
+   "joiner.onnx"
+  ],
+  "tokens.txt": [
+   "tokens.txt"
+  ]
+ },
+ "bytes": 28572945,
+ "model": "sherpa-onnx-streaming-zipformer-small-ru-vosk-int8-2025-08-16",
+ "licence": "Vosk small streaming Russian (Alpha Cephei), Apache 2.0",
+ "source": "https://huggingface.co/alphacep/vosk-model-small-streaming-ru"
+}

@@ -34,8 +34,11 @@ class SyncTests(unittest.TestCase):
         for d in ("tools", "tests"):
             shutil.copytree(ROOT / d, self.page / d, ignore=shutil.ignore_patterns("__pycache__", "parity.json"))
         (self.page / "docs").mkdir()
-        for f in ("rules.js", "player.js"):
+        for f in ("rules.js", "player.js", "i18n.js", "sound-names.js"):
             shutil.copy(ROOT / "docs" / f, self.page / "docs" / f)
+        for words in (ROOT / "docs" / "lang").glob("*/*.json"):      # each language's words and file list, not its 30 to 160 MB model
+            (self.page / "docs" / "lang" / words.parent.name).mkdir(parents=True, exist_ok=True)
+            shutil.copy(words, self.page / "docs" / "lang" / words.parent.name)
         shutil.copy(ROOT / "package.json", self.page)
         (self.toys / "brain").mkdir(parents=True)
         (self.toys / "tools").mkdir()

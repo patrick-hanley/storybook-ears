@@ -14,7 +14,11 @@
 </head>
 <body>
   <header>
-    <h1>Storybook Ears</h1>
+    <h1 id="name">Storybook Ears</h1>
+    <button id="langbtn" class="lang" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Language: English" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19M4 7h16M4 17h16"/></svg>
+      <span id="langname" lang="en">English</span>
+    </button>
   </header>
 
   <main id="stage" data-state="ready">
@@ -38,10 +42,10 @@
     <p id="heard" class="heard" aria-hidden="true"></p>
 
     <form id="typed" class="typed" hidden>
-      <label for="line">Type a sentence instead of reading it</label>
+      <label id="typelabel" for="line">Type a sentence instead of reading it</label>
       <div class="row">
         <input id="line" type="text" autocomplete="off" autocapitalize="sentences" enterkeyhint="send">
-        <button type="submit">Hear it</button>
+        <button id="hearit" type="submit">Hear it</button>
       </div>
       <p id="lag" class="lag">No sounds timed yet.</p>
     </form>
@@ -55,6 +59,14 @@
   <footer>
     <p><span id="promise">Your voice stays on this phone.</span> <a id="recordings" href="credits.html">The recordings</a></p>
   </footer>
+
+  <div id="langsheet" class="sheet" role="dialog" aria-modal="true" aria-labelledby="langtitle" hidden>
+    <div class="sheet-head">
+      <h2 id="langtitle">Choose a language</h2>
+      <button id="langclose" class="lang" type="button">Close</button>
+    </div>
+    <ul id="langlist"></ul>
+  </div>
 
   <noscript><p class="more">Storybook Ears needs JavaScript to listen.</p></noscript>
   <script type="module" src="app.js"></script>

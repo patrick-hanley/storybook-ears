@@ -24,7 +24,7 @@ await ev(`window.__log = []; window.__t0 = 0;
   const say = document.getElementById('say'), stage = document.getElementById('stage'), heard = document.getElementById('heard');
   let was = false, lastSay = '';
   new MutationObserver(() => { const on = stage.classList.contains('sounding'); const s = say.textContent;
-    if (on && (!was || s !== lastSay)) __log.push({ t: (performance.now() - __t0) / 1000, sound: s });
+    if (on && (!was || s !== lastSay)) __log.push({ t: (performance.now() - __t0) / 1000, sound: say.dataset.sound || s });
     if (stage.dataset.state !== 'listening' && stage.dataset.state !== __state) __log.push({ t: (performance.now() - __t0) / 1000, state: stage.dataset.state });
     window.__state = stage.dataset.state; was = on; lastSay = s; }).observe(stage, { subtree: true, childList: true, attributes: true, characterData: true });
   let lastHeard = '';

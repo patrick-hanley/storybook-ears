@@ -14,7 +14,7 @@ WATCH = """window.__log = []; window.__t0 = performance.now(); window.__state = 
   let was = false, lastSay = '', lastHeard = '';
   const at = () => (performance.now() - __t0) / 1000;
   new MutationObserver(() => { const on = stage.classList.contains('sounding'); const s = say.textContent;
-    if (on && (!was || s !== lastSay)) __log.push({ t: at(), sound: s });
+    if (on && (!was || s !== lastSay)) __log.push({ t: at(), sound: say.dataset.sound || s });
     if (stage.dataset.state !== __state) __log.push({ t: at(), state: stage.dataset.state });
     window.__state = stage.dataset.state; was = on; lastSay = s; }).observe(stage, { subtree: true, childList: true, attributes: true, characterData: true });
   new MutationObserver(() => { if (heard.textContent !== lastHeard) { lastHeard = heard.textContent; __log.push({ t: at(), heard: lastHeard }); } }).observe(heard, { subtree: true, childList: true, characterData: true });

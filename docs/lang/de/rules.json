@@ -1,0 +1,543 @@
+{
+ "script": "plain",
+ "cues": [
+  [
+   "thunder",
+   "(?:donner(?!stag)\\w*|blitz(?:e|es|en|te|ten|t)?|(?:ge)?groll(?:te|ten|t|en)|grollend\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "storm",
+   "(?:sturm (?:\\w+ )?(?:tobte|tobt|brach los|zog auf|heulte|fegte|kam auf|wuchs|brauste)|(?:tobte|tobten|brauste|heulte) (?:\\w+ )?sturm|sturmisch\\w*|(?:gewitter|unwetter) (?:\\w+ )?(?:zog|kam|brach|tobte|tobten)\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:(?:schnee|sand|winter|eis|regen)?sturm(?:e|es|s)?|gewitter(?:n|s)?|unwetter(?:n|s)?|orkan(?:e|s)?|sturmwind\\w*)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "stream",
+   "(?:rausch(?:te|ten|t|en|end\\w*)|platscher\\w*|(?:ge)?glucker(?:te|ten|t|n|nd\\w*)|(?:bach|fluss|wasser|quelle|wellen)\\w* (?:\\w+ )?(?:floss|flossen|toste|tosten|sprudelte|stromte|fliesst|rann|rannen)|toste\\w*|tosend\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:\\w*bach(?:e|es|en|s|lein)?|fluss(?:es|e|en)?|flusschen|flusslein|wasserfall\\w*|wasserfalle|stromschnellen?|quelle|quellen|rinnsal)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "munch",
+   "(?:mampf\\w*|(?:ge)?knabber\\w*|schmatz\\w*|(?:ge)?kau(?:te|ten|t|en|end)|(?:ge)?knusper\\w*|graste|grasten|grasen|grasend\\w*|(?:frass|frassen|frisst|fressen|ass|assen|isst|essen|knabberte|knabberten)(?: \\w+){0,4} (?:gras|heu|klee|mohren|karotten|apfel|blatter|salat|kohl|kohlblatter|ruben|eicheln|nusse))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "bridge_creak",
+   "(?:klapprig\\w*|wackelig\\w*(?: \\w+){0,2} brucke|brucke (?:\\w+ )?(?:wackelte|schwankte|bebte|zitterte|schaukelte|achzte))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "rain",
+   "(?:regn(?:et|ete|eten|en|end\\w*)|regen(?!bogen|schirm|mantel|wurm)\\w*|niesel\\w*|goss in stromen|gossen in stromen|in stromen)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:regenschirm(?:e|en|s)?|pfutze(?:n)?|regenmantel|gummistiefel)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "wind",
+   "(?:wind (?:\\w+ )?(?:blies|heulte|pfiff|wehte|weht|blast|pfeift|heult|rauschte|fegte|brauste|zerrte)|(?:blies|heulte|pfiff|wehte|weht|blast|pfeift|heult|fegte|brauste) (?:\\w+ ){0,2}wind|windig\\w*|brise|windstoss\\w*|windstosse|boe|boen)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:wind(?:e|es|s)?)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "knock",
+   "(?:(?<!herz )(?:an)?(?:ge)?klopf(?!end\\w* (?:\\w+ )?herz)\\w*|(?<!herz )(?:an)?(?:ge)?poch(?:te|ten|t|en|end)\\w*|hammerte\\w* (?:\\w+ )?(?:an|gegen|auf) (?:die|das|den) \\w*(?:tur|tor|fenster)|(?:tippte|schlug) (?:\\w+ )?(?:an|ans|gegen|auf) (?:die|das|den) (?:\\w+ )?(?:tur|tor|fenster|haustur))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "doorbell",
+   "(?:(?<!telefon )(?<!handy )(?<!wecker )klingel(?!ing\\b)\\w*(?! (?:zur|zum) (?:pause|stunde|unterricht))|ding ?dong|ding dang dong|bimmel\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "gate_creak",
+   "(?:(?:offn\\w*|stiess\\w*|schob\\w*|schwang\\w*|entriegel\\w*)(?: \\w+){0,3} (?:(?:garten|hof|stall|burg|eisen|holz|haus|stadt|schloss|wald)?tor(?:e|es)?|gartenpforte|pforte|gatter)|(?:(?:garten|hof|stall|burg|eisen|holz|haus|stadt|schloss|wald)?tor(?:e|es)?|gartenpforte|pforte|gatter) (?:\\w+ )?(?:knarrte|knarrten|knarrt|quietschte|quietschten|quietscht|offnete|offneten|schwang|schwangen|sprang auf|ging auf|gingen auf|flog auf|offnete sich))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "door_creak",
+   "(?:(?<!tor )(?<!pforte )(?<!gatter )knarr\\w*|(?:ge)?knarz\\w*|(?:(?:haus|garten|stuben|kammer|keller|zimmer|stall|wohnungs|kuchen|zauber|burg|hinter|vorder)?tur(?:en)?) (?:\\w+ )?(?:offnete sich|offnete|offneten|ging auf|gingen auf|schwang auf|schwang|sprang auf|flog auf|geht auf)|(?:offn\\w*|stiess\\w*|schob\\w*|machte\\w*)(?: \\w+){0,3} (?:(?:haus|garten|stuben|kammer|keller|zimmer|stall|wohnungs|kuchen|zauber|burg|hinter|vorder)?tur(?:en)?)(?! (?:\\w+ ){0,2}zu\\b))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "footsteps",
+   "(?:(?<!fur )schritt(?:e|en|chen|s)?(?! fur schritt)|(?:ge)?stapf(?:te|ten|t|en|end)\\w*|(?:ge)?trampel\\w*|(?:ge)?stampf\\w*|(?:treppe|stufen) (?:\\w+ )?(?:hinauf|hinunter|hoch|herauf|herunter|runter|rauf)|stieg (?:\\w+ ){0,2}treppe|(?:hinauf|hinunter|herauf|herunter|rauf|runter|hoch) (?:\\w+ )?(?:die )?treppe)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "birds",
+   "(?:zwitscher\\w*|(?:ge)?piep\\w*|tschilp\\w*|tirili\\w*|(?<!kleine )(?<!kleiner )(?<!kleinen )(?<!kleines )(?<!kleinem )(?<!winzige )(?<!winzigen )(?<!winziger )(?<!junge )(?<!jungen )vogel (?:\\w+ )?(?:sangen|singen|sang|singt))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:(?<!kleine )(?<!kleiner )(?<!kleinen )(?<!kleines )(?<!kleinem )(?<!winzige )(?<!winzigen )(?<!winziger )(?<!junge )(?<!jungen )(?<!bose )vogel(?:n|s)?|rotkehlchen|spatzen?|spatz|sperling\\w*|amsel(?:n)?|meisen?|finken?|singvogel\\w*|vogelschar|vogelschwarm)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "little_bird",
+   "(?:(?:ge)?piep\\w*|zwitscher\\w*|tschilp\\w*|tirili\\w*|vogel(?:n)? (?:\\w+ )?(?:sangen|singen|sang|singt))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:(?:kleine|winzige|junge)[nrsm]? vogel(?:n)?|vogelchen|vogelein|vogelbaby|kuken|kukenchen)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "bird_wings",
+   "(?:(?:ge)?flatter\\w*|flugelschlag\\w*|flugel (?:\\w+ )?(?:schlug\\w*|schlagen|flatter\\w*|rauschte|rauschten)|(?:schlug\\w*|schlagen|schlagend)(?: \\w+){0,3} flugeln|(?:vogel|ente|enten|eule|rotkehlchen|spatz|amsel|taube|tauben|gans|schwan|falke|adler|storch|kranich|meise|vogelchen)(?: \\w+)? (?:flog|flogen|fliegt))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "tiptoe",
+   "(?:schlich(?:en)?|(?:ent|an|ge)?schleich(?:t|en|e|end)\\w*|zehenspitzen?|auf leisen sohlen|stahl sich|stahlen sich|pirschte\\w*|(?:ging|gingen|trat|traten|huschte|huschten|lief|liefen) (?:\\w+ )?(?:leise|ganz leise|vorsichtig|heimlich))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "running",
+   "(?:(?:\\w*ge)?rannt(?:e|en)?|renn(?:t|e|st|end\\w*)|(?<!das )(?<!ein )(?<!dem )(?<!beim )(?<!im )(?<!zum )(?<!kein )rennen|(?:lief|liefen) (?:\\w+ )?(?:davon|weg|fort|los|schnell|hinterher|nach|hinaus|hinein|zuruck|heim|so schnell)|(?:davon|weg|fort|los|hinterher|nach|zuruck|heim)gelaufen|(?:davon|weg|fort|hinterher|nach)laufen|(?:davon|weg|fort|los)lief\\w*|lauf(?:t|en)? (?:\\w+ )?(?:davon|weg|fort|schnell|los)|jagt(?:e|en)\\b|jagte\\w*|hetzte\\w*|verfolgte\\w*|(?:ge)?flitz\\w*|sauste\\w*|raste\\b|(?<!der )(?<!ein )(?<!dem )(?<!den )floh|flohen|ergriff (?:\\w+ )?flucht|reissaus|sprintete\\w*|eilte\\w*|eilten)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "grass_swish",
+   "(?:durch (?:\\w+ ){0,2}(?:gras|grase|wiese|wiesen|kornfeld\\w*|feld|felder|getreide)|raschel\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:(?:blumen|wald|berg|alm|gras|hirten)?wiese(?:n)?|weide(?:n)?)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "key_lock",
+   "(?:(?:schloss|schlossen|sperrte|sperrten|riegelte|riegelten)(?: \\w+){0,3} (?:(?:(?:(?:haus|garten|stuben|kammer|keller|zimmer|stall|wohnungs|kuchen|zauber|burg|hinter|vorder)?tur(?:en)?)|(?:(?:garten|hof|stall|burg|eisen|holz|haus|stadt|schloss|wald)?tor(?:e|es)?|gartenpforte|pforte|gatter))|truhe|kiste|tresor|koffer) (?:ab|zu)\\b|schloss ab\\b|abgeschlossen|abgesperrt|zugesperrt|verriegelt|verschloss\\w*|abschliess(?:t|en|end)|aufschliess(?:t|en|end)|aufgeschlossen|aufschloss\\w*|aufsperr\\w*|verriegel\\w*|zusperr\\w*|(?:drehte|drehten|dreht)(?: \\w+){0,2} schlussel|schlussel (?:\\w+ )?(?:drehte|drehten|klirrte|rasselte|knackte)|im schloss (?:drehte|knackte|klickte))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "gate_slam",
+   "(?:(?:knallte|knallten|schlug|schlugen|warf|warfen|schmetterte|schmetterten|schmiss|schmissen|zog|zogen)(?: \\w+){0,3} (?:(?:(?:haus|garten|stuben|kammer|keller|zimmer|stall|wohnungs|kuchen|zauber|burg|hinter|vorder)?tur(?:en)?)|(?:(?:garten|hof|stall|burg|eisen|holz|haus|stadt|schloss|wald)?tor(?:e|es)?|gartenpforte|pforte|gatter))(?: \\w+){0,3} zu\\b|knall\\w*(?: \\w+){0,3} (?:(?:(?:haus|garten|stuben|kammer|keller|zimmer|stall|wohnungs|kuchen|zauber|burg|hinter|vorder)?tur(?:en)?)|(?:(?:garten|hof|stall|burg|eisen|holz|haus|stadt|schloss|wald)?tor(?:e|es)?|gartenpforte|pforte|gatter))|(?:(?:(?:haus|garten|stuben|kammer|keller|zimmer|stall|wohnungs|kuchen|zauber|burg|hinter|vorder)?tur(?:en)?)|(?:(?:garten|hof|stall|burg|eisen|holz|haus|stadt|schloss|wald)?tor(?:e|es)?|gartenpforte|pforte|gatter)) (?:\\w+ )?(?:knallte|knallten|schlug zu|schlugen zu|fiel ins schloss|fielen ins schloss|fiel zu|flog zu|fiel krachend zu|schmetterte)|zuknall\\w*|zuschlag\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "grumble",
+   "(?:(?:ge)?brummel\\w*|(?:ge)?grummel\\w*|(?:ge)?murr(?:te|ten|t|en|end)\\w*|(?:ge)?schimpf\\w*|(?:ge)?motz\\w*|grantig\\w*|brummig\\w*|knurrig\\w*|murrisch\\w*|missmutig\\w*|griesgram\\w*|miesepeter\\w*|(?:opa|grossvater|vater|papa|oma|grossmutter|mutter|mama) war (?:\\w+ )?(?:argerlich|wutend|zornig|bose|sauer))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "gulp",
+   "(?:(?:ge)?schluck(?:te|ten|t|en|st|e)?|verschluck\\w*|verschling\\w*|verschlang\\w*|(?:frass|frassen|frisst|fressen|ass|assen|isst|essen) (?:ihn|sie|euch|dich|mich|uns|ihm|ihr|alle|sie alle|sie beide|beide)(?: \\w+){0,2} (?:auf|ganz|hinunter|mit haut und haar)\\b)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "rope",
+   "(?:lasso\\w*|(?:band|banden|knotete|knupfte|zog|zogen|zerrte|zerrten|spannte|spannten|liess|liessen|seilte|ruckte|warf|warfen)(?: \\w+){0,3} (?:seil|seile|seilen|strick|stricke|leine)\\b|(?:am|an dem) seil (?:\\w+ )?(?:hinunter|herunter|hinab|hinauf|hoch)|seil (?:\\w+ )?(?:riss|spannte|ruckte)|seilziehen|tauziehen)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:seil(?:e|es|en|s|chen)?|kletterseil|rettungsseil)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "wolf_whimper",
+   "(?:(?:ge)?wimmer\\w*|(?:ge)?winsel\\w*|(?<!katze )(?<!katzen )(?<!kater )(?:ge)?jaul\\w*(?! (?:\\w+ )?(?:katze|kater))|(?:ge)?jammer(?:te|ten|t|n|nd\\w*))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "hooray",
+   "(?:hurra\\w*|hurrah|juhu+\\w*|juchhe\\w*|juchhu\\w*|jippie|jippi|yeah|jeah)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "marching_band",
+   "(?:(?:blas|musik|militar|schul|dorf|stadt|marsch)kapelle\\w*|spielmannszug\\w*|kapelle (?:\\w+ )?(?:marschierte|spielte|zog|kam)|(?:band|blasorchester|musikanten) (?:\\w+ )?(?:marschierte|marschierten|spielte|spielten|zogen|zog)|blasmusik|marschmusik)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:parade(?:n)?|musikumzug)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "marching",
+   "(?:marschier\\w*|im gleichschritt|(?:ge)?marschiert|gleichschritt)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "owl",
+   "(?:schu ?hu+\\w*|showu\\w*|schuhute\\w*|eule (?:\\w+ )?(?:rief|schrie|machte|heulte)|kauz (?:\\w+ )?(?:rief|schrie)|ku ?witt|kuwitt)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:(?:schleier|wald|schnee|stein|nacht|sumpf)?eule(?:n)?|eulchen|eulenmutter|eulenkind|kauz(?:e|chen)?|uhu(?:s)?|kauzchen|waldkauz)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "dog",
+   "(?:(?:an|los|auf|ab|ver)?(?:ge)?bell(?:te|ten|t|en|end\\w*)|gebell\\w*|wau ?wau+|wow wow|wauwau\\w*|wuff+\\w*|waff+\\w*|woff+\\w*|(?:ge)?klaff(?:te|ten|t|en|er|end)\\w*|(?:ge)?jappt\\w*|jappte\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:\\w*hund(?:e|es|en|chen|lein|s)?|hundin|welpe(?:n)?|dackel|pudel|bernhardiner)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "donkey",
+   "(?:i+ ?a+h*|ea+h*|ija+h*|esel (?:\\w+ )?(?:schrie|rief|machte))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:esel(?:n|s|chen|lein|in)?)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "glass",
+   "(?:klirr(?!end\\w* kalt)\\w*|zersplitter\\w*|splitter(?:te|ten|t|n|nd)\\b|zersprang\\w*|zerschmetter\\w*|zerschlug\\w*|zerschlagen|schepper\\w*|krach(?:te|ten|t|en|end)\\b|(?:glas|scheibe|fenster|spiegel|flasche|vase|teller|tasse)\\w* (?:\\w+ )?(?:zerbrach|zerbrachen|zersprang|zersprangen|ging zu bruch|gingen zu bruch|zerschellte|zerschellten|zerschmetterte|klirrte|klirrten|splitterte|splitterten)|(?:zerschlug|zerbrach|zerschmetterte|schlug ein|warf ein|zertrummerte|zerschmiss)(?: \\w+){0,2} (?:fensterscheibe|scheibe|fenster|glas|spiegel|flasche|vase|teller|tasse)|zu bruch|in scherben|scherben\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "cat",
+   "(?:miau\\w*|maunz\\w*|mauz\\w*|(?:ge)?schnurr(?:te|ten|t|en|end)\\b)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:\\w*katz(?:e|en|chen|lein)(?:s)?|kater(?:s|n)?|mieze\\w*|kitten|minka)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "cow",
+   "(?:muh+(?:te|ten|t|en|end)?\\b|(?:ge)?muh(?:te|ten|t|en|end))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:kuh|kuhe|kuhen|kuhchen|rinder\\w*|kalb|kalber|kalbchen)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "pig",
+   "(?:grunz\\w*|quiek\\w*|oink\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:(?:wild|haus|mutter|stall|spanfer)?schwein(?:e|en|chen|s|lein)?|ferkel(?:chen|n|s)?|sau(?:en)?|sauchen)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "sheep",
+   "(?:ma+h+|blok\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:schaf(?:e|es|en|s|chen|lein)?|lamm(?:er|chen|lein|s|es|ern)?|hammel|schafherde)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "duck",
+   "(?:quak\\w*|quack\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:(?:stock|wild)?ente(?:n)?|entchen\\w*|entlein\\w*|enterich\\w*|erpel(?:n)?|entenkuken|entenfamilie)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "hen",
+   "(?:gack\\w*|gackerte\\w*|(?<!es )(?<!ihm )(?<!ihr )(?<!ihnen )(?<!uns )(?<!mir )(?<!dir )(?:ge)?gluck(?:te|ten|en|end)\\b|tock tock)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:henne(?:n)?|hennchen|huhn(?:er|chen|ern|s|erchen|erstall|erhof)?|hennypenny|henny penny|henni penni|henny|glucke|federvieh|legehenne)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "goose",
+   "(?:schnatter\\w*|gagag+\\w*|gagaga+|ga ga ga+|gaggel\\w*|hup(?:te|ten|t|en)\\b)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:gans(?:e|en|chen|lein|erich)?|gan[sz]chen\\w*|ganter|ganserich)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "turkey",
+   "(?:koller(?:te|ten|t|n|nd\\w*)|gobbel\\w*|gobble\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:trut(?:h)?ah?n\\w*|truthuhn(?:er|ern|s)?|puter(?:n)?|pute(?:n)?|truthahnchen)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "goat",
+   "(?:meck(?:er|re)\\w*|me+h+|me+k+|ma+h+)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:ziege(?:n)?|ziegenbock\\w*|ziegenbocke|zicklein|zickchen|geiss(?:e|en|lein|bock\\w*|chen)?|bock(?:e|es|chen|lein|en)?|bruse|bockbruse)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "hooves",
+   "(?:tri(?:ck|p+)e? ?tra?p+\\w*|tra?p+e? ?tra?p+\\w*|trappel\\w*|getrappel|klipp ?klapp\\w*|klipp ?klopp\\w*|klip ?klop\\w*|huf(?:e|en)? (?:\\w+ )?(?:klapperten|trommelten|donnerten|klapperte|trommelte)|hufschlag\\w*|hufgetrappel|hufgeklapper|(?:ge)?galopp\\w*|trab(?:te|ten|t|en|end)?\\b)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "puff",
+   "(?:(?<!ausser )(?:ge)?pust(?:e|ete|eten|et|en|end\\w*)|post(?:ete|eten)|(?:ge)?schnauf\\w*|(?:ge)?keuch\\w*|(?:ge)?schnaub\\w*|(?:um|ein|weg)(?:ge)?bl(?:asen|ase|ast|ies|iesen)|bl(?:ies|iesen|ase|asen|ast)(?: \\w+){0,3} haus (?:um|ein|weg|nieder|zusammen)|(?:ge)?paff\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "slurp",
+   "(?:schlurf(?:te|ten|t|en|end)?(?! (?:\\w+ )?(?:durch|uber|zur|zum|nach|ins|hinaus|hinein|davon|weg|hinunter|hinauf))|(?:ge)?schlabber\\w*|schlurp\\w*|(?:auf|aus)?(?:ge)?schleck\\w*|(?:ass|assen|isst|essen) (?:alles|den|das|die|ihren|seinen|ihr|sein|den ganzen|das ganze)(?: \\w+){0,3} auf\\b|aufgegessen)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:(?:hafer|milch|griess|hirse|susser)?brei|porridge|grutze)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "sword",
+   "(?:(?:zog|zogen|zuckte|zuckten)(?: \\w+){0,2} (?:schwert\\w*|degen|sabel)|(?:schwerter|klingen|degen|sabel) (?:\\w+ )?(?:klirrten|klangen|kreuzten|prallten|blitzten|schlugen)|kreuzte\\w* (?:\\w+ )?(?:schwerter|klingen|degen)|focht\\w*|fochten|fecht\\w*|schwertkampf)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:schwert(?:er|es|e|s|n)?|degen|sabel)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "drum_roll",
+   "(?:trommel ?wirbel\\w*|wirbel (?:\\w+ )?(?:auf|der) (?:der |den )?trommel\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "timpani",
+   "(?:pauke(?:n|nschlag\\w*|nwirbel)?|kesselpauke\\w*|(?:jager|jagersleute|jagersmann|jagdgesellschaft)(?: \\w+){0,3} (?:schoss\\w*|schiess\\w*|schiesst|feuerte\\w*|ballerte\\w*|knallte\\w*)|(?:schoss|schossen|schiessen|schiesst|feuerte|feuerten|ballerte|ballerten)(?: \\w+){0,3} (?:gewehr|flinte|buchse|pistole|kanone|kanonen)\\w*|(?:gewehr|flinte|buchse|pistole|kanone|kanonen)\\w* (?:\\w+ )?(?:knallte|knallten|krachte|krachten)|schuss (?:fiel|knallte|krachte|hallte)|schusse (?:fielen|knallten|krachten|hallten)|kanonendonner|kanonenschuss|peng+)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "drum",
+   "(?:trommel(?! ?wirbel)\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:trommel(?:n)?(?! ?wirbel)|trommler\\w*|kindertrommel|trommelstock)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "hunting_horn",
+   "(?:(?:blies|bliesen|blasen|blast|stiess|stiessen|stosst)(?: \\w+){0,3} (?:horn|jagdhorn|hifthorn|horner)\\b|(?:jagd|hift)horn\\w*|ins horn (?:blies|stiess|blasen|stossen)|hornsignal\\w*|halali)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:jager(?:s|n|in|leute|smann|meister)?|jagersleute|jagdgesellschaft|waidmann|jagdmeute)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "french_horn",
+   "(?:(?:spiel(?:te|ten|t|en|end)?)(?: \\w+){0,2} (?:wald)?horn\\w*|waldhorn\\w* (?:\\w+ )?(?:spielte|klang|erklang|ertonte|spielten)|horn (?:spielte|ertonte|erklang))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:waldhorn(?:er|s|e|ern)?)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "flute",
+   "(?:(?:spiel\\w*|blies|bliesen|blasen|blast)(?: \\w+){0,2} (?:(?:quer|block|pan|hirten|zauber)?flote(?:n)?)|(?:(?:quer|block|pan|hirten|zauber)?flote(?:n)?) (?:\\w+ )?(?:spielte|spielten|erklang|ertonte|klang|trillerte|trillerten|spielt))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:(?:(?:quer|block|pan|hirten|zauber)?flote(?:n)?)|flotist\\w*|flotenspiel\\w*|flotenton\\w*|flotenspieler\\w*)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "oboe",
+   "(?:(?:spiel\\w*|blies|bliesen|blasen|blast)(?: \\w+){0,2} oboe(?:n)?|oboe(?:n)? (?:\\w+ )?(?:spielte|spielten|erklang|ertonte|klang))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:oboe(?:n)?|oboist\\w*)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "clarinet",
+   "(?:(?:spiel\\w*|blies|bliesen|blasen|blast)(?: \\w+){0,2} klarinette(?:n)?|klarinette(?:n)? (?:\\w+ )?(?:spielte|spielten|erklang|ertonte|klang))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:klarinette(?:n)?|klarinettist\\w*)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "bassoon",
+   "(?:(?:spiel\\w*|blies|bliesen|blasen|blast)(?: \\w+){0,2} fagott(?:e|en|s)?|fagott(?:e|en|s)? (?:\\w+ )?(?:spielte|spielten|erklang|ertonte|klang))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:fagott(?:e|en|s)?|fagottist\\w*)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "strings",
+   "(?:(?:violinen|geigen|streicher|orchester|streichorchester)(?: \\w+)? (?:spiel\\w*|klang\\w*|erklang\\w*|ertonte\\w*))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:violinen|geigen|streicher|orchester\\w*|streichorchester)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "bicycle_bell",
+   "(?:fahrrad ?klingel\\w*|fahrradglocke\\w*|klingeling|kling kling|fahrrad (?:\\w+ )?(?:klingelte|klingelten|klingelt))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:fahrrad(?:er|es|s)?|drahtesel|velo|radfahrer\\w*|radler\\w*)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "fiddle",
+   "(?:(?:spiel(?:te|ten|t|en|end)?|geigte|geigten|geigt)(?: \\w+){0,2} (?:geige|violine|fiedel)\\b|(?:geige|violine|fiedel) (?:\\w+ )?(?:spielte|klang|erklang|sang|sangen|spielten)|(?:ge)?fiedel(?:te|ten|t|n|nd)\\b|geigte\\w*|geigten)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:geige|violine|fiedel|geiger(?:in)?|violinist\\w*|fiedler\\w*)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "piano",
+   "(?:spiel(?:te|ten|t|en|end)?(?: \\w+){0,2} (?:klavier|piano|flugel)\\b|(?:klavier|piano)\\w* (?:\\w+ )?(?:spielte|erklang|klang|ertonte)|klimper(?:te|ten|t|n)\\w* (?:\\w+ )?(?:auf dem )?klavier|klaviermusik|klavierspiel\\w*|am klavier)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:klavier(?:e|s|en)?|pianos?|pianist\\w*|klavierspieler\\w*)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "rusty_squeak",
+   "(?:rostig\\w*|verrostet\\w*|(?:ge)?quietsch\\w*(?: \\w+){0,2} (?:scharniere|angeln|scharnier|tor|tur|pforte|gatter|turen|haustur)|(?:scharniere|angeln|(?:(?:(?:haus|garten|stuben|kammer|keller|zimmer|stall|wohnungs|kuchen|zauber|burg|hinter|vorder)?tur(?:en)?)|(?:(?:garten|hof|stall|burg|eisen|holz|haus|stadt|schloss|wald)?tor(?:e|es)?|gartenpforte|pforte|gatter)))(?: \\w+){0,2} (?:ge)?quietsch\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "rocking_chair",
+   "(?:(?:schaukelte|schaukelten|schaukelt|wippte|wippten|wiegte|wiegten)(?: \\w+){0,3} (?:hin und her|vor und zuruck|im stuhl|auf dem stuhl|stuhl)|(?:stuhl|sessel) (?:\\w+ )?(?:schaukelte|wippte|wippten))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:schaukelstuhl(?:e|es|s|en)?)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "rocket",
+   "(?:raketenstart|raketen start|(?:rakete|raumschiff|raketen)\\w* (?:\\w+ )?(?:startete|hob ab|zundete|raste|flog|schoss|startet)|(?:startete|zundete|zundeten|startet)\\w*(?: \\w+){0,2} (?:rakete|raumschiff)|countdown)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:rakete(?:n)?|raumschiff(?:e|es|en|s)?|raumfahrer\\w*|astronaut\\w*)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "cry",
+   "(?:(?:ge)?wein(?:te|ten|t|en|end\\w*)|schluchz\\w*|(?:ge)?heul(?:te|ten|t|en|end)? (?:\\w+ )?(?:bitterlich|laut|los)|brach in tranen aus|brachen in tranen aus|in tranen aus\\w*|tranen (?:liefen|kullerten|rollten|flossen|stromten)|plarrte\\w*|greinte\\w*|flennte\\w*|heulsuse)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "fire_crackle",
+   "(?:(?:ge)?knister\\w*|prassel\\w*(?: \\w+)? (?:feuer|kamin|flammen)|(?:feuer|kamin|flammen|holz|scheite|kaminfeuer|lagerfeuer)\\w* (?:\\w+ )?(?:prasselte|prasselten|prasselt))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:kamin(?:e|s|feuer|feuers|en)?|kaminfeuer|lagerfeuer|feuerstelle|herdfeuer|ofenfeuer|scheiterhaufen)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "egg_crack",
+   "(?:(?:ge)?schlupf(?:te|ten|t|en|end)(?= (?:\\w+ ){0,4}(?:aus|von) (?:dem|den|der|ihrem|ihren|seinem|seinen) (?:ei|eiern|eier|schale|schalen)\\b)|(?:kuken|kuklein|vogelchen|entchen|entlein|junge|jungen)(?: \\w+){0,2} schlupf(?:te|ten|t|en|end)|(?<=\\bei )(?:knackte|knackten|platzte|platzten|sprang auf|brach auf|zerbrach|barst|barsten)|(?<=\\beier )(?:knackten|platzten|zerbrachen|barsten)|(?:knackte|knackten|schlug|schlugen|zerschlug|zerschlugen|brach|brachen|zerbrach)(?: \\w+){0,3} (?:ei|eier)\\b|(?:ei|eier) (?:\\w+ )?aufbrach\\w*|eierschale\\w* (?:knackte|platzte|zerbrach))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "crack",
+   "(?:(?:ge)?knack(?:s|te|ten|t|en|end)\\w*|(?:brach|brachen|zerbrach|zerbrachen|ging|gingen|barst|barsten|riss|rissen|zerriss|zersprang|zerfiel)(?: \\w+){0,3} (?:entzwei|in zwei|in stucke|in tausend stucke|in tausend stucken|in kleine stucke|auseinander|in einzelne stucke)|(?:ging|gingen)(?: \\w+){0,2} kaputt|in tausend stucke\\w*|in stucke (?:gebrochen|zerbrochen|gegangen|gesprungen|gerissen)|entzweigebrochen|knackste|knacks\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "snore_big",
+   "(?:(?:ge)?schnarch\\w*|zzz+|chrr+|(?:tief|fest)(?: und (?:tief|fest))? (?:schlief|schliefen|schlafen|schlaft|schlafend|eingeschlafen|schlummer\\w*)|(?:schlief|schliefen|schlafen|schlaft|schlafend)(?: (?!nicht\\b|nie\\b|kein)\\w+)? (?:tief|fest)|(?:schlief|schliefen) (?:(?!nicht\\b|nie\\b|kein)\\w+ )?ein\\b|eingeschlafen|(?:tiefen|festen) schlaf)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "trumpet",
+   "(?:trompet\\w*|fanfare\\w*|posaune\\w*|tusch\\b|trara)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:prozession\\w*|festzug\\w*|festumzug\\w*|umzug(?:e|es|s)?)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "crowd",
+   "(?:(?:ge)?murmel(?:te|ten|t|nd\\w*)|gemurmel|(?:ge)?tuschel\\w*|(?:ge)?raun(?:te|ten|t|en)\\b|geraune|(?:ge)?flustert\\w*(?: \\w+){0,2} (?:dem|der|den) ander(?:en|n)?|(?:flusterten|flusterte|tuschelten|tuschelte)\\w* (?:\\w+ )?(?:einander|sich)|einander zu|(?:alle|alle die|die ganzen|die vielen) (?:leute|menschen)|das ganze volk|die ganze (?:stadt|menge|strasse)|das ganze dorf|alle zuschauer|alles volk)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:menschenmenge|volksmenge|zuschauermenge|publikum|zuschauer|(?<!eine )(?<!ne )(?<!eine ganze )menge|volk(?:e|es)?)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "rooster",
+   "(?:kikeriki\\w*|kikerikih|ki ?ke ?ri ?ki|(?:ge)?krah(?:te|ten|t)\\b|krahend\\w*|hahnenschrei\\w*|gockel\\w* (?:\\w+ )?(?:rief|schrie|kraht\\w*))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:(?:bauernhof|bauern|hof|gockel|hahnen|kampf|haus|prachtig)?hahn(?:e|es|en|s)?|gockel\\w*|gockelhahn\\w*|harn)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "frog",
+   "(?:quak\\w*|quack\\w*|quaak\\w*|kwak\\w*|ribb?it\\w*|kroak\\w*|kwaak\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:(?:laub|gras|teich|ochsen|wasser|wald|riesen)?frosch(?:e|es|en|chen|lein|konig\\w*|prinz\\w*)?|krote(?:n)?|kaulquappe(?:n)?)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "wolf",
+   "(?:wolfsgeheul\\w*|(?:wolf|wolfe|wolfen|wolfes|wolfchen)(?: \\w+){0,2} heul\\w*|(?:ge)?heul\\w* (?:\\w+ ){0,3}(?:mond|mondschein)|auuu+h?|auhuu+)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:(?:wer|eis|steppen)?wolf(?:e|es|en|chen|in|s)?|wolfsrudel)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "wolf_growl",
+   "(?:(?<!magen )(?<!bauch )(?:ge)?knurr(?:te|ten|t|en|end\\w*)?(?! (?:der |mein |ihr |sein |ihm )?(?:magen|bauch))|(?:ge)?fletsch(?:te|ten|t|en|end\\w*)|schnaubte\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:(?:wer|eis|steppen)?wolf(?:e|es|en|chen|in|s)?|wolfsrudel)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "bee",
+   "(?:summ(?:te|ten|t|en|end\\w*)?(?! (?:\\w+ )?(?:lied|liedchen|melodie|vor sich hin|leise))|gesumm\\w*|bz+)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:(?:honig|wild|arbeits)?biene(?:n|nstock|nschwarm|nkonigin|nkorb)?|bienchen|hummel(?:n)?|wespe(?:n)?|imker\\w*)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "big_splash",
+   "(?:(?:ker)?platsch\\w*(?= ins wasser)|kerplatsch\\w*|kerplumps\\w*|(?:warf|warfen|wirft|werfen|geworfen|schleuderte|schleuderten|geschleudert|schmiss|schmissen|geschmissen|stiess|stiessen|gestossen|sturzte|sturzten|gesturzt|fiel|fielen|plumpste|plumpsten|klatschte|klatschten|sank|sanken|versank|versanken|landete|landeten|schubste|schubsten)(?: \\w+){0,3} (?:ins |in (?:das |den |die |dem |der )?)(?:\\w+ ){0,2}(?:wasser|fluss|flusse|bach|see|teich|meer|ozean|strom|tiefe|fluten|wellen)|(?:versank|sank|verschwand|verschwanden)(?: \\w+){0,2} (?:unter|im|in) (?:dem |den |der )?(?:wasser|fluten|wellen))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "splash",
+   "(?:platsch(?!er)\\w*|(?:ge)?spritz(?:te|ten|t|en|end)\\w*|plansch\\w*|plantsch\\w*|(?<!ein )(?<!der )(?<!den )(?<!dem )(?<!kein )(?<!mit )(?<!einem )(?<!einen )(?<!nasse )(?<!nassen )schwamm\\b|schwimm\\w*|(?:ge)?schwommen|(?:sprang|sprangen|hupfte|hupften|tauchte|tauchten|stolperte|stolperten|purzelte|purzelten|schubste|schubsten|stiess|stiessen|fiel|fielen|plumpste|plumpsten|warf|warfen|rutschte|rutschten|hechtete)(?: \\w+){0,2} (?:ins |in (?:das |den |die |dem |der )?)(?:\\w+ ){0,2}(?:wasser|teich|see|fluss|bach|meer|ozean|pool|pfutze|topf|brunnen|kessel|zuber|wanne|badewanne|becken|tumpel|graben))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "bubbles",
+   "(?:blubb\\w*|(?:ge)?brodel\\w*|(?:seifen|luft|wasser)blase(?:n)?|(?:ge)?sprudel\\w*|perlte\\w*|perlend\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "clock_chime",
+   "(?:(?:\\w*uhr|glocke|glocken) (?:\\w+ ){0,2}(?:schlug|schlugen|schlagt|schlagen|gongte|gongten)|(?:schlug|schlugen) (?:es )?(?:zwolf|mitternacht|12)\\b|(?:schlag|punkt) (?:zwolf|mitternacht)|mitternacht (?:schlug|schlugen)|zwolf (?:uhr )?schlag\\w*|zwolf schlage|mitternachtsstunde|stunde schlug|glockenschlag\\w*|dong dong|bim bam)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "clock",
+   "(?:tick ?tack|tick ?tock|ticken\\w*|tickte\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:(?:die|eine|der|dieser|jede|seine|ihre|meine|alte|alten|grosse|grossen|dem) uhren?|(?:turm|stand|wand|taschen|kuckucks|kirchturm|sand|armband)uhr(?:en)?|wecker\\w*|pendeluhr)(?! (?:\\w+ ){0,2}(?:schlug|schlugen))(?:)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "school_bell",
+   "(?:schulglocke\\w*|schulklingel\\w*|pausenglocke\\w*|pausenklingel|pausenzeichen|schulgong|klingelte (?:\\w+ )?(?:zur|zum) (?:pause|stunde|unterricht)|schulbeginn)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "applause",
+   "(?:(?:ge)?klatsch(?:te|ten|t|en|end)\\b|beifall\\w*|applaus\\w*|applaudier\\w*|jubel(?:te|ten|t|n|nd\\w*)?\\b|zujubel\\w*|bravo\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "yawn",
+   "(?:(?:ge)?gahn(?:te|ten|t|en|end\\w*|st|e)?\\b|gahnen\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "giggle",
+   "(?:(?<!monster )(?<!ungeheuer )(?<!bose )(?<!boses )(?<!bosen )(?<!boser )(?<!teuflisch )(?<!teuflisches )(?<!gemein )(?<!gemeines )(?<!gemeinen )(?<!hexe )(?:ge)?lach(?:te|ten|t|en|end\\w*)|gelachter|kicher\\w*|(?:ge)?gluckst\\w*|prust(?:e|ete|eten|et|en|end\\w*)|(?:aus|los|an)gelacht|loslach\\w*|auslach\\w*|anlach\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "sigh",
+   "(?:(?:ge)?seufz\\w*|aufseufz\\w*|tief ausatm\\w*|atmete (?:\\w+ )?tief aus|ausgeatmet)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "witch_cackle",
+   "(?:hexenlach\\w*|hexenkicher\\w*|hihihi+|hi hi hi+|hehehe+|he he he+|(?:kreischend|krachzend|schrill|boshaft|hohnisch)\\w* (?:\\w+ )?lach\\w*|lachte (?:\\w+ )?(?:schrill|krachzend|kreischend|boshaft|hohnisch))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:hexe(?:n)?|hexchen|hexlein|hexenhaus)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "ghost_boo",
+   "(?:bu+h+\\b|buh buh)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:gespenst(?:er|s|ern|e)?|geist(?:er|ern|erchen|s)?|spuk(?:t|te|en|gestalt)?|phantom\\w*|poltergeist\\w*)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "ghost_moan",
+   "(?:(?:ge)?stohn\\w*|(?:ge)?achz\\w*|(?:ge)?wehklag\\w*|klagend\\w*|klaglich\\w*|(?:ge)?heul(?:te|ten)? (?:\\w+ )?(?:gespenstisch|schaurig|unheimlich)|gespenstisch\\w* (?:\\w+ )?heul\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "cauldron",
+   "(?:hexenkessel\\w*|zaubertrank\\w*|gebraut\\w*|braute\\w*|brauten|hexenbrau|zaubersuppe|kessel(?:chen)?\\b)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "crow",
+   "(?:kra+h+\\b|krah krah|(?:ge)?krachz\\w*|karr karr|kraa+\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:(?:kol|saat|nebel|aas)?krahe(?:n)?|(?:kol)?rabe(?:n)?|rabenvogel|dohle(?:n)?)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "bones",
+   "(?:(?:ge)?klapper\\w*|(?:ge)?rassel\\w*|geklirr\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:skelett(?:e|en|s)?|gerippe(?:n|s)?|knochen(?:mann|gerippe)?|knochengerippe|totenkopf\\w*|knochenmann)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "cat_yowl",
+   "(?:(?:katze|katzen|kater|mieze)\\w* (?:\\w+ )?(?:jaulte|jaulten|kreischte|kreischten|schrie|schrien|heulte|heulten)|(?:jaulte|jaulten|kreischte|kreischten|schrie|schrien)(?: \\w+){0,2} (?:die|der|eine|ein) (?:\\w+ )?(?:katze|katzen|kater)|katzengejaul|katzengeschrei|katzenjammer|katzenmusik)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "cat_hiss",
+   "(?:(?:ge)?fauch\\w*|(?:ge)?zisch\\w*|hiss\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "spooky_organ",
+   "(?:orgel\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:spukhaus|spukschloss|geisterhaus|geisterschloss|geisterstunde|gespenstisch\\w*|verwunschen\\w*|spukhaft\\w*|unheimliche[nrms]? (?:haus|schloss|villa|burg|ort))(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "monster_laugh",
+   "(?:(?:monster|ungeheuer)\\w* (?:\\w+ )?lach\\w*|(?:bose|boses|bosen|teuflisch|gemein)\\w* (?:\\w+ )?lach(?:te|ten|en|t)?\\b|bwa+h*a+|mwa+h*a+|muh?a ?ha+h*|buah?aha+)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:monster(?:n|s)?|(?<=\\b(?:das|ein|dem|des|kein|dieses|jedes|grosse|grosses|hassliche|hassliches|schreckliche|schreckliches|gefahrliche|gefahrliches|furchtbare|furchtbares) )ungeheuer(?:n|s)?|untier\\w*|scheusal|ungetum\\w*)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "bats",
+   "(?:(?:fledermause|fledermaus|fledermausen)(?: \\w+)? (?:flogen|flog|flatterten|flatterte|schwirrten|schwirrte|huschten|huschte))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:fledermaus(?:e|en)?)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "dino_roar",
+   "(?:(?:ge)?brull(?:te|ten|t|en|end\\w*)|gebrull|brullend\\w*|gebrull\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:dinosaurier(?:n|s)?|dinos?|saurier(?:n)?|tyrannosaurus\\w*|t ?rex|drache(?:n)?(?! (?:steigen|fliegen lassen|lassen)))(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "troll",
+   "(?:(?:ge)?brull(?:te|ten|t|en|end\\w*)|polter(?:t|te|ten)\\w*|donnernde stimme|baute sich (?:\\w+ )?auf|ragte (?:\\w+ )?auf|(?<!magen )(?<!bauch )knurr(?! (?:der |mein |ihr |sein |ihm )?(?:magen|bauch))\\w*|(?:ge)?bruller|schnaubte\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:troll(?:e|en|s)?|trollchen|oger(?:n|s)?|riese(?:n)?|riesin|menschenfresser\\w*|gigant\\w*)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "dino_growl",
+   "(?:(?<!magen )(?<!bauch )(?:ge)?knurr(?:te|ten|t|en|end\\w*)?(?! (?:der |mein |ihr |sein |ihm )?(?:magen|bauch))|(?:ge)?fletsch(?:te|ten|t|en|end\\w*))(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:(?:braun|eis|baby|teddy|honig|mama|papa|mutter|vater|tanz|grizzly|schwarz|panda)?(?:baren|barchen|barin|barinnen)|(?<!in )(?<!in der )(?<!an der )(?<!an die )(?<!die )(?<!eine )(?<!einer )(?:braun|eis|baby|teddy|honig|mama|papa|tanz|grizzly|schwarz|panda)?bar(?! ?bezahl| ?zahl| ?geld)|brummbar\\w*)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "penguin_honk",
+   "(?:pinguin(?:e|en|s)? (?:\\w+ )?(?:schrie|schrien|rief|riefen|tutete|tuteten)|tutete\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:pinguin(?:e|en|s|chen)?|pinguinbaby)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "sparkle",
+   "(?:(?:ge)?funkel\\w*|(?:ge)?glitzer\\w*|(?:ge)?schimmer\\w*|(?:ge)?flimmer\\w*|zauberstab\\w*|zauberspruch\\w*|abrakadabra|simsalabim|hokuspokus)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:zauber\\w*|fee(?:n)?|elfe(?:n)?|elfchen|magi(?:e|sch\\w*)|verzauber\\w*)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ],
+  [
+   "pumpkin_thump",
+   "(?:bums(?:te|ten)?|booms|plumps(?:te|ten)?|rums(?:te|ten)?|pardauz|wumm+|wums+|(?:ge)?bonk\\w*|dumpf\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   ""
+  ],
+  [
+   "candle_flicker",
+   "(?:(?:ge)?flacker\\w*|flackernd\\w*)(?! (?:gar |uberhaupt |auch |noch |schon |mehr )?(?:nicht|nie|niemals|nimmer)\\b)",
+   "(?:kerze(?:n|nlicht|nschein|nflamme|nstummel|nhalter)?|kerzchen)(?! (?:\\w+ )?(?:nicht|nie|niemals|nimmer)\\b)"
+  ]
+ ],
+ "not": "\\b(?:nicht|kein\\w*|nie|niemals|nimmer|ohne|nichts|niemand\\w*|nirgends\\w*|weder)(?: \\w+)?$|\\b(?:horte|horten|hort|hor|horst) (?:\\w+ )?auf(?: zu)?$|\\baufgehort (?:zu)?$",
+ "notClause": "\\b(?:nicht|kein\\w*|nie|niemals|nimmer|ohne|nichts|niemand\\w*|nirgends\\w*|nirgendwo|weder)\\b",
+ "like": "\\b(?:wie|als ob|als wenn)(?: \\w+)?$|\\bwie (?:ein|eine|einen|zwei|drei|vier|funf|sechs|sieben|zehn|hundert|tausend|viele|ganz|so|sehr|lauter|laute) \\w+$",
+ "clauseWord": "\\b(?:und|aber|doch|dann|denn|sondern|oder|als|da|wenn|weil|dass|obwohl|sobald|bis|nachdem)\\b",
+ "clauseMark": "[,;:]",
+ "troll": "\\b(?:troll(?:e|en|s)?|trollchen|oger(?:n|s)?|riese(?:n)?|riesin|menschenfresser\\w*|gigant\\w*)\\b",
+ "dino": "\\b(?:dinosaurier\\w*|dinos?|saurier\\w*|tyrannosaurus\\w*|t ?rex|drache(?:n)?)\\b",
+ "end": "(?:^|[.!?,;]\\s*)(?:und\\s+)?(?:(?:das|dies)\\s+(?:ist|war)\\s+)?(?:das\\s+)?ende(?:\\s+der\\s+(?:geschichte|erz[aä]hlung|m[aä]rchen))?[.!\\s]*$|ende gut,? alles gut[.!\\s]*$",
+ "endSaid": "\\bwenn sie nicht gestorben sind\\b|\\b(?:dann|so) leben sie (?:heute )?noch(?: heute)?$|\\bbis (?:an|zu) (?:ihr|sein|ihrem|seinem) (?:lebens)?ende\\b|\\bbis ans ende (?:ihrer|seiner|ihres|seines) (?:tage|lebens)\\b|\\bbis ans lebensende\\b|\\bbis zum lebensende\\b|\\b(?:schnipp|snipp|schnip) schnapp (?:schnurre|snurre|schnute|snute)\\b|\\b(?:mein|das) marchen ist (?:aus|zu ende|vorbei)\\b|\\b(?:dort|da) lauft eine maus\\b|\\bdie geschichte ist (?:aus|zu ende|vorbei|fertig)\\b|\\b(?:ich bin|wir sind) (?:jetzt |nun |damit )?(?:fertig|durch)(?: mit (?:dem|der|den|diesem|dieser) (?:vorlesen|geschichte|buch|marchen))?$|\\bfertig mit (?:dem|der) (?:vorlesen|geschichte|buch|marchen)\\b|\\bdas war (?:die geschichte|s|das ende)$|\\baus die maus$|\\bund damit ist (?:die geschichte|das marchen) (?:aus|zu ende)\\b",
+ "endAlone": "^(?:\\w+ )?(?:und )?(?:das (?:ist |war )?)?(?:das )?ende(?: der (?:geschichte|erzahlung|marchen))?$|^(?:und )?(?:das )?ende gut alles gut$",
+ "endAloneNot": [
+  "am",
+  "im",
+  "zum",
+  "vom",
+  "ans",
+  "bis",
+  "zu",
+  "an",
+  "in",
+  "von",
+  "nach",
+  "vor",
+  "bei",
+  "gegen",
+  "beim",
+  "zur",
+  "ab",
+  "um",
+  "am",
+  "dem",
+  "des"
+ ],
+ "reported": "\\b(?:sagte\\w*|sagt|rief\\w*|ruft|rufen|schrie\\w*|schreit|fragte\\w*|fragt|flusterte\\w*|antwortete\\w*|sprach\\w*|meinte\\w*|erwiderte\\w*|brullte\\w*|knurrte\\w*|befahl\\w*|bat|dachte\\w*|sang\\w*|zischte\\w*|kreischte\\w*|murmelte\\w*|stohnte\\w*|jammerte\\w*|seufzte\\w*|piepste\\w*|krahte\\w*|flehte\\w*|bettelte\\w*)\\b",
+ "stop": "^(?:(?:ok|okay|bitte|hey|so|jetzt|na|also|dyno|sage|penny|ihr|alle|spielzeuge|kinder)\\s+)*(?:stopp?|halt|ruhe|psst?|pscht|schh+|genug|schluss|aus|leise|still)(?:\\s+(?:bitte|jetzt|mal|ihr|alle|zusammen|schon|da|doch|nun))*$|\\b(?:sei|seid) (?:\\w+ )?(?:still|leise|ruhig)\\b|^(?:(?:ok|okay|bitte|hey|jetzt|so|na)\\s+)*(?:hor|hort|horen sie|horst du) (?:\\w+ )?auf(?: (?:zu )?(?:reden|sprechen|vorzulesen|lesen|erzahlen))?(?: bitte| jetzt)?$|^(?:(?:ok|okay|bitte|so|also)\\s+)*(?:das reicht|jetzt reicht s|es reicht|das reicht jetzt|das reicht mir|genug jetzt)(?: jetzt| bitte| mal| schon)?$|\\bnicht mehr (?:reden|sprechen|vorlesen)\\b|\\bhalt den mund\\b|\\bhalt die klappe\\b|\\bkannst du (?:bitte )?(?:aufhoren|stoppen|still sein|leise sein|ruhig sein)\\b|\\bkonnt ihr (?:bitte )?(?:alle )?(?:aufhoren|still sein|leise sein|ruhig sein)\\b|\\bbitte (?:alle )?(?:aufhoren|stoppen)\\b|^aufhoren(?: bitte)?$|\\bstopp? (?:bitte|jetzt|mal)\\b|\\bbitte stopp?\\b",
+ "stopNot": "\\b(?:\\w*haltestelle|\\w*stelle|stoppschild|stopp schild|stoppuhr|ruhepause|ruhe vor dem sturm|leise rieselt|stille nacht)\\b|\\bhalt machen\\b",
+ "stopMaxWords": 8,
+ "commandMaxWords": 5
+}

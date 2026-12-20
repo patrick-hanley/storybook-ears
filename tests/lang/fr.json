@@ -1,0 +1,1582 @@
+{
+ "cases": [
+  [
+   "Le tonnerre gronda au-dessus de la colline.",
+   [
+    "thunder"
+   ]
+  ],
+  [
+   "Un éclair déchira le ciel.",
+   [
+    "thunder"
+   ]
+  ],
+  [
+   "L'orage éclata en pleine nuit.",
+   [
+    "storm"
+   ]
+  ],
+  [
+   "Le petit lapin avait peur des tempêtes.",
+   [
+    "storm"
+   ]
+  ],
+  [
+   "Le ruisseau coulait doucement entre les pierres.",
+   [
+    "stream"
+   ]
+  ],
+  [
+   "Ils s'approchèrent de la rivière.",
+   [
+    "stream"
+   ]
+  ],
+  [
+   "L'eau ruisselait de la montagne.",
+   [
+    "stream"
+   ]
+  ],
+  [
+   "Les vaches broutaient tranquillement dans le pré.",
+   [
+    "cow",
+    "munch"
+   ]
+  ],
+  [
+   "Le lapin croqua une carotte.",
+   [
+    "munch"
+   ]
+  ],
+  [
+   "Le vieux pont branlant tremblait sous leurs pas.",
+   [
+    "bridge_creak",
+    "footsteps"
+   ]
+  ],
+  [
+   "Il pleuvait depuis le matin.",
+   [
+    "rain"
+   ]
+  ],
+  [
+   "Elle sauta par-dessus la flaque.",
+   [
+    "rain"
+   ]
+  ],
+  [
+   "Le vent se leva dans la nuit.",
+   [
+    "wind"
+   ]
+  ],
+  [
+   "Une brise légère caressait les arbres.",
+   [
+    "wind"
+   ]
+  ],
+  [
+   "Quelqu'un frappa à la porte.",
+   [
+    "knock"
+   ]
+  ],
+  [
+   "Toc, toc, toc, qui est là ?",
+   [
+    "knock"
+   ]
+  ],
+  [
+   "Elle appuya sur la sonnette.",
+   [
+    "doorbell"
+   ]
+  ],
+  [
+   "Ding dong, fit la porte d'entrée.",
+   [
+    "doorbell"
+   ]
+  ],
+  [
+   "Le fermier ouvrit le portail.",
+   [
+    "gate_creak"
+   ]
+  ],
+  [
+   "La grille grinça lentement.",
+   [
+    "gate_creak"
+   ]
+  ],
+  [
+   "La porte s'ouvrit en grinçant.",
+   [
+    "door_creak"
+   ]
+  ],
+  [
+   "Il ouvrit la porte de la cuisine.",
+   [
+    "door_creak"
+   ]
+  ],
+  [
+   "L'escalier craqua sous ses pieds.",
+   [
+    "door_creak"
+   ]
+  ],
+  [
+   "On entendit des pas dans le couloir.",
+   [
+    "footsteps"
+   ]
+  ],
+  [
+   "Elle monta à l'étage.",
+   [
+    "footsteps"
+   ]
+  ],
+  [
+   "Il avançait d'un pas lourd dans la forêt.",
+   [
+    "footsteps"
+   ]
+  ],
+  [
+   "Les oiseaux gazouillaient dans les arbres.",
+   [
+    "birds"
+   ]
+  ],
+  [
+   "Un rossignol chantait dans le jardin.",
+   [
+    "birds"
+   ]
+  ],
+  [
+   "Le petit oiseau piaillait dans son nid.",
+   [
+    "little_bird"
+   ]
+  ],
+  [
+   "Un oisillon pépia timidement.",
+   [
+    "little_bird"
+   ]
+  ],
+  [
+   "L'oiseau battit des ailes et s'envola.",
+   [
+    "birds",
+    "bird_wings"
+   ]
+  ],
+  [
+   "Le canard s'envola vers le lac.",
+   [
+    "bird_wings",
+    "duck"
+   ]
+  ],
+  [
+   "Elle s'approcha à pas de loup.",
+   [
+    "tiptoe"
+   ]
+  ],
+  [
+   "Le renard se faufila dans le poulailler.",
+   [
+    "tiptoe",
+    "hen"
+   ]
+  ],
+  [
+   "Il courut aussi vite qu'il put.",
+   [
+    "running"
+   ]
+  ],
+  [
+   "Les enfants s'enfuirent à toutes jambes.",
+   [
+    "running"
+   ]
+  ],
+  [
+   "Elle traversa les hautes herbes.",
+   [
+    "grass_swish"
+   ]
+  ],
+  [
+   "Les herbes bruissaient doucement.",
+   [
+    "grass_swish"
+   ]
+  ],
+  [
+   "Il tourna la clé dans la serrure.",
+   [
+    "key_lock"
+   ]
+  ],
+  [
+   "Elle ferma la porte à clé.",
+   [
+    "key_lock"
+   ]
+  ],
+  [
+   "Il claqua la porte derrière lui.",
+   [
+    "gate_slam"
+   ]
+  ],
+  [
+   "Le portail claqua avec fracas.",
+   [
+    "gate_slam",
+    "glass"
+   ]
+  ],
+  [
+   "Le vieux grand-père grommela dans sa barbe.",
+   [
+    "grumble"
+   ]
+  ],
+  [
+   "Le géant avala le petit bonhomme tout entier.",
+   [
+    "troll",
+    "gulp"
+   ]
+  ],
+  [
+   "Il dévora tout le gâteau.",
+   [
+    "gulp"
+   ]
+  ],
+  [
+   "Il lança la corde par-dessus le mur.",
+   [
+    "rope"
+   ]
+  ],
+  [
+   "Les cow-boys attrapaient les vaches au lasso.",
+   [
+    "cow",
+    "rope"
+   ]
+  ],
+  [
+   "Le petit chiot pleurnichait devant la porte.",
+   [
+    "dog",
+    "wolf_whimper"
+   ]
+  ],
+  [
+   "Hourra, crièrent les enfants.",
+   [
+    "hooray"
+   ]
+  ],
+  [
+   "La fanfare défila dans la rue.",
+   [
+    "marching_band"
+   ]
+  ],
+  [
+   "La fanfare joua pour le roi.",
+   [
+    "trumpet"
+   ]
+  ],
+  [
+   "Les soldats marchaient au pas cadencé.",
+   [
+    "marching"
+   ]
+  ],
+  [
+   "Dans la nuit, le hibou hulula.",
+   [
+    "owl"
+   ]
+  ],
+  [
+   "La chouette se posa sur la branche.",
+   [
+    "owl"
+   ]
+  ],
+  [
+   "Le chien aboya.",
+   [
+    "dog"
+   ]
+  ],
+  [
+   "Ouaf ouaf, fit le petit chiot.",
+   [
+    "dog"
+   ]
+  ],
+  [
+   "L'âne se mit à braire.",
+   [
+    "donkey"
+   ]
+  ],
+  [
+   "Hi han, fit le baudet.",
+   [
+    "donkey"
+   ]
+  ],
+  [
+   "Les vitres volèrent en éclats.",
+   [
+    "glass"
+   ]
+  ],
+  [
+   "Le chat miaula devant la fenêtre.",
+   [
+    "cat"
+   ]
+  ],
+  [
+   "Le chaton ronronnait sur le canapé.",
+   [
+    "cat"
+   ]
+  ],
+  [
+   "La vache meugla dans l'étable.",
+   [
+    "cow"
+   ]
+  ],
+  [
+   "Meuh, fit la vache.",
+   [
+    "cow"
+   ]
+  ],
+  [
+   "Le cochon grogna dans la porcherie.",
+   [
+    "pig"
+   ]
+  ],
+  [
+   "Les trois petits cochons dansaient.",
+   [
+    "pig"
+   ]
+  ],
+  [
+   "Les moutons bêlaient dans le pré.",
+   [
+    "sheep"
+   ]
+  ],
+  [
+   "L'agneau rejoignit sa mère.",
+   [
+    "sheep"
+   ]
+  ],
+  [
+   "Coin coin, fit le canard.",
+   [
+    "duck"
+   ]
+  ],
+  [
+   "Les canetons suivaient leur mère.",
+   [
+    "duck"
+   ]
+  ],
+  [
+   "La poule caqueta dans la cour.",
+   [
+    "hen"
+   ]
+  ],
+  [
+   "Cot cot cot, fit la petite poule rousse.",
+   [
+    "hen"
+   ]
+  ],
+  [
+   "L'oie cacarda bruyamment.",
+   [
+    "goose"
+   ]
+  ],
+  [
+   "Le dindon gloussa.",
+   [
+    "turkey",
+    "giggle"
+   ]
+  ],
+  [
+   "Un dindon se pavanait.",
+   [
+    "turkey"
+   ]
+  ],
+  [
+   "La chèvre bêla.",
+   [
+    "goat"
+   ]
+  ],
+  [
+   "Le vieux bouc dressa la tête.",
+   [
+    "goat"
+   ]
+  ],
+  [
+   "Clip clop, clip clop, les chevaux avançaient.",
+   [
+    "hooves"
+   ]
+  ],
+  [
+   "Le cheval partit au galop.",
+   [
+    "hooves"
+   ]
+  ],
+  [
+   "Le loup souffla sur la maison de paille.",
+   [
+    "wolf",
+    "puff"
+   ]
+  ],
+  [
+   "Je soufflerai, je soufflerai, et ta maison s'envolera !",
+   [
+    "puff"
+   ]
+  ],
+  [
+   "La petite fille lapa le lait.",
+   [
+    "slurp"
+   ]
+  ],
+  [
+   "Elle goûta la bouillie.",
+   [
+    "slurp"
+   ]
+  ],
+  [
+   "Les chevaliers croisèrent le fer.",
+   [
+    "sword"
+   ]
+  ],
+  [
+   "Il tira l'épée du fourreau.",
+   [
+    "sword"
+   ]
+  ],
+  [
+   "Un roulement de tambour retentit.",
+   [
+    "drum_roll"
+   ]
+  ],
+  [
+   "Les chasseurs tirèrent un coup de fusil.",
+   [
+    "timpani",
+    "hunting_horn"
+   ]
+  ],
+  [
+   "Le petit garçon battait du tambour.",
+   [
+    "drum"
+   ]
+  ],
+  [
+   "Un chasseur sonna du cor.",
+   [
+    "hunting_horn"
+   ]
+  ],
+  [
+   "Il joua du cor d'harmonie.",
+   [
+    "french_horn"
+   ]
+  ],
+  [
+   "Le berger jouait de la flûte.",
+   [
+    "flute"
+   ]
+  ],
+  [
+   "Le hautbois chantait doucement.",
+   [
+    "oboe"
+   ]
+  ],
+  [
+   "Elle joua de la clarinette.",
+   [
+    "clarinet"
+   ]
+  ],
+  [
+   "Il joua du basson.",
+   [
+    "bassoon"
+   ]
+  ],
+  [
+   "Les violons jouaient une valse.",
+   [
+    "strings"
+   ]
+  ],
+  [
+   "Le vélo passa dans la rue.",
+   [
+    "bicycle_bell"
+   ]
+  ],
+  [
+   "Drelin drelin, fit la sonnette du vélo.",
+   [
+    "bicycle_bell"
+   ]
+  ],
+  [
+   "Le vieux violoneux jouait un air de fête.",
+   [
+    "fiddle"
+   ]
+  ],
+  [
+   "Il joua du piano.",
+   [
+    "piano"
+   ]
+  ],
+  [
+   "Les charnières rouillées grincèrent.",
+   [
+    "rusty_squeak"
+   ]
+  ],
+  [
+   "Grand-mère se balançait dans son fauteuil à bascule.",
+   [
+    "rocking_chair"
+   ]
+  ],
+  [
+   "La fusée décolla dans un grand bruit.",
+   [
+    "rocket"
+   ]
+  ],
+  [
+   "Le petit garçon pleura toute la nuit.",
+   [
+    "cry"
+   ]
+  ],
+  [
+   "Elle fondit en larmes.",
+   [
+    "cry"
+   ]
+  ],
+  [
+   "Le feu de camp crépitait dans la nuit.",
+   [
+    "fire_crackle"
+   ]
+  ],
+  [
+   "Le poussin éclot ce matin-là.",
+   [
+    "hen",
+    "egg_crack"
+   ]
+  ],
+  [
+   "La coquille de l'œuf se fendit.",
+   [
+    "egg_crack"
+   ]
+  ],
+  [
+   "La branche craqua et se brisa en deux.",
+   [
+    "crack"
+   ]
+  ],
+  [
+   "Le vieux banc se brisa en mille morceaux.",
+   [
+    "crack"
+   ]
+  ],
+  [
+   "Le géant ronflait si fort que la terre tremblait.",
+   [
+    "troll",
+    "snore_big"
+   ]
+  ],
+  [
+   "Elle dormait à poings fermés.",
+   [
+    "snore_big"
+   ]
+  ],
+  [
+   "Les trompettes sonnèrent.",
+   [
+    "trumpet"
+   ]
+  ],
+  [
+   "Le roi passa dans le cortège.",
+   [
+    "trumpet"
+   ]
+  ],
+  [
+   "Un murmure parcourut la foule.",
+   [
+    "crowd"
+   ]
+  ],
+  [
+   "Tous les gens se turent.",
+   [
+    "crowd"
+   ]
+  ],
+  [
+   "Cocorico ! fit le coq au lever du jour.",
+   [
+    "rooster"
+   ]
+  ],
+  [
+   "Le coq chanta.",
+   [
+    "rooster"
+   ]
+  ],
+  [
+   "Une grenouille coassait dans la mare.",
+   [
+    "frog"
+   ]
+  ],
+  [
+   "Le crapaud sauta.",
+   [
+    "frog"
+   ]
+  ],
+  [
+   "Dans la nuit, le loup hurla.",
+   [
+    "wolf"
+   ]
+  ],
+  [
+   "Ouh ouh, hurla-t-il.",
+   [
+    "wolf"
+   ]
+  ],
+  [
+   "Le loup grogna et montra les crocs.",
+   [
+    "wolf_growl"
+   ]
+  ],
+  [
+   "Les abeilles bourdonnaient autour des fleurs.",
+   [
+    "bee"
+   ]
+  ],
+  [
+   "Bzzz, fit la guêpe.",
+   [
+    "bee"
+   ]
+  ],
+  [
+   "Le chien tomba dans la rivière.",
+   [
+    "dog",
+    "big_splash",
+    "stream"
+   ]
+  ],
+  [
+   "Le canard barbotait dans l'étang.",
+   [
+    "duck",
+    "splash"
+   ]
+  ],
+  [
+   "Les enfants sautèrent dans la piscine.",
+   [
+    "splash"
+   ]
+  ],
+  [
+   "L'eau bouillait dans la casserole.",
+   [
+    "bubbles"
+   ]
+  ],
+  [
+   "L'horloge sonna minuit.",
+   [
+    "clock_chime"
+   ]
+  ],
+  [
+   "Tic tac, faisait la vieille pendule.",
+   [
+    "clock"
+   ]
+  ],
+  [
+   "La cloche de l'école sonna.",
+   [
+    "school_bell"
+   ]
+  ],
+  [
+   "Tout le monde applaudit.",
+   [
+    "applause"
+   ]
+  ],
+  [
+   "Le petit ours bâilla.",
+   [
+    "dino_growl",
+    "yawn"
+   ]
+  ],
+  [
+   "Les enfants éclatèrent de rire.",
+   [
+    "giggle"
+   ]
+  ],
+  [
+   "Il soupira profondément.",
+   [
+    "sigh"
+   ]
+  ],
+  [
+   "La sorcière ricana.",
+   [
+    "witch_cackle"
+   ]
+  ],
+  [
+   "Bouh ! fit le fantôme.",
+   [
+    "ghost_boo"
+   ]
+  ],
+  [
+   "Le fantôme gémissait dans le grenier.",
+   [
+    "ghost_boo",
+    "ghost_moan"
+   ]
+  ],
+  [
+   "La sorcière remua sa potion.",
+   [
+    "witch_cackle",
+    "cauldron"
+   ]
+  ],
+  [
+   "Le corbeau croassa.",
+   [
+    "crow"
+   ]
+  ],
+  [
+   "Le squelette cliquetait dans l'ombre.",
+   [
+    "bones"
+   ]
+  ],
+  [
+   "Le chat feula dans la nuit.",
+   [
+    "cat",
+    "cat_yowl"
+   ]
+  ],
+  [
+   "Le serpent siffla dans l'herbe.",
+   [
+    "cat_hiss"
+   ]
+  ],
+  [
+   "L'orgue jouait dans la maison hantée.",
+   [
+    "spooky_organ"
+   ]
+  ],
+  [
+   "Le monstre eut un rire diabolique.",
+   [
+    "monster_laugh"
+   ]
+  ],
+  [
+   "Les chauves-souris volèrent hors de la grotte.",
+   [
+    "bats"
+   ]
+  ],
+  [
+   "Le dinosaure rugit.",
+   [
+    "dino_roar"
+   ]
+  ],
+  [
+   "Qui marche sur mon pont ? rugit le troll.",
+   [
+    "troll"
+   ]
+  ],
+  [
+   "L'ogre se mit en colère.",
+   [
+    "troll"
+   ]
+  ],
+  [
+   "L'ours gronda.",
+   [
+    "dino_growl"
+   ]
+  ],
+  [
+   "Le manchot glissa sur la glace.",
+   [
+    "penguin_honk"
+   ]
+  ],
+  [
+   "La fée agita sa baguette magique.",
+   [
+    "sparkle"
+   ]
+  ],
+  [
+   "Pan, fit la porte.",
+   []
+  ],
+  [
+   "Gronda le loup, les crocs en avant.",
+   [
+    "wolf_growl"
+   ]
+  ],
+  [
+   "Le loup hurla, puis le loup grogna.",
+   [
+    "wolf",
+    "wolf_growl"
+   ]
+  ],
+  [
+   "Boum ! Il tomba de sa chaise.",
+   [
+    "pumpkin_thump"
+   ]
+  ],
+  [
+   "La bougie vacillait dans le courant d'air.",
+   [
+    "candle_flicker"
+   ]
+  ],
+  [
+   "Le loup hurla, le chien aboya, le chat miaula et le coq chanta.",
+   [
+    "wolf",
+    "dog",
+    "cat",
+    "rooster"
+   ]
+  ],
+  [
+   "Il pleuvait et le tonnerre gronda.",
+   [
+    "rain",
+    "thunder"
+   ]
+  ],
+  [
+   "Le chien aboya, puis il courut vers la rivière.",
+   [
+    "dog",
+    "running",
+    "stream"
+   ]
+  ],
+  [
+   "Le chien n'aboya pas.",
+   []
+  ],
+  [
+   "Le chat ne miaula jamais.",
+   []
+  ],
+  [
+   "Il n'y avait pas de chien dans la maison.",
+   []
+  ],
+  [
+   "Elle n'avait pas peur du loup.",
+   []
+  ],
+  [
+   "Il ne pleuvait plus, mais le vent soufflait.",
+   [
+    "wind"
+   ]
+  ],
+  [
+   "Le coq n'a pas chanté, et le chien aboya.",
+   [
+    "dog"
+   ]
+  ],
+  [
+   "Il entra sans frapper à la porte.",
+   []
+  ],
+  [
+   "Sa voix était comme le tonnerre.",
+   []
+  ],
+  [
+   "Elle fit demi-tour et pleura de joie.",
+   [
+    "cry"
+   ]
+  ],
+  [
+   "Il hurlait comme un loup.",
+   [
+    "wolf"
+   ]
+  ],
+  [
+   "Elle courait comme le vent.",
+   [
+    "running"
+   ]
+  ],
+  [
+   "Il dormait sans ronfler.",
+   []
+  ],
+  [
+   "Ce soir-là, personne n'entendit le hibou.",
+   []
+  ],
+  [
+   "Il mit son manteau et alla à l'école.",
+   []
+  ],
+  [
+   "Elle but un verre de lait.",
+   []
+  ],
+  [
+   "Maman prépara le dîner.",
+   []
+  ],
+  [
+   "Il y avait une fois un roi très gentil.",
+   []
+  ],
+  [
+   "Ils habitaient dans une petite maison au bord de la mer.",
+   []
+  ],
+  [
+   "Le soleil brillait et le ciel était bleu.",
+   []
+  ],
+  [
+   "Le gros nuage passa lentement.",
+   []
+  ],
+  [
+   "Il tira la chaise et s'assit à table.",
+   []
+  ],
+  [
+   "Pierre prit son livre et s'en alla.",
+   []
+  ],
+  [
+   "Un jour, une petite fille nommée Léa se promenait dans le bois.",
+   []
+  ],
+  [
+   "Elle regarda le ciel étoilé et sourit.",
+   []
+  ]
+ ],
+ "ends": [
+  "Fin.",
+  "Et voilà, c'est la fin.",
+  "C'est la fin de l'histoire.",
+  "Et ils vécurent heureux et eurent beaucoup d'enfants.",
+  "Mon conte est fini.",
+  "Voilà, mon compte est fini.",
+  "Cric, crac, mon conte est fini.",
+  "L'histoire est finie.",
+  "Et c'est ainsi que se termine l'histoire.",
+  "Fin",
+  "La fin.",
+  "Ainsi se termine l'histoire."
+ ],
+ "notEnds": [
+  "Ils arrivèrent à la fin du chemin.",
+  "À la fin, le loup s'enfuit.",
+  "Le loup avait faim.",
+  "Il alla jusqu'au bout de la route.",
+  "La fin de la forêt était proche.",
+  "Il y avait une fois un roi.",
+  "Ce n'est pas la fin du monde, dit le renard.",
+  "Il avait un couteau très fin.",
+  "Elle chantait jusqu'à la fin du jour.",
+  "Le conte commença ainsi."
+ ],
+ "stops": [
+  "Stop !",
+  "Arrête !",
+  "Arrêtez !",
+  "Chut !",
+  "Silence !",
+  "Tais-toi !",
+  "Taisez-vous !",
+  "Ça suffit !",
+  "Stop, s'il te plaît.",
+  "Silence, s'il vous plaît.",
+  "OK arrête de parler."
+ ],
+ "notStops": [
+  "« Stop ! » cria le loup.",
+  "« Arrête ! » dit la petite fille.",
+  "Ils attendaient à l'arrêt de bus.",
+  "Un silence de mort tomba sur la forêt.",
+  "Le renard s'arrêta devant la porte.",
+  "Chut, murmura la maman, bébé dort.",
+  "Assez grand pour porter un sac, le petit garçon partit.",
+  "Il s'arrêta au panneau stop.",
+  "La rivière chutait en cascade."
+ ],
+ "stories": {
+  "bremen": [
+   [
+    "Un homme avait un âne qui avait porté des sacs au moulin pendant de longues années.",
+    5,
+    [
+     "donkey"
+    ]
+   ],
+   [
+    "Sur la route, il trouva un chien de chasse, couché au bord du chemin, l'air bien fatigué.",
+    5,
+    [
+     "dog"
+    ]
+   ],
+   [
+    "Puis ils arrivèrent près d'un chat, assis sur le chemin, avec une mine triste comme un jour de pluie.",
+    5,
+    [
+     "cat"
+    ]
+   ],
+   [
+    "Un coq était perché sur la barrière et chantait de toutes ses forces.",
+    6,
+    [
+     "rooster"
+    ]
+   ],
+   [
+    "Ils aperçurent une lumière au loin et marchèrent vers elle.",
+    4,
+    []
+   ],
+   [
+    "Dans la maison, des voleurs étaient assis autour d'une table couverte de bonnes choses.",
+    4,
+    []
+   ],
+   [
+    "L'âne brailla, le chien aboya, le chat miaula, et le coq chanta.",
+    10,
+    [
+     "donkey",
+     "dog",
+     "cat",
+     "rooster"
+    ]
+   ],
+   [
+    "Alors ils se jetèrent par la fenêtre, et les vitres volèrent en éclats.",
+    5,
+    [
+     "glass"
+    ]
+   ],
+   [
+    "Et les quatre musiciens vécurent heureux dans la maison.",
+    4,
+    []
+   ],
+   [
+    "Voilà, c'est la fin de l'histoire.",
+    4,
+    []
+   ]
+  ],
+  "billy_goats": [
+   [
+    "Il était une fois trois boucs, et ils s'appelaient tous les trois Bourru.",
+    5,
+    [
+     "goat"
+    ]
+   ],
+   [
+    "Sur le chemin, il y avait un pont à traverser au-dessus d'un ruisseau.",
+    4,
+    [
+     "stream"
+    ]
+   ],
+   [
+    "Sous le pont vivait un grand troll très laid, avec des yeux gros comme des soucoupes.",
+    5,
+    [
+     "troll"
+    ]
+   ],
+   [
+    "Le plus petit des boucs Bourru passa le premier pour traverser le pont.",
+    5,
+    [
+     "goat"
+    ]
+   ],
+   [
+    "Trip, trap, trip, trap, faisait le pont.",
+    5,
+    [
+     "hooves"
+    ]
+   ],
+   [
+    "Qui trotte sur mon pont ? rugit le troll.",
+    5,
+    [
+     "troll"
+    ]
+   ],
+   [
+    "Oh, ce n'est que moi, le tout petit bouc Bourru, dit le bouc d'une toute petite voix.",
+    5,
+    [
+     "goat"
+    ]
+   ],
+   [
+    "Puis vint le grand bouc Bourru, trip, trap, trip, trap, et le pont grinça sous lui.",
+    8,
+    [
+     "goat",
+     "hooves",
+     "door_creak"
+    ]
+   ],
+   [
+    "Il se jeta sur le troll et le lança dans la rivière.",
+    6,
+    [
+     "troll",
+     "big_splash",
+     "stream"
+    ]
+   ],
+   [
+    "Ainsi finit le conte du pont.",
+    4,
+    []
+   ],
+   [
+    "Fin.",
+    4,
+    []
+   ]
+  ],
+  "three_pigs": [
+   [
+    "Il y avait une vieille truie avec trois petits cochons.",
+    5,
+    [
+     "pig"
+    ]
+   ],
+   [
+    "Le premier petit cochon construisit sa maison en paille.",
+    5,
+    [
+     "pig"
+    ]
+   ],
+   [
+    "Bientôt arriva un loup, qui frappa à la porte.",
+    6,
+    [
+     "wolf",
+     "knock"
+    ]
+   ],
+   [
+    "Petit cochon, petit cochon, laisse-moi entrer.",
+    5,
+    [
+     "pig"
+    ]
+   ],
+   [
+    "Non, non, pas par les poils de mon menton.",
+    4,
+    []
+   ],
+   [
+    "Alors je soufflerai, je soufflerai, et ta maison s'envolera !",
+    5,
+    [
+     "puff"
+    ]
+   ],
+   [
+    "Alors il souffla et il souffla encore, et la maison s'envola.",
+    5,
+    [
+     "puff"
+    ]
+   ],
+   [
+    "Le troisième petit cochon construisit sa maison en briques.",
+    5,
+    [
+     "pig"
+    ]
+   ],
+   [
+    "Le loup souffla et souffla, mais il ne put pas faire tomber la maison.",
+    6,
+    [
+     "wolf",
+     "puff"
+    ]
+   ],
+   [
+    "Le petit cochon accrocha une marmite pleine d'eau au-dessus d'un grand feu.",
+    5,
+    [
+     "pig"
+    ]
+   ],
+   [
+    "Le loup descendit par la cheminée et tomba dans la marmite avec un grand plouf.",
+    6,
+    [
+     "wolf",
+     "splash"
+    ]
+   ],
+   [
+    "Et le petit cochon vécut heureux pour toujours.",
+    5,
+    [
+     "pig"
+    ]
+   ],
+   [
+    "Ainsi se termine l'histoire.",
+    4,
+    []
+   ]
+  ],
+  "three_bears": [
+   [
+    "Il était une fois trois ours qui vivaient ensemble dans une maison au milieu des bois.",
+    5,
+    [
+     "dino_growl"
+    ]
+   ],
+   [
+    "Ils firent de la bouillie pour leur petit déjeuner et la versèrent dans leurs bols.",
+    5,
+    [
+     "slurp"
+    ]
+   ],
+   [
+    "Une petite fille nommée Boucle d'Or arriva à la maison et frappa à la porte.",
+    5,
+    [
+     "knock"
+    ]
+   ],
+   [
+    "Elle goûta la bouillie du petit ours et la mangea jusqu'à la dernière cuillerée.",
+    6,
+    [
+     "slurp",
+     "dino_growl"
+    ]
+   ],
+   [
+    "Puis elle s'assit sur la petite chaise, et elle se brisa en mille morceaux.",
+    5,
+    [
+     "crack"
+    ]
+   ],
+   [
+    "Puis Boucle d'Or monta à l'étage et s'endormit profondément dans le petit lit.",
+    6,
+    [
+     "footsteps",
+     "snore_big"
+    ]
+   ],
+   [
+    "Quelqu'un a mangé ma bouillie, dit le gros ours de sa grosse voix rauque.",
+    6,
+    [
+     "slurp",
+     "dino_growl"
+    ]
+   ],
+   [
+    "Quelqu'un s'est assis sur ma chaise et l'a cassée en mille morceaux, s'écria le petit ours.",
+    6,
+    [
+     "crack",
+     "dino_growl"
+    ]
+   ],
+   [
+    "Boucle d'Or se réveilla, sauta par la fenêtre et s'enfuit en courant.",
+    4,
+    [
+     "running"
+    ]
+   ],
+   [
+    "Fin.",
+    4,
+    []
+   ]
+  ],
+  "henny_penny": [
+   [
+    "Un jour, Poulette Penny picorait du maïs dans la cour quand, paf, un gland lui tomba sur la tête.",
+    6,
+    [
+     "hen",
+     "pumpkin_thump"
+    ]
+   ],
+   [
+    "Mon Dieu, dit Poulette Penny, le ciel me tombe sur la tête, je dois aller le dire au roi.",
+    5,
+    [
+     "hen"
+    ]
+   ],
+   [
+    "Elle s'en alla jusqu'à ce qu'elle rencontre le coq Coquet.",
+    5,
+    [
+     "rooster"
+    ]
+   ],
+   [
+    "Puis ils rencontrèrent le canard Bavard.",
+    5,
+    [
+     "duck"
+    ]
+   ],
+   [
+    "Puis ils rencontrèrent l'oie Gaie.",
+    5,
+    [
+     "goose"
+    ]
+   ],
+   [
+    "Puis ils rencontrèrent le dindon Pompon.",
+    5,
+    [
+     "turkey"
+    ]
+   ],
+   [
+    "Alors ils continuèrent tous ensemble jusqu'à ce qu'ils rencontrent le renard Fripon.",
+    4,
+    []
+   ],
+   [
+    "Le renard Fripon dit : je connais le bon chemin, voulez-vous que je vous le montre ?",
+    4,
+    []
+   ],
+   [
+    "Ils entrèrent dans un trou sombre et étroit, la porte de la tanière du renard.",
+    4,
+    []
+   ],
+   [
+    "Poulette Penny fit demi-tour et rentra chez elle en courant, et elle ne dit jamais au roi que le ciel tombait.",
+    5,
+    [
+     "hen",
+     "running"
+    ]
+   ],
+   [
+    "Voilà, l'histoire est finie.",
+    4,
+    []
+   ]
+  ],
+  "emperor": [
+   [
+    "Il y a bien longtemps vivait un empereur qui aimait tant les beaux habits qu'il dépensait tout son argent pour eux.",
+    4,
+    []
+   ],
+   [
+    "Un jour, deux escrocs arrivèrent et dirent qu'ils savaient tisser la plus belle étoffe qu'on puisse imaginer.",
+    4,
+    []
+   ],
+   [
+    "Alors l'empereur avança dans le cortège, sous son magnifique baldaquin.",
+    6,
+    [
+     "trumpet"
+    ]
+   ],
+   [
+    "Tous les gens dans la rue disaient : comme les habits neufs de l'empereur sont beaux !",
+    6,
+    [
+     "crowd"
+    ]
+   ],
+   [
+    "Mais il n'a rien sur lui, dit un petit enfant.",
+    4,
+    []
+   ],
+   [
+    "Et l'un chuchota à l'autre ce que l'enfant avait dit.",
+    6,
+    [
+     "crowd"
+    ]
+   ],
+   [
+    "Mais il n'a rien sur lui, s'écria enfin tout le peuple.",
+    6,
+    [
+     "crowd"
+    ]
+   ],
+   [
+    "Et les chambellans marchèrent derrière lui, portant la traîne qui n'était pas là.",
+    4,
+    []
+   ],
+   [
+    "Et ils vécurent heureux et eurent beaucoup d'enfants.",
+    4,
+    []
+   ]
+  ]
+ }
+}

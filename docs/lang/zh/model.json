@@ -1,0 +1,20 @@
+{
+ "files": {
+  "encoder.onnx": [
+   "encoder.onnx"
+  ],
+  "decoder.onnx": [
+   "decoder.onnx"
+  ],
+  "joiner.onnx": [
+   "joiner.onnx"
+  ],
+  "tokens.txt": [
+   "tokens.txt"
+  ]
+ },
+ "bytes": 76321340,
+ "model": "sherpa-onnx-streaming-zipformer-multi-zh-hans-int8-2023-12-13",
+ "licence": "Zipformer multi-zh-hans (k2-fsa / icefall), Apache 2.0",
+ "source": "https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-multi-zh-hans-2023-12-12"
+}

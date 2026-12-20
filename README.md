@@ -153,6 +153,30 @@ Not measured yet: ten minutes without a reload, any Android phone, and a person'
 
 `docs/proof/` is the check to open on a real phone. On the main page, `?type=1` adds a box to type a sentence and shows the wait from the last word to the sound; `?type=only` does the same with no microphone; `?ec=0` turns echo cancellation off; `?show=paused` draws one state.
 
+## Other languages (Dec 19 2026)
+
+The screens are in 16 languages (`docs/i18n.js`, sound names in `docs/sound-names.js`): English, Spanish, Chinese, Hindi, Arabic, French, Portuguese, Bengali, Russian, Japanese, German, Korean, Indonesian, Swahili, Turkish and Vietnamese. The page takes `?lang=xx`, then the choice saved on the phone, then the phone's own language, then English; a globe button changes it.
+
+It listens in six of them. Each has its own recogniser (`docs/lang/<code>/`, fetched in place of the English one, kept on the phone after) and its own words for the same sounds (`docs/lang/<code>/rules.json`, run by the same `docs/rules.js`). In the other ten the page says it understands English stories for now.
+
+The six test stories, retold in each language (`tests/lang/<code>.json`), spoken by this Mac's own voice for the language into a file, heard by that language's recogniser, then put through the rules and the player's timing:
+
+| Language | First visit fetches | Sounds, words typed exactly | Sounds, as heard | Endings heard |
+|---|---|---|---|---|
+| Spanish | 171 MB | 47 of 61 | 47 | 6 of 6 |
+| German | 86 MB | 48 of 62 | 47 | 6 of 6 |
+| Russian | 43 MB | 47 of 61 | 44 | 6 of 6 |
+| Chinese (Mandarin, Simplified) | 91 MB | 49 of 62 | 40 | 6 of 6 |
+| French | 86 MB | 48 of 62 | 31 | 6 of 6 |
+
+The typed column is the most each can score; the rest are held back by the repeat rules, as in English (47 of 61). French hears about half: its recogniser mis-heard this voice often ("troll" as "toile", "frappa" as "ne repas").
+
+One Spanish story (Bremen) through the main page's real microphone path in a hidden Chrome (`tools/story_check.mjs` with `&lang=es`): 8 of 9 sounds, the ending caught at "colorín colorado", 765 ms from last word to sound.
+
+Not done: no native speaker has read the translations or the word rules; no language but English has run on a real phone, and the 171 MB Spanish model may be too much for an older one; no person's voice in any of them. Hindi, Arabic, Portuguese, Bengali, Japanese, Korean, Indonesian, Swahili, Turkish and Vietnamese have no listening yet (for some there is no small on-phone recogniser to use).
+
+Adding a language: put its recogniser's files and a `model.json` in `docs/lang/<code>/`, write `rules.json` beside it and `tests/lang/<code>.json`, and add it to `LISTENS` in `docs/i18n.js`. `node --test` checks the rest.
+
 ## Working with no connection
 
 `docs/sw.js` keeps the page, the listening model and every sound on the phone after the first visit. It reads `docs/version.js`, which `tools/sync.py` rewrites, so run the sync after changing anything in `docs/` or phones keep the old page.

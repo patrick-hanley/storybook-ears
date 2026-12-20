@@ -4,7 +4,7 @@ importScripts('version.js');
 const PAGE = `page-${self.VERSION}`;
 const MODEL = 'ears-model-1';             // the same name as in app.js; change it only when docs/asr changes
 const SOUNDS = 'ears-sounds-1';           // kept from one version of the page to the next
-const FILES = ['./', 'app.css', 'app.js', 'rules.js', 'player.js', 'hear.js', 'hear-worker.js', 'mic-worklet.js', 'rules.json', 'hotwords.txt',
+const FILES = ['./', 'app.css', 'app.js', 'rules.js', 'i18n.js', 'sound-names.js', 'player.js', 'hear.js', 'hear-worker.js', 'mic-worklet.js', 'rules.json', 'hotwords.txt',
   'sounds.json', 'version.js', 'credits.html', 'manifest.webmanifest', 'icon.svg', 'icon-180.png',
   'fonts/grenze-gotisch.woff2', 'fonts/grenze.woff2'];
 
@@ -19,7 +19,8 @@ self.addEventListener('activate', (e) => {
     .then(() => self.clients.claim()));
 });
 
-const home = (path) => (path.includes('/asr/') ? MODEL : path.includes('/snd/') ? SOUNDS : PAGE);
+const LANG = 'ears-lang-1';               // other languages' models; their word lists (rules.json) go with the page
+const home = (path) => (path.includes('/asr/') ? MODEL : path.includes('/snd/') ? SOUNDS : /\/lang\/\w+\/(?:\w+\.onnx(?:\.\d+)?|tokens\.txt)$/.test(path) ? LANG : PAGE);
 
 // From the phone if it is there; otherwise fetched, and kept. `wait` holds this worker alive until the keeping is done.
 async function kept(request, name, wait, anySearch = false) {
