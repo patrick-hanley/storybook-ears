@@ -9,8 +9,11 @@ const marks = JSON.parse(readFileSync(`${dir}/${name}.json`));
 const total = marks.at(-1).end + 5;
 const chrome = spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', ['--headless=new', `--remote-debugging-port=${port}`, `--user-data-dir=${mkdtempSync(tmpdir() + '/story-check-')}`, '--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', `--use-file-for-fake-audio-capture=${dir}/${name}.wav%noloop`, '--disable-features=AudioServiceSandbox,AudioServiceOutOfProcess', '--autoplay-policy=no-user-gesture-required', '--mute-audio', 'about:blank'], { stdio: 'ignore' });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-await sleep(2500);
-const tabs = await (await fetch(`http://127.0.0.1:${port}/json`)).json();
+let tabs = null;
+for (let i = 0; i < 40 && !tabs; i++) {     // Chrome can take a while to open its port
+  await sleep(500);
+  tabs = await fetch(`http://127.0.0.1:${port}/json`).then((r) => r.json(), () => null);
+}
 const ws = new WebSocket(tabs.find((t) => t.type === 'page').webSocketDebuggerUrl);
 await new Promise((r) => (ws.onopen = r));
 let id = 0; const waiters = new Map();

@@ -1,0 +1,21 @@
+{
+ "files": {
+  "encoder.onnx": [
+   "encoder.onnx.0",
+   "encoder.onnx.1"
+  ],
+  "decoder.onnx": [
+   "decoder.onnx"
+  ],
+  "joiner.onnx": [
+   "joiner.onnx"
+  ],
+  "tokens.txt": [
+   "tokens.txt"
+  ]
+ },
+ "bytes": 136883520,
+ "model": "sherpa-onnx-nemo-streaming-fast-conformer-transducer-en-80ms-int8",
+ "licence": "NVIDIA NeMo stt_en_fastconformer_hybrid_large_streaming_multi, CC BY 4.0",
+ "source": "https://huggingface.co/nvidia/stt_en_fastconformer_hybrid_large_streaming_multi"
+}

@@ -153,6 +153,22 @@ Not measured yet: ten minutes without a reload, any Android phone, and a person'
 
 `docs/proof/` is the check to open on a real phone. On the main page, `?type=1` adds a box to type a sentence and shows the wait from the last word to the sound; `?type=only` does the same with no microphone; `?ec=0` turns echo cancellation off; `?show=paused` draws one state.
 
+### The phone's own dictation, and a larger model to try (Dec 22 2026)
+
+On an iPhone the small model writes non-words where it is unsure ("hanny penny"). Two things to try against it, both on the page:
+
+- **The phone's own dictation.** Under the big button, "Try the phone's own listening" asks first (the voice then goes to Apple or Google), then listens with the browser's dictation instead of the page's model. "Use this page's listening" goes back. The choice lasts for the visit. Not yet measured on a phone, and whether an iPhone plays the sounds out loud while it dictates is not known.
+- **A larger English model**, NVIDIA's streaming FastConformer (80 ms, int8, 137 MB in `docs/lang/big`, 152 MB with the engine), at `?model=big`. It is fetched as files, the way another language's model is.
+
+The six stories as recorded by the iPhone's microphone (echo cancellation on), played into the main page in a hidden Chrome on the Intel Mac:
+
+| Model | Sounds, of 61 | Extra | "The end" | Last word to sound |
+|---|---|---|---|---|
+| Small (the default) | 43 | 3 | 6 of 6 | about 0.6 s |
+| Larger (`?model=big`) | 41 | 0 | 6 of 6 | about 1.1 s |
+
+So through the page the larger model is no better at the sounds and twice as slow to answer; it does write cleaner words. Not tried on a phone: 137 MB may be too much for Safari there.
+
 ## Other languages (Dec 19 2026)
 
 The screens are in 16 languages (`docs/i18n.js`, sound names in `docs/sound-names.js`): English, Spanish, Chinese, Hindi, Arabic, French, Portuguese, Bengali, Russian, Japanese, German, Korean, Indonesian, Swahili, Turkish and Vietnamese. The page takes `?lang=xx`, then the choice saved on the phone, then the phone's own language, then English; a globe button changes it.

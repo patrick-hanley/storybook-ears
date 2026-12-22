@@ -6,6 +6,7 @@ import { loadEars, makeAudio } from './hear.js';
 import { LANGS, LISTENS, pick, dirOf, t, soundName, saved, save } from './i18n.js';
 
 const MODEL_CACHE = 'ears-model-1', LANG_CACHE = 'ears-lang-1';          // the same names as in sw.js
+const BIG_MB = 152;                          // the larger English recogniser and the 15 MB engine
 const ask = new URLSearchParams(location.search);
 const typing = ask.has('type');              // the check mode: type a sentence, see how long the sound took
 const $ = (id) => document.getElementById(id);
@@ -26,6 +27,7 @@ const STATES = {
   nomic: { say: 'nomic', more: 'nomicMore', go: 'again' },
   offline: { say: 'offline', more: 'offlineMore', go: 'again' },
   offer: { say: 'noEars', more: 'offerMore', go: 'useDictation', other: 'keepVoice' },
+  swap: { say: 'phoneEars', more: 'swapMore', go: 'useDictation', other: 'keepVoice' },     // the reader asked to try the phone's own dictation
   declined: { say: 'declined', more: 'declinedMore', other: 'dictationAfter' },
   cannot: { say: 'noEars', more: 'cannotMore' },
   end: { say: 'end', more: 'endMore', go: 'again', wide: true },
@@ -38,8 +40,11 @@ let lang = pick(location.search, saved(), navigator.languages || [navigator.lang
 // The language the listening works in: the page's own where its stories are understood, English anywhere else.
 // English's model is built in (docs/asr); another language's is its own files (docs/lang/<code>), fetched instead.
 const hears = (code) => (LISTENS[code] ? code : 'en');
-const modelMb = () => LISTENS[hears(lang)];
-const modelFile = () => (hears(lang) === 'en' ? 'asr/sherpa-onnx-wasm-main-asr.data' : `lang/${hears(lang)}/tokens.txt`);     // the last one fetched
+// ?model=big tries a larger English recogniser (docs/lang/big), fetched as files the way another language's is.
+const big = ask.get('model') === 'big' && hears(lang) === 'en';
+const pack = () => (big ? 'big' : hears(lang) === 'en' ? null : hears(lang));     // the folder of the model to fetch; null is the built-in English
+const modelMb = () => (big ? BIG_MB : LISTENS[hears(lang)]);
+const modelFile = () => (pack() ? `lang/${pack()}/tokens.txt` : 'asr/sherpa-onnx-wasm-main-asr.data');     // the last one fetched
 let model = null;                            // { base, files, bytes } for loadEars; null is the built-in English
 const T = (id, vars) => t(lang, id, { mb: modelMb(), ...vars });
 const joined = (a, b) => (lang === 'zh' || lang === 'ja' ? a + b : `${a} ${b}`);
@@ -52,6 +57,10 @@ let shown = false, state = 'ready', rules, timing, sounds, player, audio, ears, 
 let moreId = null, lagLine = () => T('lagNone');      // what the line under the moon and the timing line say, kept to be said again in another language
 const OPEN = ['listening', 'waking', 'fetching'];      // the states with the microphone open
 let lock = null, lastWords = 0, idleTimer = null, sayTimer = null, played = false, agreed = false, pending = null;
+let home = 'ready';                          // where the page rests before it listens: 'first' until the model is kept
+const RESTING = ['first', 'ready', 'end', 'stopped', 'idle'];
+// The switch under the big button: try the phone's own dictation, or go back to this page's listening.
+const swapId = (name) => (RESTING.includes(name) && Dictation && !typing ? (agreed ? 'usePage' : 'tryPhone') : null);
 const lags = [];
 
 // The big line is sized so its longest word fits the screen: --words is that word's width in half-ems (a Chinese or Japanese character is two; Indian scripts count their marks).
@@ -76,10 +85,11 @@ function show(name, override) {
   go.disabled = !!s.busy;
   go.style.setProperty('--done', 0);
   $('golabel').textContent = s.busy ? T('mbOf', { done: 0, total: modelMb() }) : s.go ? T(s.go) : '';
-  other.hidden = !s.other;
-  other.textContent = s.other ? T(s.other) : '';
-  $('promise').textContent = T(name === 'offer' || dictation ? 'away' : 'here');
-  $('recordings').hidden = OPEN.includes(name) || name === 'offer';
+  const otherId = s.other || swapId(name);
+  other.hidden = !otherId;
+  other.textContent = otherId ? T(otherId) : '';
+  $('promise').textContent = T(name === 'offer' || name === 'swap' || agreed ? 'away' : 'here');
+  $('recordings').hidden = OPEN.includes(name) || name === 'offer' || name === 'swap';
   $('langbtn').hidden = OPEN.includes(name);          // never while the microphone is open
   if (name !== 'listening') {
     heard.textContent = '';
@@ -144,6 +154,7 @@ function onEars(m) {
     go.style.setProperty('--done', m.total ? m.loaded / m.total : 0);
   } else if (m.type === 'ready') {
     earsReady = true;
+    home = 'ready';
     if (state === 'fetching' || state === 'waking') listening();     // away from the page, pause() has already closed the microphone
     if (navigator.serviceWorker?.controller) navigator.serviceWorker.controller.postMessage({ type: 'sounds', names: Object.keys(sounds) });
   } else if (m.type === 'leaning') {
@@ -298,9 +309,19 @@ go.onclick = () => {
   if (!rules) location.reload();
   else if (state === 'listening') stop('stopped');
   else if (state === 'offer') dictate();
-  else if (!STATES[state].busy) start({ again: state === 'paused' || state === 'silent' });
+  else if (state === 'swap') {
+    agreed = true;
+    start();
+  } else if (!STATES[state].busy) start({ again: state === 'paused' || state === 'silent' });
 };
-other.onclick = () => (state === 'offer' ? show('declined') : dictate());
+other.onclick = () => {
+  if (state === 'offer') show('declined');
+  else if (state === 'declined') dictate();
+  else if (state === 'swap' || agreed) {   // no after all, or back to this page's own listening
+    agreed = false;
+    show(home);
+  } else show('swap');
+};
 document.addEventListener('visibilitychange', () => document.hidden && pause());
 // Before it listens, a tap anywhere on the stage starts it: nobody should have to aim.
 stage.onclick = (e) => stage.classList.contains('wide') && !e.target.closest('button, a, form') && go.click();
@@ -382,20 +403,21 @@ apply();
 
 async function begin() {
   try {
-    const code = hears(lang), own = code === 'en' ? [] : [`lang/${code}/rules.json`, `lang/${code}/model.json`];
+    const code = hears(lang), own = big ? ['rules.json', 'lang/big/model.json'] : code === 'en' ? [] : [`lang/${code}/rules.json`, `lang/${code}/model.json`];
     const [r, s, words, files] = await Promise.all(['rules.json', 'sounds.json', ...own].map((f) => fetch(f).then((x) => x.json())));
     sounds = s;
     timing = r.timing;
     // Another language brings its own words; how long sounds last and how often they come back are the toys' own.
-    rules = makeRules(words ? { ...words, timing: r.timing, borrows: r.borrows } : r);     // throws on a phone too old for the sound words (before iOS 16.4)
-    if (files) model = { base: `lang/${code}/`, files: files.files, bytes: files.bytes };
+    rules = makeRules(words && !big ? { ...words, timing: r.timing, borrows: r.borrows } : r);     // throws on a phone too old for the sound words (before iOS 16.4)
+    if (files) model = { base: `lang/${pack()}/`, files: files.files, bytes: files.bytes };
   } catch (e) {
     return show(e instanceof SyntaxError ? 'cannot' : 'offline', e instanceof SyntaxError ? 'oldPhone' : 'loadFail');
   }
   if (navigator.serviceWorker) navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {});
   $('typed').hidden = !typing;
   const kept = window.caches && await caches.open(model ? LANG_CACHE : MODEL_CACHE).then((c) => c.match(new URL(modelFile(), location.href)), () => null);
-  show(STATES[ask.get('show')] ? ask.get('show') : kept ? 'ready' : 'first');     // ?show=paused draws one state, for checking the look
+  home = kept ? 'ready' : 'first';
+  show(STATES[ask.get('show')] ? ask.get('show') : home);     // ?show=paused draws one state, for checking the look
   if (ask.get('heard')) heard.textContent = ask.get('heard');
   if (ask.get('level')) stage.style.setProperty('--level', ask.get('level'));
   if (ask.get('sound')) {
