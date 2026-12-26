@@ -3,7 +3,7 @@ The phone runs the page in Safari with its own microphone; this only taps Start,
 Phone: Settings, Apps, Safari, Advanced, Web Inspector on. Leave it unlocked beside the speakers with Safari in front.
 Run: python3 tools/phone_check.py <page url> <clips folder> <story> [query]     (needs: pip install pymobiledevice3)
      python3 tools/phone_check.py <page url> - look                              (only report what the page shows)
-DUMP=1 lists everything it heard."""
+DUMP=1 lists everything it heard. DICT=1 uses the phone's own dictation."""
 import asyncio, json, os, subprocess, sys
 from contextlib import asynccontextmanager
 from pymobiledevice3.lockdown import create_using_usbmux
@@ -76,7 +76,10 @@ async def main(base, clips, name, query=''):
         marks = json.load(open(f'{clips}/{name}.json'))
         if not (await shows(s))['watching']: await ev(s, WATCH)
         if os.environ.get('REC'): await ev(s, TAPE)
-        if (await shows(s))['state'] in ('first', 'ready'):      # a tap the phone counts as a finger; the plain call does not unlock its sound
+        if os.environ.get('DICT') and (await shows(s))['state'] in ('first', 'ready'):      # DICT=1: the phone's own dictation, through the page's switch
+            await s.send_and_receive({'method': 'Runtime.evaluate', 'params': {'expression': "document.getElementById('other').click()", 'emulateUserGesture': True}})
+            await asyncio.sleep(1)
+        if (await shows(s))['state'] in ('first', 'ready', 'swap'):      # a tap the phone counts as a finger; the plain call does not unlock its sound
             await s.send_and_receive({'method': 'Runtime.evaluate', 'params': {'expression': "document.getElementById('go').click()", 'emulateUserGesture': True}})
         for i in range(240):          # the first visit fetches 60 MB before it can listen
             now = await shows(s)
@@ -123,4 +126,5 @@ async def main(base, clips, name, query=''):
           + f" | {end['lag']} | now {end['state']} | word list {end.get('leaning') or 'no'}")
 
 
-asyncio.run(main(*sys.argv[1:]))
+if __name__ == "__main__":
+    asyncio.run(main(*sys.argv[1:]))

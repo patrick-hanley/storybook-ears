@@ -128,7 +128,8 @@ export function makeRules(data) {
   // "At the end." on its own: the toys take that for the story going on ("at the end of the lane"), but a phone across the
   // room hears a plain "The end." this way (iPhone, Dec 19). The page ends only if nothing follows it.
   function mightEnd(text) {
-    const t = norm(text), words = t.split(' ');
+    // A stray letter in front is the tail of the sentence before ("s at the end", iPhone, Dec 26).
+    const t = norm(text).replace(/^[b-hj-z] (?=\w+ \w+ \w+$)/, ''), words = t.split(' ');
     return !isEnd(text) && words.length === 3 && END_ALONE.test(t) && data.endAloneNot.includes(words[0]);
   }
 
