@@ -77,8 +77,8 @@
   ],
   [
    "tiptoe",
-   "tip ?toe\\w*|crept|creep(?:s|ing)?|sneak(?:s|ed|ing)?|snuck",
-   ""
+   "tip ?toe\\w*|crept|creep(?:s|ing)?|sneak(?:s|ed|ing)?|snuck|scurr\\w*|scamper\\w*",
+   "soot (?:sprites?|gremlins?)|dust bunn(?:y|ies)"
   ],
   [
    "running",
@@ -158,7 +158,7 @@
   [
    "cat",
    "meow\\w*|mew(?:ed|ing|s)?|purr\\w*",
-   "cats?|kitt(?:en|ens|y|ies)"
+   "cats?|kitt(?:en|ens|y|ies)|catbus(?:es)?"
   ],
   [
    "cow",
@@ -247,8 +247,8 @@
   ],
   [
    "flute",
-   "play\\w* (?:\\w+ )?flutes?|flutes? play\\w*",
-   "flutes?"
+   "play\\w* (?:\\w+ )?(?:flutes?|ocarinas?)|(?:flutes?|ocarinas?) play\\w*",
+   "flutes?|ocarinas?"
   ],
   [
    "oboe",
@@ -487,7 +487,7 @@
   ],
   [
    "sparkle",
-   "sparkl\\w*|twinkl\\w*|magic wand",
+   "sparkl\\w*|twinkl\\w*|magic wand|sprout(?:ed|ing)",
    "magic\\w*|fair(?:y|ies)"
   ],
   [
