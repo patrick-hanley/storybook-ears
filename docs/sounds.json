@@ -34,6 +34,13 @@
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/jacksonacademyashmore/sounds/414208/"
  },
+ "airplane": {
+  "seconds": 4.0,
+  "title": "Airplane passes out 1",
+  "author": "NoteSwiper",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/NoteSwiper/sounds/707869/"
+ },
  "alarm_clock": {
   "seconds": 3.0,
   "title": "alarm clock.wav",
@@ -327,6 +334,13 @@
   "author": "newagesoup",
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/newagesoup/sounds/383631/"
+ },
+ "bicycle_bell2": {
+  "seconds": 1.5,
+  "title": "Bicycle Bell",
+  "author": "IENBA",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/IENBA/sounds/485072/"
  },
  "big_splash": {
   "seconds": 2.17,
@@ -944,6 +958,48 @@
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/mrrap4food/sounds/619018/"
  },
+ "charango": {
+  "seconds": 3.0,
+  "title": "charanguito.mp3",
+  "author": "luis_audp",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/luis_audp/sounds/196012/"
+ },
+ "charango2": {
+  "seconds": 3.0,
+  "title": "Charango_improv.wav",
+  "author": "Bmangelo",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/Bmangelo/sounds/466485/"
+ },
+ "chest_open": {
+  "seconds": 0.9,
+  "title": "Wooden Creak",
+  "author": "Mafon2",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/Mafon2/sounds/377552/"
+ },
+ "chest_open2": {
+  "seconds": 1.17,
+  "title": "door creak 1.wav",
+  "author": "soundofsong",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/soundofsong/sounds/647646/"
+ },
+ "chest_open3": {
+  "seconds": 1.85,
+  "title": "door creak 2.wav",
+  "author": "soundofsong",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/soundofsong/sounds/647648/"
+ },
+ "chest_open4": {
+  "seconds": 3.0,
+  "title": "DormBed03",
+  "author": "HOrvi64",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/HOrvi64/sounds/832247/"
+ },
  "chicks": {
   "seconds": 3.0,
   "title": "chicks.mp3",
@@ -999,6 +1055,13 @@
   "author": "mariethompson",
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/mariethompson/sounds/516927/"
+ },
+ "circus": {
+  "seconds": 5.0,
+  "title": "Circus theme.aiff",
+  "author": "robcro6010",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/robcro6010/sounds/342153/"
  },
  "clap": {
   "seconds": 2.5,
@@ -1329,6 +1392,13 @@
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/SnowFightStudios/sounds/643669/"
  },
+ "cry2": {
+  "seconds": 2.2,
+  "title": "cry.wav",
+  "author": "galora",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/galora/sounds/319019/"
+ },
  "cuckoo": {
   "seconds": 1.44,
   "title": "Vocal Cuckoos (2x).wav",
@@ -1420,6 +1490,34 @@
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/funkysandwich/sounds/871017/"
  },
+ "dice": {
+  "seconds": 2.0,
+  "title": "Dice Rolling - Dungeon and Dragons",
+  "author": "joanneneedsthesound",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/joanneneedsthesound/sounds/177208/"
+ },
+ "dice2": {
+  "seconds": 1.98,
+  "title": "Dice Roll 2.mp3",
+  "author": "SciFiSounds",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/SciFiSounds/sounds/547929/"
+ },
+ "dice3": {
+  "seconds": 1.02,
+  "title": "Dice Rolling on Table",
+  "author": "Flem0527",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/Flem0527/sounds/629982/"
+ },
+ "dice4": {
+  "seconds": 1.99,
+  "title": "dice_roll",
+  "author": "KenneysGarage",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/KenneysGarage/sounds/754315/"
+ },
  "dig": {
   "seconds": 2.84,
   "title": "SHOVELING.WAV",
@@ -1497,6 +1595,13 @@
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/999999990/sounds/320345/"
  },
+ "dino_roar2": {
+  "seconds": 2.0,
+  "title": "Dragon Roar short",
+  "author": "VladimirPetrakov",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/VladimirPetrakov/sounds/467228/"
+ },
  "dishwasher": {
   "seconds": 4.0,
   "title": "dishwasher.wav",
@@ -1510,6 +1615,27 @@
   "author": "craigsmith",
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/craigsmith/sounds/482774/"
+ },
+ "djembe": {
+  "seconds": 1.99,
+  "title": "Djembe Loop 10 - 120 BPM.wav",
+  "author": "Ancient.Sounds",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/Ancient.Sounds/sounds/485478/"
+ },
+ "djembe2": {
+  "seconds": 3.0,
+  "title": "Ethnic Drum Loop - 6.wav",
+  "author": "SpaceJoe",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/SpaceJoe/sounds/506119/"
+ },
+ "djembe3": {
+  "seconds": 2.36,
+  "title": "small-djembe-various-sounds.wav",
+  "author": "trubalesk",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/trubalesk/sounds/651232/"
  },
  "dog": {
   "seconds": 0.39,
@@ -1538,6 +1664,27 @@
   "author": "abhisheky948",
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/abhisheky948/sounds/625501/"
+ },
+ "dog_growl": {
+  "seconds": 2.4,
+  "title": "Small dog barking and growling",
+  "author": "michorvath",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/michorvath/sounds/388245/"
+ },
+ "dog_growl2": {
+  "seconds": 2.5,
+  "title": "dog_growling_mono_4824.wav",
+  "author": "Mystikuum",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/Mystikuum/sounds/401820/"
+ },
+ "dog_growl3": {
+  "seconds": 0.91,
+  "title": "Low dog growl",
+  "author": "randbsoundbites",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/randbsoundbites/sounds/829986/"
  },
  "dog_shake": {
   "seconds": 1.28,
@@ -1791,12 +1938,68 @@
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/derjuli/sounds/448133/"
  },
+ "elevator": {
+  "seconds": 2.99,
+  "title": "Elevator Ding.wav",
+  "author": "XfiXy8",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/XfiXy8/sounds/467299/"
+ },
+ "elevator2": {
+  "seconds": 1.9,
+  "title": "Elevator Ding",
+  "author": "Qvantor",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/Qvantor/sounds/879807/"
+ },
  "envelope": {
   "seconds": 3.0,
   "title": "Opening an envelope.wav",
   "author": "16HPanskaTyllova_Terezie",
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/16HPanskaTyllova_Terezie/sounds/497339/"
+ },
+ "erhu": {
+  "seconds": 2.99,
+  "title": "Erhu sample",
+  "author": "irzirgpznj",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/irzirgpznj/sounds/477169/"
+ },
+ "erhu2": {
+  "seconds": 3.0,
+  "title": "Erhu Melodic Loop.wav",
+  "author": "Ehved",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/Ehved/sounds/565196/"
+ },
+ "erhu3": {
+  "seconds": 3.0,
+  "title": "#1 Erhu D3.wav",
+  "author": "tarane468",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/tarane468/sounds/569841/"
+ },
+ "erhu4": {
+  "seconds": 3.0,
+  "title": "Erhu 120bpm recording",
+  "author": "Hybridkin",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/Hybridkin/sounds/748144/"
+ },
+ "fairy_bells": {
+  "seconds": 2.0,
+  "title": "delicatebellssingle.wav",
+  "author": "Senobyte",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/Senobyte/sounds/534857/"
+ },
+ "fairy_bells2": {
+  "seconds": 2.0,
+  "title": "Fairy Dust Sparkles",
+  "author": "Qvantor",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/Qvantor/sounds/880767/"
  },
  "fiddle": {
   "seconds": 4.0,
@@ -1832,6 +2035,27 @@
   "author": "jmehlferber",
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/jmehlferber/sounds/370938/"
+ },
+ "fireworks": {
+  "seconds": 4.0,
+  "title": "fireworks.wav",
+  "author": "soundmary",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/soundmary/sounds/117617/"
+ },
+ "fireworks2": {
+  "seconds": 4.0,
+  "title": "Fireworks.flac",
+  "author": "SyntaxSeed",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/SyntaxSeed/sounds/244770/"
+ },
+ "fireworks3": {
+  "seconds": 4.0,
+  "title": "Fireworks #1",
+  "author": "danlucaz",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/danlucaz/sounds/569846/"
  },
  "fishing_boat_engine": {
   "seconds": 4.0,
@@ -2001,6 +2225,13 @@
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/GammaGool/sounds/850507/"
  },
+ "fountain": {
+  "seconds": 4.0,
+  "title": "Water from a Fountain Splashing into the Basin - Recording close to the Fountain Tap",
+  "author": "bassimat",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/bassimat/sounds/863058/"
+ },
  "french_horn": {
   "seconds": 4.0,
   "title": "Reroom 2 FHorn 10.wav by HenKonen",
@@ -2091,6 +2322,13 @@
   "author": "qubodup",
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/qubodup/sounds/854334/"
+ },
+ "garage_door": {
+  "seconds": 5.0,
+  "title": "Garage Door.wav",
+  "author": "boyscontentclub",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/boyscontentclub/sounds/519368/"
  },
  "garbage_truck": {
   "seconds": 5.0,
@@ -2288,6 +2526,13 @@
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/sqeeeek/sounds/237103/"
  },
+ "goat3": {
+  "seconds": 0.52,
+  "title": "C4 G lgf goat singl.melo.wav",
+  "author": "beagle007",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/beagle007/sounds/253871/"
+ },
  "goose": {
   "seconds": 0.63,
   "title": "goose honk",
@@ -2372,6 +2617,27 @@
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/DasWaff/sounds/721604/"
  },
+ "guzheng": {
+  "seconds": 3.0,
+  "title": "guzheng solo",
+  "author": "neolein",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/neolein/sounds/472707/"
+ },
+ "guzheng2": {
+  "seconds": 2.79,
+  "title": "lotus guzheng chops Cm",
+  "author": "f-r-a-g-i-l-e",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/f-r-a-g-i-l-e/sounds/666269/"
+ },
+ "guzheng3": {
+  "seconds": 2.99,
+  "title": "GUZHENG - instrument- Single Note - Sound",
+  "author": "nanliu_music",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/nanliu_music/sounds/847157/"
+ },
  "hammer": {
   "seconds": 3.0,
   "title": "12.1) Hammer on nail.WAV",
@@ -2427,6 +2693,20 @@
   "author": "denalwa",
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/denalwa/sounds/582183/"
+ },
+ "heartbeat": {
+  "seconds": 3.0,
+  "title": "heartbeat-60bpm.wav",
+  "author": "loudernoises",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/loudernoises/sounds/332821/"
+ },
+ "heartbeat2": {
+  "seconds": 3.0,
+  "title": "Heartbeat 97 BPM",
+  "author": "Cloud-10",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/Cloud-10/sounds/688735/"
  },
  "hen": {
   "seconds": 4.0,
@@ -2540,6 +2820,41 @@
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/gbnelso/sounds/684446/"
  },
+ "horse_neigh": {
+  "seconds": 2.5,
+  "title": "horse.mp3",
+  "author": "3bagbrew",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/3bagbrew/sounds/59569/"
+ },
+ "horse_neigh2": {
+  "seconds": 1.88,
+  "title": "Horse",
+  "author": "poodaddy69",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/poodaddy69/sounds/521246/"
+ },
+ "horse_snort": {
+  "seconds": 1.66,
+  "title": "HORSE BLOWS FARM AMBIANCE.wav",
+  "author": "ohmypro",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/ohmypro/sounds/400702/"
+ },
+ "horse_snort2": {
+  "seconds": 2.0,
+  "title": "Horse(snort)_3.wav",
+  "author": "o_ciz",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/o_ciz/sounds/475483/"
+ },
+ "horse_snort3": {
+  "seconds": 1.96,
+  "title": "horse snort.wav",
+  "author": "bruno.auzet",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/bruno.auzet/sounds/538697/"
+ },
  "howler_monkey": {
   "seconds": 4.0,
   "title": "Howler Monkeys.wav",
@@ -2553,6 +2868,20 @@
   "author": "zachrau",
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/zachrau/sounds/812933/"
+ },
+ "humming": {
+  "seconds": 2.36,
+  "title": "9.Humming_girl.wav",
+  "author": "miguelab1998",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/miguelab1998/sounds/408584/"
+ },
+ "humming2": {
+  "seconds": 3.0,
+  "title": "Humming",
+  "author": "9voltfan",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/9voltfan/sounds/736455/"
  },
  "hunting_horn": {
   "seconds": 3.0,
@@ -2764,6 +3093,27 @@
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/whatsanickname4u/sounds/164869/"
  },
+ "kitten": {
+  "seconds": 1.68,
+  "title": "kitten meow evil really cool.aiff",
+  "author": "kyles",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/kyles/sounds/51809/"
+ },
+ "kitten2": {
+  "seconds": 1.88,
+  "title": "kittens meowing",
+  "author": "videog",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/videog/sounds/149191/"
+ },
+ "kitten3": {
+  "seconds": 2.0,
+  "title": "Kitten_Meows",
+  "author": "Countrygirls13",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/Countrygirls13/sounds/725043/"
+ },
  "knock": {
   "seconds": 2.5,
   "title": "Knock on the door",
@@ -2910,6 +3260,13 @@
   "author": "ReadeOnly",
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/ReadeOnly/sounds/85402/"
+ },
+ "little_bird4": {
+  "seconds": 3.0,
+  "title": "Canary Singing",
+  "author": "DaniloSFX",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/DaniloSFX/sounds/672730/"
  },
  "locker": {
   "seconds": 1.37,
@@ -3114,6 +3471,27 @@
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/newagesoup/sounds/337164/"
  },
+ "motorbike": {
+  "seconds": 4.0,
+  "title": "Car-Motorcycle driveby.mp3",
+  "author": "Bansemer",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/Bansemer/sounds/35498/"
+ },
+ "motorbike2": {
+  "seconds": 4.0,
+  "title": "VtwinMotorcyclePullUp-Away.wav",
+  "author": "TheNashvilleJason",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/TheNashvilleJason/sounds/420464/"
+ },
+ "motorbike3": {
+  "seconds": 4.0,
+  "title": "Motorcycle.mp3",
+  "author": "5ound5murf23",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/5ound5murf23/sounds/523441/"
+ },
  "motorboat": {
   "seconds": 4.0,
   "title": "motor boat high speed",
@@ -3148,6 +3526,13 @@
   "author": "bbrocer",
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/bbrocer/sounds/382662/"
+ },
+ "munch3": {
+  "seconds": 0.57,
+  "title": "Apple Crunch.mp3",
+  "author": "AKkingStudio",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/AKkingStudio/sounds/679879/"
  },
  "nail_gun": {
   "seconds": 0.83,
@@ -3274,6 +3659,13 @@
   "author": "Breviceps",
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/Breviceps/sounds/465697/"
+ },
+ "owl2": {
+  "seconds": 2.0,
+  "title": "Owl in Arkansas Backyard 01",
+  "author": "gfrog",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/gfrog/sounds/157870/"
  },
  "page_turn": {
   "seconds": 1.07,
@@ -3639,6 +4031,20 @@
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/AmberdeMeillon/sounds/443067/"
  },
+ "popcorn": {
+  "seconds": 4.0,
+  "title": "Popcorn Real.wav",
+  "author": "Kevinflo",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/Kevinflo/sounds/91262/"
+ },
+ "popcorn2": {
+  "seconds": 3.73,
+  "title": "popcorn_popping_sfx.mp3",
+  "author": "Jkkarr2020",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/Jkkarr2020/sounds/652638/"
+ },
  "porch_steps": {
   "seconds": 4.0,
   "title": "StepsWoodenPorch.wav",
@@ -3680,6 +4086,13 @@
   "author": "haus.the.child",
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/haus.the.child/sounds/839347/"
+ },
+ "projector": {
+  "seconds": 4.65,
+  "title": "Projector, Manual",
+  "author": "CHallSmith",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/CHallSmith/sounds/870606/"
  },
  "puddle": {
   "seconds": 2.0,
@@ -3807,12 +4220,68 @@
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/deleted_user_7146007/sounds/383234/"
  },
+ "riser": {
+  "seconds": 4.69,
+  "title": "Riser Hit sfx 049",
+  "author": "AudioPapkin",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/AudioPapkin/sounds/711068/"
+ },
+ "riser2": {
+  "seconds": 3.66,
+  "title": "Riser Hit sfx 103",
+  "author": "AudioPapkin",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/AudioPapkin/sounds/757581/"
+ },
+ "riser3": {
+  "seconds": 5.0,
+  "title": "first sunlight cinematic riser sound + abrupt stop and drone",
+  "author": "Johnmode",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/Johnmode/sounds/826672/"
+ },
  "robin": {
   "seconds": 4.0,
   "title": "E.spring, country lane, robin song, 2 Canada geese fly over , distant road.wav",
   "author": "AnemoneBlondie",
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/AnemoneBlondie/sounds/179506/"
+ },
+ "robot": {
+  "seconds": 1.55,
+  "title": "Beeping Robot or Machine",
+  "author": "Jofae",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/Jofae/sounds/363251/"
+ },
+ "robot2": {
+  "seconds": 1.46,
+  "title": "Beeping Machine",
+  "author": "Jofae",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/Jofae/sounds/367851/"
+ },
+ "robot3": {
+  "seconds": 2.5,
+  "title": "SciFi, Beeping Technology 01.wav",
+  "author": "LilMati",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/LilMati/sounds/421890/"
+ },
+ "robot4": {
+  "seconds": 2.5,
+  "title": "SciFi, Beeping Technology 02.wav",
+  "author": "LilMati",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/LilMati/sounds/431901/"
+ },
+ "robot5": {
+  "seconds": 2.5,
+  "title": "SciFi, Beeping Technology 03.wav",
+  "author": "LilMati",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/LilMati/sounds/432335/"
  },
  "rocket": {
   "seconds": 3.94,
@@ -4065,6 +4534,20 @@
   "author": "SoundsLikeYukon",
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/SoundsLikeYukon/sounds/760611/"
+ },
+ "saxophone": {
+  "seconds": 4.0,
+  "title": "Tenor Saxophone Noodling",
+  "author": "Hockinfinger",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/Hockinfinger/sounds/388055/"
+ },
+ "saxophone2": {
+  "seconds": 4.0,
+  "title": "Saxophone 2 - Tenor (processed)",
+  "author": "nowherestudios",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/nowherestudios/sounds/447880/"
  },
  "school_bell": {
   "seconds": 2.0,
@@ -4331,6 +4814,27 @@
   "author": "soundofsong",
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/soundofsong/sounds/679946/"
+ },
+ "sizzling_wok": {
+  "seconds": 3.0,
+  "title": "wok cooker -  full flame frying cooking.WAV",
+  "author": "martian",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/martian/sounds/194636/"
+ },
+ "sizzling_wok2": {
+  "seconds": 3.0,
+  "title": "cooking-sizzeling-sound-of-meatloaf.wav",
+  "author": "cynthia_1968",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/cynthia_1968/sounds/342638/"
+ },
+ "sizzling_wok3": {
+  "seconds": 2.69,
+  "title": "Sizzling in a wok",
+  "author": "freemaster2",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/freemaster2/sounds/402380/"
  },
  "skiing": {
   "seconds": 4.0,
@@ -4843,6 +5347,20 @@
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/itinerantmonk108/sounds/772079/"
  },
+ "stomp": {
+  "seconds": 2.5,
+  "title": "Stomping on wood",
+  "author": "takeabeat",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/takeabeat/sounds/464125/"
+ },
+ "stomp2": {
+  "seconds": 2.5,
+  "title": "Nervous Feet on the Floor Faster",
+  "author": "desktopepics",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/desktopepics/sounds/744383/"
+ },
  "storm": {
   "seconds": 5.0,
   "title": "CapeCoast_Ghana_Waves2_NK",
@@ -5150,6 +5668,27 @@
   "author": "eZZin",
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/eZZin/sounds/811790/"
+ },
+ "time_machine": {
+  "seconds": 3.95,
+  "title": "Time Travel.wav",
+  "author": "PRIM_ORDial",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/PRIM_ORDial/sounds/326091/"
+ },
+ "time_machine2": {
+  "seconds": 4.0,
+  "title": "Time Travel -  Present",
+  "author": "colorsCrimsonTears",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/colorsCrimsonTears/sounds/585800/"
+ },
+ "time_machine3": {
+  "seconds": 4.0,
+  "title": "Time Travel -  Future",
+  "author": "colorsCrimsonTears",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/colorsCrimsonTears/sounds/585801/"
  },
  "timer": {
   "seconds": 3.0,
@@ -5620,6 +6159,13 @@
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/TheKingOfGeeks360/sounds/844327/"
  },
+ "water_cooler": {
+  "seconds": 3.0,
+  "title": "Water cooler",
+  "author": "nomerodin1",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/nomerodin1/sounds/723122/"
+ },
  "water_pour": {
   "seconds": 3.0,
   "title": "pouring water on grass - 1",
@@ -5773,6 +6319,13 @@
   "author": "Aeonemi",
   "license": "CC0 1.0",
   "url": "https://freesound.org/people/Aeonemi/sounds/180328/"
+ },
+ "wind2": {
+  "seconds": 2.5,
+  "title": "wind blowing",
+  "author": "MC_sounds737",
+  "license": "CC0 1.0",
+  "url": "https://freesound.org/people/MC_sounds737/sounds/759668/"
  },
  "wind_chimes": {
   "seconds": 4.0,
