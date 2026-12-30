@@ -909,7 +909,8 @@
    "skip": [],
    "rest": [],
    "want": [
-    "pig"
+    "pig",
+    "straw"
    ]
   },
   {
@@ -918,22 +919,28 @@
     "pig"
    ],
    "rest": [],
-   "want": []
+   "want": [
+    "straw"
+   ]
   },
   {
    "text": "The first little pig built his house of straw.",
    "skip": [],
    "rest": [
-    "pig"
+    "pig",
+    "straw"
    ],
-   "want": []
+   "want": [
+    "straw"
+   ]
   },
   {
    "text": "the first little pig built his house of straw",
    "skip": [],
    "rest": [],
    "want": [
-    "pig"
+    "pig",
+    "straw"
    ]
   },
   {
@@ -942,15 +949,20 @@
     "pig"
    ],
    "rest": [],
-   "want": []
+   "want": [
+    "straw"
+   ]
   },
   {
    "text": "the first little pig built his house of straw",
    "skip": [],
    "rest": [
-    "pig"
+    "pig",
+    "straw"
    ],
-   "want": []
+   "want": [
+    "straw"
+   ]
   },
   {
    "text": "Presently along came a wolf, and knocked at the door.",
@@ -1185,7 +1197,8 @@
    "skip": [],
    "rest": [],
    "want": [
-    "pig"
+    "pig",
+    "bricks"
    ]
   },
   {
@@ -1194,22 +1207,28 @@
     "pig"
    ],
    "rest": [],
-   "want": []
+   "want": [
+    "bricks"
+   ]
   },
   {
    "text": "The third little pig built his house of bricks.",
    "skip": [],
    "rest": [
-    "pig"
+    "pig",
+    "bricks"
    ],
-   "want": []
+   "want": [
+    "bricks"
+   ]
   },
   {
    "text": "the third little pig built his house of bricks",
    "skip": [],
    "rest": [],
    "want": [
-    "pig"
+    "pig",
+    "bricks"
    ]
   },
   {
@@ -1218,15 +1237,20 @@
     "pig"
    ],
    "rest": [],
-   "want": []
+   "want": [
+    "bricks"
+   ]
   },
   {
    "text": "the third little pig built his house of bricks",
    "skip": [],
    "rest": [
-    "pig"
+    "pig",
+    "bricks"
    ],
-   "want": []
+   "want": [
+    "bricks"
+   ]
   },
   {
    "text": "The wolf huffed and puffed, but he could not get the house down.",
@@ -1457,13 +1481,13 @@
    "skip": [],
    "rest": [],
    "want": [
-    "dino_growl"
+    "bear"
    ]
   },
   {
    "text": "Once upon a time there were three bears who lived together in a house in a wood.",
    "skip": [
-    "dino_growl"
+    "bear"
    ],
    "rest": [],
    "want": []
@@ -1472,7 +1496,7 @@
    "text": "Once upon a time there were three bears who lived together in a house in a wood.",
    "skip": [],
    "rest": [
-    "dino_growl"
+    "bear"
    ],
    "want": []
   },
@@ -1481,13 +1505,13 @@
    "skip": [],
    "rest": [],
    "want": [
-    "dino_growl"
+    "bear"
    ]
   },
   {
    "text": "once upon a time there were three bears who lived together in a house in a wood",
    "skip": [
-    "dino_growl"
+    "bear"
    ],
    "rest": [],
    "want": []
@@ -1496,7 +1520,7 @@
    "text": "once upon a time there were three bears who lived together in a house in a wood",
    "skip": [],
    "rest": [
-    "dino_growl"
+    "bear"
    ],
    "want": []
   },
@@ -1606,7 +1630,7 @@
    "rest": [],
    "want": [
     "slurp",
-    "dino_growl"
+    "bear"
    ]
   },
   {
@@ -1616,7 +1640,7 @@
    ],
    "rest": [],
    "want": [
-    "dino_growl"
+    "bear"
    ]
   },
   {
@@ -1624,7 +1648,7 @@
    "skip": [],
    "rest": [
     "slurp",
-    "dino_growl"
+    "bear"
    ],
    "want": []
   },
@@ -1634,7 +1658,7 @@
    "rest": [],
    "want": [
     "slurp",
-    "dino_growl"
+    "bear"
    ]
   },
   {
@@ -1644,7 +1668,7 @@
    ],
    "rest": [],
    "want": [
-    "dino_growl"
+    "bear"
    ]
   },
   {
@@ -1652,7 +1676,7 @@
    "skip": [],
    "rest": [
     "slurp",
-    "dino_growl"
+    "bear"
    ],
    "want": []
   },
@@ -1713,14 +1737,14 @@
    "skip": [],
    "rest": [],
    "want": [
-    "footsteps",
+    "stairs",
     "snore_big"
    ]
   },
   {
    "text": "Then Goldilocks went upstairs and fell fast asleep in the little bed.",
    "skip": [
-    "footsteps"
+    "stairs"
    ],
    "rest": [],
    "want": [
@@ -1731,11 +1755,11 @@
    "text": "Then Goldilocks went upstairs and fell fast asleep in the little bed.",
    "skip": [],
    "rest": [
-    "footsteps",
+    "stairs",
     "snore_big"
    ],
    "want": [
-    "footsteps",
+    "stairs",
     "snore_big"
    ]
   },
@@ -1744,14 +1768,14 @@
    "skip": [],
    "rest": [],
    "want": [
-    "footsteps",
+    "stairs",
     "snore_big"
    ]
   },
   {
    "text": "then goldilocks went upstairs and fell fast asleep in the little bed",
    "skip": [
-    "footsteps"
+    "stairs"
    ],
    "rest": [],
    "want": [
@@ -1762,11 +1786,11 @@
    "text": "then goldilocks went upstairs and fell fast asleep in the little bed",
    "skip": [],
    "rest": [
-    "footsteps",
+    "stairs",
     "snore_big"
    ],
    "want": [
-    "footsteps",
+    "stairs",
     "snore_big"
    ]
   },
@@ -1776,7 +1800,7 @@
    "rest": [],
    "want": [
     "slurp",
-    "dino_growl"
+    "bear"
    ]
   },
   {
@@ -1786,7 +1810,7 @@
    ],
    "rest": [],
    "want": [
-    "dino_growl"
+    "bear"
    ]
   },
   {
@@ -1794,7 +1818,7 @@
    "skip": [],
    "rest": [
     "slurp",
-    "dino_growl"
+    "bear"
    ],
    "want": []
   },
@@ -1804,7 +1828,7 @@
    "rest": [],
    "want": [
     "slurp",
-    "dino_growl"
+    "bear"
    ]
   },
   {
@@ -1814,7 +1838,7 @@
    ],
    "rest": [],
    "want": [
-    "dino_growl"
+    "bear"
    ]
   },
   {
@@ -1822,7 +1846,7 @@
    "skip": [],
    "rest": [
     "slurp",
-    "dino_growl"
+    "bear"
    ],
    "want": []
   },
@@ -1832,7 +1856,7 @@
    "rest": [],
    "want": [
     "crack",
-    "dino_growl"
+    "bear"
    ]
   },
   {
@@ -1842,7 +1866,7 @@
    ],
    "rest": [],
    "want": [
-    "dino_growl"
+    "bear"
    ]
   },
   {
@@ -1850,7 +1874,7 @@
    "skip": [],
    "rest": [
     "crack",
-    "dino_growl"
+    "bear"
    ],
    "want": [
     "crack"
@@ -1862,7 +1886,7 @@
    "rest": [],
    "want": [
     "crack",
-    "dino_growl"
+    "bear"
    ]
   },
   {
@@ -1872,7 +1896,7 @@
    ],
    "rest": [],
    "want": [
-    "dino_growl"
+    "bear"
    ]
   },
   {
@@ -1880,7 +1904,7 @@
    "skip": [],
    "rest": [
     "crack",
-    "dino_growl"
+    "bear"
    ],
    "want": [
     "crack"
@@ -1944,7 +1968,8 @@
    "rest": [],
    "want": [
     "hen",
-    "pumpkin_thump"
+    "pumpkin_thump",
+    "acorn"
    ]
   },
   {
@@ -1954,7 +1979,8 @@
    ],
    "rest": [],
    "want": [
-    "pumpkin_thump"
+    "pumpkin_thump",
+    "acorn"
    ]
   },
   {
@@ -1962,7 +1988,8 @@
    "skip": [],
    "rest": [
     "hen",
-    "pumpkin_thump"
+    "pumpkin_thump",
+    "acorn"
    ],
    "want": [
     "pumpkin_thump"
@@ -1974,7 +2001,8 @@
    "rest": [],
    "want": [
     "hen",
-    "pumpkin_thump"
+    "pumpkin_thump",
+    "acorn"
    ]
   },
   {
@@ -1984,7 +2012,8 @@
    ],
    "rest": [],
    "want": [
-    "pumpkin_thump"
+    "pumpkin_thump",
+    "acorn"
    ]
   },
   {
@@ -1992,7 +2021,8 @@
    "skip": [],
    "rest": [
     "hen",
-    "pumpkin_thump"
+    "pumpkin_thump",
+    "acorn"
    ],
    "want": [
     "pumpkin_thump"
@@ -2266,12 +2296,48 @@
    "text": "They went into a dark, narrow hole, the door of Foxy Woxy's cave.",
    "skip": [],
    "rest": [],
+   "want": [
+    "cave_drip"
+   ]
+  },
+  {
+   "text": "They went into a dark, narrow hole, the door of Foxy Woxy's cave.",
+   "skip": [
+    "cave_drip"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "They went into a dark, narrow hole, the door of Foxy Woxy's cave.",
+   "skip": [],
+   "rest": [
+    "cave_drip"
+   ],
    "want": []
   },
   {
    "text": "they went into a dark narrow hole the door of foxy woxy's cave",
    "skip": [],
    "rest": [],
+   "want": [
+    "cave_drip"
+   ]
+  },
+  {
+   "text": "they went into a dark narrow hole the door of foxy woxy's cave",
+   "skip": [
+    "cave_drip"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "they went into a dark narrow hole the door of foxy woxy's cave",
+   "skip": [],
+   "rest": [
+    "cave_drip"
+   ],
    "want": []
   },
   {
@@ -2579,14 +2645,14 @@
    "skip": [],
    "rest": [],
    "want": [
-    "splash",
+    "swim",
     "grass_swish"
    ]
   },
   {
    "text": "She was glad that Peter had not closed the gate and decided to take a nice swim in the deep pond in the meadow",
    "skip": [
-    "splash"
+    "swim"
    ],
    "rest": [],
    "want": [
@@ -2597,11 +2663,11 @@
    "text": "She was glad that Peter had not closed the gate and decided to take a nice swim in the deep pond in the meadow",
    "skip": [],
    "rest": [
-    "splash",
+    "swim",
     "grass_swish"
    ],
    "want": [
-    "splash"
+    "swim"
    ]
   },
   {
@@ -2609,14 +2675,14 @@
    "skip": [],
    "rest": [],
    "want": [
-    "splash",
+    "swim",
     "grass_swish"
    ]
   },
   {
    "text": "she was glad that peter had not closed the gate and decided to take a nice swim in the deep pond in the meadow",
    "skip": [
-    "splash"
+    "swim"
    ],
    "rest": [],
    "want": [
@@ -2627,11 +2693,11 @@
    "text": "she was glad that peter had not closed the gate and decided to take a nice swim in the deep pond in the meadow",
    "skip": [],
    "rest": [
-    "splash",
+    "swim",
     "grass_swish"
    ],
    "want": [
-    "splash"
+    "swim"
    ]
   },
   {
@@ -3104,7 +3170,9 @@
     "cat"
    ],
    "rest": [],
-   "want": []
+   "want": [
+    "kitten"
+   ]
   },
   {
    "text": "There was no dog, and the cat mewed.",
@@ -3130,7 +3198,9 @@
     "cat"
    ],
    "rest": [],
-   "want": []
+   "want": [
+    "kitten"
+   ]
   },
   {
    "text": "there was no dog and the cat mewed",
@@ -3156,7 +3226,9 @@
     "cat"
    ],
    "rest": [],
-   "want": []
+   "want": [
+    "kitten"
+   ]
   },
   {
    "text": "There was no dog, the cat mewed.",
@@ -3188,7 +3260,9 @@
     "frog"
    ],
    "rest": [],
-   "want": []
+   "want": [
+    "toad"
+   ]
   },
   {
    "text": "He never heard the owl but the frog croaked.",
@@ -3214,7 +3288,9 @@
     "frog"
    ],
    "rest": [],
-   "want": []
+   "want": [
+    "toad"
+   ]
   },
   {
    "text": "he never heard the owl but the frog croaked",
@@ -3243,25 +3319,27 @@
    "skip": [],
    "rest": [],
    "want": [
-    "rain"
+    "rain_roof"
    ]
   },
   {
    "text": "It was a dark night and the rain fell on the roof.",
    "skip": [
-    "rain"
+    "rain_roof"
    ],
    "rest": [],
-   "want": []
+   "want": [
+    "rain"
+   ]
   },
   {
    "text": "It was a dark night and the rain fell on the roof.",
    "skip": [],
    "rest": [
-    "rain"
+    "rain_roof"
    ],
    "want": [
-    "rain"
+    "rain_roof"
    ]
   },
   {
@@ -3269,25 +3347,27 @@
    "skip": [],
    "rest": [],
    "want": [
-    "rain"
+    "rain_roof"
    ]
   },
   {
    "text": "it was a dark night and the rain fell on the roof",
    "skip": [
-    "rain"
+    "rain_roof"
    ],
    "rest": [],
-   "want": []
+   "want": [
+    "rain"
+   ]
   },
   {
    "text": "it was a dark night and the rain fell on the roof",
    "skip": [],
    "rest": [
-    "rain"
+    "rain_roof"
    ],
    "want": [
-    "rain"
+    "rain_roof"
    ]
   },
   {
@@ -3944,7 +4024,9 @@
     "sword"
    ],
    "rest": [],
-   "want": []
+   "want": [
+    "cymbal"
+   ]
   },
   {
    "text": "Their swords clashed.",
@@ -3970,7 +4052,9 @@
     "sword"
    ],
    "rest": [],
-   "want": []
+   "want": [
+    "cymbal"
+   ]
   },
   {
    "text": "their swords clashed",
@@ -4647,13 +4731,13 @@
    "skip": [],
    "rest": [],
    "want": [
-    "dino_growl"
+    "bear"
    ]
   },
   {
    "text": "The bear growled",
    "skip": [
-    "dino_growl"
+    "bear"
    ],
    "rest": [],
    "want": [
@@ -4664,10 +4748,10 @@
    "text": "The bear growled",
    "skip": [],
    "rest": [
-    "dino_growl"
+    "bear"
    ],
    "want": [
-    "dino_growl"
+    "bear"
    ]
   },
   {
@@ -4675,13 +4759,13 @@
    "skip": [],
    "rest": [],
    "want": [
-    "dino_growl"
+    "bear"
    ]
   },
   {
    "text": "the bear growled",
    "skip": [
-    "dino_growl"
+    "bear"
    ],
    "rest": [],
    "want": [
@@ -4692,10 +4776,10 @@
    "text": "the bear growled",
    "skip": [],
    "rest": [
-    "dino_growl"
+    "bear"
    ],
    "want": [
-    "dino_growl"
+    "bear"
    ]
   },
   {
@@ -4780,6 +4864,7 @@
    "rest": [],
    "want": [
     "hunting_horn",
+    "forest",
     "timpani"
    ]
   },
@@ -4790,6 +4875,7 @@
    ],
    "rest": [],
    "want": [
+    "forest",
     "timpani"
    ]
   },
@@ -4798,6 +4884,7 @@
    "skip": [],
    "rest": [
     "hunting_horn",
+    "forest",
     "timpani"
    ],
    "want": [
@@ -4810,6 +4897,7 @@
    "rest": [],
    "want": [
     "hunting_horn",
+    "forest",
     "timpani"
    ]
   },
@@ -4820,6 +4908,7 @@
    ],
    "rest": [],
    "want": [
+    "forest",
     "timpani"
    ]
   },
@@ -4828,6 +4917,7 @@
    "skip": [],
    "rest": [
     "hunting_horn",
+    "forest",
     "timpani"
    ],
    "want": [
@@ -5336,12 +5426,48 @@
    "text": "They waited at the bus stop.",
    "skip": [],
    "rest": [],
+   "want": [
+    "bus"
+   ]
+  },
+  {
+   "text": "They waited at the bus stop.",
+   "skip": [
+    "bus"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "They waited at the bus stop.",
+   "skip": [],
+   "rest": [
+    "bus"
+   ],
    "want": []
   },
   {
    "text": "they waited at the bus stop",
    "skip": [],
    "rest": [],
+   "want": [
+    "bus"
+   ]
+  },
+  {
+   "text": "they waited at the bus stop",
+   "skip": [
+    "bus"
+   ],
+   "rest": [],
+   "want": []
+  },
+  {
+   "text": "they waited at the bus stop",
+   "skip": [],
+   "rest": [
+    "bus"
+   ],
    "want": []
   },
   {
