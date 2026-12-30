@@ -159,6 +159,30 @@ def version(docs: Path) -> str:
     return f'self.VERSION = "{h.hexdigest()[:12]}";\n'
 
 
+def name_rows(names: dict, said: list[str], picker: Path = Path.home() / "sound-picker") -> None:
+    """A sound the toys gained from the sound picker gets its screen name from there (sounds.json and site/i18n), added as a
+    new row of docs/sound-names.js. Rows already written are never changed."""
+    path = ROOT / "docs" / "sound-names.js"
+    text = path.read_text()
+    order = re.search(r"ORDER = \[(.*?)\]", text).group(1).replace("'", "").split(", ")
+    have = set(re.findall(r"^  (\w+): '", text, re.M))
+    new = sorted({re.sub(r"[0-9]+$", "", n) for n in names} - have)
+    if not new or not (picker / "sounds.json").exists():
+        return
+    labels = json.loads((picker / "sounds.json").read_text())
+    theirs = {c: json.loads((picker / "site" / "i18n" / f"{c}.json").read_text())["noises"] for c in order if c != "en"}
+    rows = []
+    for n in new:
+        if n not in labels:
+            continue
+        en = re.sub(r"^(?:a|an|the) ", "", labels[n]["label"])
+        cells = [en] + [theirs[c].get(n, en) for c in order[1:]]
+        rows.append(f"  {n}: '" + "|".join((c[:1].upper() + c[1:]).replace("\\", "").replace("'", "’").replace("|", " ") for c in cells) + "',\n")
+    at = text.index("};", text.index("const ROWS = {"))
+    path.write_text(text[:at] + "".join(rows) + text[at:])
+    said.append(f"named {len(rows)} new sounds from the sound picker")
+
+
 def main() -> None:
     toys = Path(sys.argv[1] if len(sys.argv) > 1 else Path.home() / "Downloads" / "sentient").expanduser().resolve()
     sys.path.insert(0, str(toys))
@@ -177,6 +201,7 @@ def main() -> None:
     dump = lambda x: (json.dumps(x, indent=1, ensure_ascii=False) + "\n").encode()     # noqa: E731
     write(ROOT / "docs" / "sounds.json", dump(names), said)
     write(ROOT / "docs" / "rules.json", dump(data), said)
+    name_rows(names, said)
     write(ROOT / "docs" / "credits.html", credits(names).encode(), said)
     write(ROOT / "docs" / "hotwords.txt", hotwords(data).encode(), said)
     write(ROOT / "tests" / "parity.json", dump(parity(toys, story, camera)), said)
